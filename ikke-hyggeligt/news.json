@@ -26,7 +26,8 @@
    "role": "At war",
    "aggressor": "Russia, according to Ukrainian authorities",
    "target": "Ukraine",
-   "casualtyNote": "From the regional head."
+   "casualtyNote": "From the regional head.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-25-zaporizhzhia-occupied-drone",
@@ -54,7 +55,8 @@
    "aggressor": "Ukraine, according to the Moscow-installed head of the area",
    "target": "Civilians in Russian-held territory",
    "casualtyNote": "From the Moscow-installed head of the area.",
-   "unclear": "The exact place and time are not given. The date is the day it was reported, and the dot is approximate."
+   "unclear": "The exact place and time are not given. The date is the day it was reported, and the dot is approximate.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-25-kherson-boligblok",
@@ -91,7 +93,8 @@
    "role": "At war",
    "aggressor": "Russia, according to Ukrainian authorities",
    "target": "Ukraine",
-   "casualtyNote": "From Ukraine's State Emergency Service."
+   "casualtyNote": "From Ukraine's State Emergency Service.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-25-kherson-besat",
@@ -120,7 +123,8 @@
    "aggressor": "Not named in the source",
    "target": "Civilians in Russian-held territory",
    "casualtyNote": "From the Russian-installed governor.",
-   "unclear": "The source does not say who was behind it."
+   "unclear": "The source does not say who was behind it.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-24-rostov-brjansk",
@@ -149,7 +153,8 @@
    "aggressor": "Ukraine, according to Russian governors",
    "target": "Russia",
    "casualtyNote": "Combined for both regions, from the governors.",
-   "unclear": "Reuters could not confirm it, and the timing is unclear."
+   "unclear": "Reuters could not confirm it, and the timing is unclear.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-24-kramatorsk-gas",
@@ -176,7 +181,8 @@
    "aggressor": "Russia, according to the mayor",
    "target": "Ukraine",
    "casualtyNote": "The source gives no casualty figures.",
-   "unclear": "Reuters could not independently verify the reports."
+   "unclear": "Reuters could not independently verify the reports.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-24-donetsk",
@@ -210,7 +216,8 @@
    "aggressor": "Russia, according to Ukrainian police",
    "target": "Ukraine",
    "casualtyNote": "From Ukrainian police.",
-   "unclear": "Each side accuses the other of breaking the truce. The violations are not independently confirmed."
+   "unclear": "Each side accuses the other of breaking the truce. The violations are not independently confirmed.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-23-zaporizjzja-by",
@@ -239,7 +246,8 @@
    "aggressor": "Russia",
    "target": "Ukraine",
    "casualtyNote": "From local authorities. The 15 injured are from the daytime attacks.",
-   "unclear": "Russia confirms strikes in the area, but the casualty figures come only from Ukraine."
+   "unclear": "Russia confirms strikes in the area, but the casualty figures come only from Ukraine.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-23-serbia-prime-minister",
@@ -262,7 +270,8 @@
    "place": "Belgrade",
    "title": "Student List names candidate for prime minister",
    "summary": "The Student List, which has a majority in parliament, nominated economist and former central bank governor Dejan Šoškić.",
-   "unclear": "Parliament has not voted yet."
+   "unclear": "Parliament has not voted yet.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-23-moscow-region-drones",
@@ -289,7 +298,8 @@
    "aggressor": "Ukraine, according to Russia's defence ministry",
    "target": "Russia",
    "casualtyNote": "The source mentions no casualties here.",
-   "unclear": "The drone figures come only from Russian officials."
+   "unclear": "The drone figures come only from Russian officials.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-23-kyiv",
@@ -328,7 +338,8 @@
    "aggressor": "Russia",
    "target": "Ukraine",
    "casualtyNote": "6 killed in Kyiv according to the mayor. The 20 injured are from the overnight attack only, according to authorities. At least 20 killed nationwide according to Reuters. Al Jazeera says at least 5 killed in Kyiv.",
-   "unclear": "Russia says the targets were military, energy and ports."
+   "unclear": "Russia says the targets were military, energy and ports.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-23-finland-pihtipudas",
@@ -360,7 +371,8 @@
    "aggressor": "Russia, highly likely according to Finland’s president",
    "target": "Finnish airspace",
    "casualtyNote": "The sources mention no casualties.",
-   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Russia had made no immediate comment."
+   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Russia had made no immediate comment.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-23-eu-renewables",
@@ -382,7 +394,8 @@
    "country": "Denmark",
    "place": "EU, shown at Denmark",
    "title": "Renewables supply half of EU electricity",
-   "summary": "Renewable sources made 50.7% of EU electricity from July to September, up from 49.6% a year earlier. In Denmark it was 96.2%."
+   "summary": "Renewable sources made 50.7% of EU electricity from July to September, up from 49.6% a year earlier. In Denmark it was 96.2%.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-23-belgorod-bryansk",
@@ -410,7 +423,8 @@
    "aggressor": "Not named in the source for these two regions",
    "target": "Russia",
    "casualtyNote": "Combined for both regions, from Russian officials.",
-   "unclear": "The source does not split the figure by region or name the weapons used."
+   "unclear": "The source does not split the figure by region or name the weapons used.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-22-kursk-drone",
@@ -438,7 +452,8 @@
    "aggressor": "Not named in the source",
    "target": "Russia",
    "casualtyNote": "From regional authorities.",
-   "unclear": "The source does not say whose drone it was. The dot is approximate."
+   "unclear": "The source does not say whose drone it was. The dot is approximate.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-19-romania-sabotage-plots",
@@ -463,7 +478,8 @@
    "summary": "The defence ministry says it prevented several attempts against a NATO air base, defence plants and energy sites. The date shown is when it was reported.",
    "aggressor": "Russia, according to Romania’s defence ministry",
    "target": "Military and energy sites",
-   "unclear": "The source does not say whether anyone was arrested, and has no Russian response."
+   "unclear": "The source does not say whether anyone was arrested, and has no Russian response.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-19-ilsky-refinery",
@@ -490,7 +506,8 @@
    "aggressor": "Ukraine, according to its General Staff",
    "target": "Russian oil refinery",
    "casualtyNote": "The source mentions no casualties.",
-   "unclear": "The source does not include a Russian response."
+   "unclear": "The source does not include a Russian response.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-18-sulina",
@@ -517,7 +534,8 @@
    "aggressor": "Russia, according to Romania’s president",
    "target": "Civilian shipping",
    "casualtyNote": "It was unclear whether any of the 16 on GMA Sultan were injured or missing.",
-   "unclear": "Russia has previously denied being behind similar attacks."
+   "unclear": "Russia has previously denied being behind similar attacks.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-17-orlen-cyberattack",
@@ -542,7 +560,8 @@
    "summary": "Poland’s Orlen temporarily shut down some IT systems after an attack. The date shown is when it was reported.",
    "aggressor": "Not established",
    "target": "Energy company",
-   "unclear": "Orlen says the attack probably came “from the east”. No group has been named."
+   "unclear": "Orlen says the attack probably came “from the east”. No group has been named.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-17-denmark-hybrid-warning",
@@ -570,7 +589,8 @@
    "unclear": "This is an intelligence assessment, not an event.",
    "fromId": "643",
    "fromLat": 55.75,
-   "fromLng": 37.62
+   "fromLng": 37.62,
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-17-belgium-snap-election",
@@ -593,7 +613,8 @@
    "place": "Brussels",
    "title": "Belgium prepares for possible early election",
    "summary": "Prime Minister Bart De Wever resigned on 12 December after his coalition failed to agree on a budget. He says an election is the only option if new talks fail.",
-   "unclear": "No election date has been set."
+   "unclear": "No election date has been set.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-16-prisoner-exchange",
@@ -616,7 +637,8 @@
    "place": "Ukraine",
    "title": "Over 1,000 Ukrainian prisoners of war come home",
    "summary": "502 returned on 16 December, a day after 500 others, in an exchange with Russia.",
-   "unclear": "More exchanges were expected before the end of the year."
+   "unclear": "More exchanges were expected before the end of the year.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-15-shamonda-france",
@@ -638,7 +660,8 @@
    "country": "France",
    "place": "France",
    "title": "First known human infection with Shamonda virus",
-   "summary": "The virus was found in one patient with a weakened immune system, who died in October."
+   "summary": "The virus was found in one patient with a weakened immune system, who died in October.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-15-mpox",
@@ -660,7 +683,8 @@
    "country": "Germany",
    "place": "EU, shown at Germany",
    "title": "Mpox: 184 clade I cases in EU in November",
-   "summary": "15 countries reported cases, with most in Germany (76). Numbers have fallen since September. ECDC rates the risk to the general population as low."
+   "summary": "15 countries reported cases, with most in Germany (76). Numbers have fallen since September. ECDC rates the risk to the general population as low.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-15-moshchny-island",
@@ -688,7 +712,8 @@
    "unclear": "The construction is visible, the purpose is not known. A Finnish expert says it may be meant to protect oil terminals and St Petersburg from drones.",
    "fromId": "643",
    "fromLat": 60.0,
-   "fromLng": 27.85
+   "fromLng": 27.85,
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-15-moldova",
@@ -715,7 +740,8 @@
    "aggressor": "Not established",
    "target": "Moldovan airspace",
    "casualtyNote": "The source mentions no casualties.",
-   "unclear": "The defence ministry confirms the overflight but does not say whose drone it was."
+   "unclear": "The defence ministry confirms the overflight but does not say whose drone it was.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-14-typhoid-belgium",
@@ -737,7 +763,8 @@
    "country": "Belgium",
    "place": "Belgium",
    "title": "Typhoid fever in travellers",
-   "summary": "13 cases in Belgium are linked to travel to Senegal and Guinea. Six other countries also report cases."
+   "summary": "13 cases in Belgium are linked to travel to Senegal and Guinea. Six other countries also report cases.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-12-14-sinop-ship",
@@ -762,7 +789,8 @@
    "summary": "A Panama-flagged ship caught fire off Sinop. All 21 crew were safe. It later ran aground off Trabzon.",
    "aggressor": "Not established",
    "target": "Civilian shipping",
-   "unclear": "Nobody has been established as responsible."
+   "unclear": "Nobody has been established as responsible.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-14-eu-iran-cyber-sanctions",
@@ -787,7 +815,8 @@
    "summary": "The sanctions follow October attacks that pushed fridge temperatures up in about 700 French shops and hit small hydropower plants.",
    "aggressor": "Iran’s Revolutionary Guard, according to French intelligence and the EU",
    "target": "Shops and power plants",
-   "unclear": "Iran calls the accusations baseless."
+   "unclear": "Iran calls the accusations baseless.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-12-baric-explosions",
@@ -820,7 +849,8 @@
    "aggressor": "Not established",
    "target": "Explosives plant",
    "casualtyNote": "20 killed and over 1,700 injured, according to RFE/RL on 23 December.",
-   "unclear": "The explosions are confirmed, the cause is not. US sources told RFE/RL that US intelligence suspects Russian military intelligence. Russia denies it, and the investigation continues."
+   "unclear": "The explosions are confirmed, the cause is not. US sources told RFE/RL that US intelligence suspects Russian military intelligence. Russia denies it, and the investigation continues.",
+   "addedAt": "2026-12-25T15:44:17Z"
   },
   {
    "id": "2026-12-07-botulism-greece",
@@ -842,7 +872,8 @@
    "country": "Greece",
    "place": "Greece",
    "title": "Suspected botulism after cosmetic injections",
-   "summary": "Three probable cases after botulinum toxin injections. The risk to the public is assessed as low."
+   "summary": "Three probable cases after botulinum toxin injections. The risk to the public is assessed as low.",
+   "addedAt": "2026-12-25T17:08:00Z"
   },
   {
    "id": "2026-11-29-spain-election",
@@ -865,7 +896,908 @@
    "place": "Madrid",
    "title": "PP largest party in Spain’s election",
    "summary": "Provisional count: PP 132 seats, PSOE 116, Vox 52. A majority takes 176. Pedro Sánchez resigned as party leader and stays on as acting prime minister.",
-   "unclear": "The source predates the final count. PP needs support from others to govern."
+   "unclear": "The source predates the final count. PP needs support from others to govern.",
+   "addedAt": "2026-12-25T17:08:00Z"
+  },
+  {
+   "id": "2026-11-16-kerch-bridge",
+   "cat": "war",
+   "date": "2026-11-16",
+   "countryId": "804",
+   "lat": 45.31,
+   "lng": 36.51,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/the-symbol-of-the-occupation-ukraine-destroys-span-of-kerch-bridge-linking-russia-with-crimea",
+     "date": "2026-11-17"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+     "date": "2026-12-25"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kerch Bridge, occupied Crimea",
+   "title": "Road span of Kerch Bridge collapses",
+   "summary": "Ukraine hit the bridge between Russia and occupied Crimea with drones and missiles. The railway kept running.",
+   "aggressor": "Ukraine",
+   "target": "Kerch Bridge",
+   "unclear": "Russia confirmed damage but gave no details.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-11-06-bomb-threats",
+   "cat": "incident",
+   "date": "2026-11-06",
+   "countryId": "372",
+   "lat": 53.35,
+   "lng": -6.26,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_European_bomb_threat_wave",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Hoax threats",
+   "country": "Ireland",
+   "place": "16 countries, shown at Dublin",
+   "title": "Wave of bomb threats against flights and media",
+   "summary": "At least 27 flights were targeted on 5 and 6 November. No explosives were found on them.",
+   "aggressor": "Not established",
+   "target": "Flights and newsrooms",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-11-02-komyshuvakha",
+   "cat": "war",
+   "date": "2026-11-02",
+   "countryId": "804",
+   "lat": 47.72,
+   "lng": 35.53,
+   "killed": 72,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "N Globe News",
+     "url": "https://nglobenews.com/en/article/ukraine-komyshuvakha-aid-centre-bombing-24-dead-2026-11-02",
+     "date": "2026-11-16"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Komyshuvakha, Zaporizhzhia region",
+   "title": "Bombs hit aid centre in Komyshuvakha",
+   "summary": "A school used to hand out aid was bombed. The search for victims took two weeks.",
+   "aggressor": "Russia",
+   "target": "Aid centre in a school",
+   "casualtyNote": "72 according to Ukraine’s interior minister. Four people were still missing on 16 November.",
+   "unclear": "Russia says it targeted Ukrainian military units. The UN attributed the bombing to Russian glide bombs.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-28-spain-train-crash",
+   "cat": "incident",
+   "date": "2026-10-28",
+   "countryId": "724",
+   "lat": 39.45,
+   "lng": -3.75,
+   "killed": 69,
+   "injured": 65,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/10-killed-train-collision-high-speed-line-spain/story?id=137633323",
+     "date": "2026-10-29"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Accident",
+   "country": "Spain",
+   "place": "Near Urda, Toledo",
+   "title": "High-speed trains collide in Spain",
+   "summary": "A train probably hit another that had stopped on the Madrid–Seville line.",
+   "casualtyNote": "At least 69 killed. At least 15 were seriously injured and more than 50 had lesser injuries.",
+   "unclear": "The investigation was not finished. Spain’s transport minister called the decision to let trains run again after a computer failure “inexplicable”.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-25-serbia-election",
+   "cat": "politics",
+   "date": "2026-10-25",
+   "countryId": "688",
+   "lat": 44.82,
+   "lng": 20.46,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "CRTA",
+     "url": "https://crta.plus/updates/final-results-2026-parliamentary-elections-serbia/",
+     "date": "2026-11-05"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Election",
+   "country": "Serbia",
+   "place": "Belgrade",
+   "title": "Student List wins majority in Serbia",
+   "summary": "It won 140 of 250 seats. President Vučić’s list won 103.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-23-prisoner-exchange",
+   "cat": "good",
+   "date": "2026-10-23",
+   "countryId": "804",
+   "lat": 50.6,
+   "lng": 28.9,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/270-ukrainian-pows-return-home-in-latest-swap-with-russia/",
+     "date": "2026-10-23"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Peace",
+   "country": "Ukraine",
+   "place": "Ukraine",
+   "title": "270 prisoners return on each side",
+   "summary": "Ukraine and Russia exchanged 270 people each. Nine of those who came back to Ukraine were civilians.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-14-istanbul-flood",
+   "cat": "disaster",
+   "date": "2026-10-14",
+   "countryId": "792",
+   "lat": 41.01,
+   "lng": 28.98,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Turkish Minute",
+     "url": "https://www.turkishminute.com/2026/10/19/istanbul-flood-death-toll-rises-to-six-one-still-missing/",
+     "date": "2026-10-19"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Flood",
+   "country": "Turkey",
+   "place": "Istanbul",
+   "title": "Record rain floods Istanbul",
+   "summary": "It was described as the heaviest rain there since records began in 1942. Eight people died, two of them in neighbouring Kocaeli.",
+   "unclear": "One person was still missing on 19 October.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-12-france-fridge-hack",
+   "cat": "incident",
+   "date": "2026-10-12",
+   "countryId": "250",
+   "lat": 47.2,
+   "lng": 2.6,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia, infrastructure disruption",
+     "url": "https://en.wikipedia.org/wiki/2026_European_infrastructure_disruption",
+     "date": "2026-11-23"
+    },
+    {
+     "name": "Brussels Signal",
+     "url": "https://brusselssignal.eu/2026/12/eu-sanctions-iranian-cyber-unit-and-irgc-commanders-over-sabotage-of-french-supermarkets-and-hydro-plants/",
+     "date": "2026-12-15"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Cyber",
+   "country": "France",
+   "place": "France",
+   "title": "Hackers switch off fridges in 700 French shops",
+   "summary": "Up to 700 supermarkets had their fridges and freezers set to heat up overnight.",
+   "aggressor": "Iran’s Revolutionary Guard, according to French intelligence",
+   "target": "Supermarkets",
+   "unclear": "Iran denies it.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-08-kramatorsk-buses",
+   "cat": "war",
+   "date": "2026-10-08",
+   "countryId": "804",
+   "lat": 48.74,
+   "lng": 37.58,
+   "killed": 33,
+   "injured": 22,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/at-least-12-dead-after-russian-glide-bomb-strikes-kramatorsk-bus-stop/",
+     "date": "2026-10-08"
+    },
+    {
+     "name": "Wikipedia, attacks on civilians",
+     "url": "https://en.wikipedia.org/wiki/Russian_attacks_on_civilians_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kramatorsk",
+   "title": "Bomb hits buses in Kramatorsk",
+   "summary": "A glide bomb hit two minibuses in the morning.",
+   "aggressor": "Russia",
+   "target": "Minibuses",
+   "casualtyNote": "33 according to the emergency service. Another source counts 30 at the buses and 3 in a nearby town.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-06-moscow-region-drones",
+   "cat": "war",
+   "date": "2026-10-06",
+   "countryId": "643",
+   "lat": 56.08,
+   "lng": 37.15,
+   "killed": 2,
+   "injured": 7,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/6/ukraine-launches-major-drone-attack-on-russias-moscow-region-killing-two",
+     "date": "2026-10-06"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Radumlya, Moscow region",
+   "title": "Two killed in drone attack near Moscow",
+   "summary": "Russian officials reported a large overnight drone attack.",
+   "aggressor": "Ukraine, according to Russian officials",
+   "target": "Moscow region",
+   "casualtyNote": "From the regional governor.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-03-latvia-election",
+   "cat": "politics",
+   "date": "2026-10-03",
+   "countryId": "428",
+   "lat": 56.95,
+   "lng": 24.11,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election",
+     "date": "2026-12-14"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Election",
+   "country": "Latvia",
+   "place": "Riga",
+   "title": "United List wins Latvia’s election",
+   "summary": "It won 41 of 100 seats. Andris Kulbergs stayed on as prime minister in a government approved in November.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-22-greenland-agreement",
+   "cat": "politics",
+   "date": "2026-09-22",
+   "countryId": "304",
+   "lat": 64.18,
+   "lng": -51.72,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_US%E2%80%93Denmark%E2%80%93Greenland_agreement",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/greenland-made-contingency-plan-for-possible-kidnap-of-pm-during-us-tensions",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Agreement",
+   "country": "Greenland",
+   "place": "Greenland, signed in New York",
+   "title": "US, Denmark and Greenland sign defence deal",
+   "summary": "The US gets a larger military presence. The deal confirms Danish sovereignty and Greenland’s right to self-determination.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-20-moscow-drones",
+   "cat": "war",
+   "date": "2026-09-20",
+   "countryId": "643",
+   "lat": 55.75,
+   "lng": 37.62,
+   "killed": 3,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/20/mass-ukrainian-drone-attack-on-moscow-kills-two-russia-says",
+     "date": "2026-09-20"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Moscow",
+   "title": "Drones hit Moscow on election day",
+   "summary": "A drone hit a 21-storey building, and an oil refinery was damaged. It was the last day of Russia’s parliamentary election.",
+   "aggressor": "Ukraine",
+   "target": "Moscow and oil facilities",
+   "casualtyNote": "From the regional governor.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-15-lithuania-drone",
+   "cat": "incident",
+   "date": "2026-09-15",
+   "countryId": "440",
+   "lat": 55.4,
+   "lng": 23.9,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/italian-fighter-jets-shoot-down-unidentified-drone-in-lithuania-2/",
+     "date": "2026-09-15"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Airspace",
+   "country": "Lithuania",
+   "place": "Lithuania",
+   "title": "NATO jets shoot down drone over Lithuania",
+   "summary": "Italian fighter jets from Šiauliai Air Base shot it down just after midnight.",
+   "aggressor": "Not established",
+   "target": "Lithuanian airspace",
+   "unclear": "The exact place is not given. The dot is approximate.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-13-sweden-election",
+   "cat": "politics",
+   "date": "2026-09-13",
+   "countryId": "752",
+   "lat": 59.33,
+   "lng": 18.07,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Election",
+   "country": "Sweden",
+   "place": "Stockholm",
+   "title": "Opposition wins narrow majority in Sweden",
+   "summary": "The four opposition parties won 176 of 349 seats, and the governing side 173. The Social Democrats were the largest party with 99.",
+   "unclear": "The source does not say who formed the government.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-09-pavlohrad-mall",
+   "cat": "war",
+   "date": "2026-09-09",
+   "countryId": "804",
+   "lat": 48.52,
+   "lng": 35.87,
+   "killed": 5,
+   "injured": 67,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia, war timeline",
+     "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Russo-Ukrainian_war_(1_September_2026_%E2%80%93_present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Pavlohrad",
+   "title": "Strike on shopping centre in Pavlohrad",
+   "summary": "The attack happened on 9 or 10 September.",
+   "aggressor": "Russia",
+   "target": "Shopping centre",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-09-novorossiysk",
+   "cat": "war",
+   "date": "2026-09-09",
+   "countryId": "643",
+   "lat": 44.72,
+   "lng": 37.77,
+   "killed": 4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia, war timeline",
+     "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Russo-Ukrainian_war_(1_September_2026_%E2%80%93_present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Novorossiysk",
+   "title": "Drones hit naval base in Novorossiysk",
+   "summary": "A fuel terminal was also hit, and a missile struck the frigate Admiral Essen.",
+   "aggressor": "Ukraine",
+   "target": "Naval base and fuel terminal",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-08-moldova-romania-drone",
+   "cat": "incident",
+   "date": "2026-09-08",
+   "countryId": "498",
+   "lat": 47.2,
+   "lng": 28.0,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "name": "Wikipedia, airspace violations",
+     "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Airspace",
+   "country": "Moldova",
+   "place": "Moldova and Romania",
+   "title": "Drone crosses Romania and crashes in Moldova",
+   "summary": "Flights at Iași airport in Romania were suspended after an alert.",
+   "aggressor": "Russia, according to the reports",
+   "target": "Moldovan and Romanian airspace",
+   "unclear": "The exact crash site is not given. The dot is approximate.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-22-heat-deaths",
+   "cat": "health",
+   "date": "2026-08-22",
+   "countryId": "276",
+   "lat": 51.2,
+   "lng": 10.4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "AFP via Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20260822/heatwave-hit-europe-logs-over-30000-excess-summer-deaths-first-figures",
+     "date": "2026-08-22"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Heatwave",
+   "country": "Germany",
+   "place": "Europe, shown at Germany",
+   "title": "Over 32,000 extra deaths in summer heat",
+   "summary": "EuroMomo counted them from mid-July to mid-August. Germany’s health institute reported about 14,000 heat deaths up to 9 August.",
+   "unclear": "The figures were provisional, and countries count in different ways.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-21-kryvyi-rih-mall",
+   "cat": "war",
+   "date": "2026-08-21",
+   "countryId": "804",
+   "lat": 47.91,
+   "lng": 33.39,
+   "killed": 16,
+   "injured": 130,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia, attacks on civilians",
+     "url": "https://en.wikipedia.org/wiki/Russian_attacks_on_civilians_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kryvyi Rih",
+   "title": "Drones hit shopping centre in Kryvyi Rih",
+   "summary": "The shopping centre was hit twice in the same attack. 23 children were among the injured.",
+   "aggressor": "Russia",
+   "target": "Shopping centre",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-18-pechenihy",
+   "cat": "war",
+   "date": "2026-08-18",
+   "countryId": "804",
+   "lat": 49.87,
+   "lng": 36.93,
+   "killed": 10,
+   "injured": 8,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia, attacks on civilians",
+     "url": "https://en.wikipedia.org/wiki/Russian_attacks_on_civilians_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Pechenihy, Kharkiv region",
+   "title": "Missile kills 10 civilians in Pechenihy",
+   "summary": "A ballistic missile hit the town in Kharkiv region.",
+   "aggressor": "Russia",
+   "target": "Civilians",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-14-latvia-drone",
+   "cat": "incident",
+   "date": "2026-08-14",
+   "countryId": "428",
+   "lat": 57.0,
+   "lng": 27.13,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/europe/2026-08-14/nato-fighter-jet-shoots-down-drone-latvia-22550042.html",
+     "date": "2026-08-14"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Airspace",
+   "country": "Latvia",
+   "place": "Rugāji",
+   "title": "NATO jets shoot down drone over Latvia",
+   "summary": "Italian Eurofighters brought it down over an unpopulated area near the Russian border.",
+   "aggressor": "Not established",
+   "target": "Latvian airspace",
+   "unclear": "NATO could not say whether the drone was Russian or Ukrainian.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-14-belgium-wildfire",
+   "cat": "disaster",
+   "date": "2026-08-14",
+   "countryId": "056",
+   "lat": 50.5,
+   "lng": 6.08,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/my-europe/2026/08/16/europe-continues-to-battle-wildfires-as-belgium-sees-biggest-blaze-in-recorded-history",
+     "date": "2026-08-16"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Wildfire",
+   "country": "Belgium",
+   "place": "High Fens",
+   "title": "Belgium’s largest recorded wildfire",
+   "summary": "About 3,000 hectares burned in the High Fens nature reserve. About 600 people were asked to leave.",
+   "unclear": "The start date is approximate.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-10-nizhnekamsk",
+   "cat": "war",
+   "date": "2026-08-10",
+   "countryId": "643",
+   "lat": 55.63,
+   "lng": 51.82,
+   "killed": 13,
+   "injured": 39,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/8/10/at-least-13-killed-in-ukrainian-drone-attack-on-russias-nizhnekamsk",
+     "date": "2026-08-10"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Nizhnekamsk, Tatarstan",
+   "title": "Drone attack on Nizhnekamsk kills 13",
+   "summary": "Ukraine said it hit an oil facility. A child was among those killed, according to Russian authorities.",
+   "aggressor": "Ukraine",
+   "target": "Oil facility",
+   "casualtyNote": "From Russian authorities.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-08-huesca-wildfire",
+   "cat": "disaster",
+   "date": "2026-08-08",
+   "countryId": "724",
+   "lat": 42.35,
+   "lng": -0.73,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/my-europe/2026/08/16/europe-continues-to-battle-wildfires-as-belgium-sees-biggest-blaze-in-recorded-history",
+     "date": "2026-08-16"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Wildfire",
+   "country": "Spain",
+   "place": "Las Peñas de Riglos, Huesca",
+   "title": "Large wildfire in Aragon",
+   "summary": "The fire spread to up to 16,600 hectares by 16 August.",
+   "unclear": "The start date is approximate.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-08-bulgaria-drone",
+   "cat": "incident",
+   "date": "2026-08-08",
+   "countryId": "100",
+   "lat": 43.7,
+   "lng": 27.9,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "name": "Wikipedia, airspace violations",
+     "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Airspace",
+   "country": "Bulgaria",
+   "place": "Near the Romanian border",
+   "title": "Drone explodes near gas pipeline in Bulgaria",
+   "summary": "Bulgaria’s defence ministry said the drone was probably Ukrainian.",
+   "aggressor": "Ukraine, probably, according to Bulgaria",
+   "target": "Bulgarian airspace",
+   "unclear": "Ukraine denied targeting Bulgaria.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-04-leipzig-drone",
+   "cat": "incident",
+   "date": "2026-08-04",
+   "countryId": "276",
+   "lat": 51.42,
+   "lng": 12.24,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/1/germany-accuses-russia-of-drone-attack-on-leipzig-airport",
+     "date": "2026-09-01"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Sabotage",
+   "country": "Germany",
+   "place": "Leipzig/Halle Airport",
+   "title": "Drone with explosives found at Leipzig airport",
+   "summary": "It was found near a Ukrainian cargo plane and defused. Germany later closed Russia’s consulate general in Bonn.",
+   "aggressor": "Russia, according to the German government",
+   "target": "Airport",
+   "unclear": "Russia rejects the accusation. Putin suggested the evidence was fabricated.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-30-poland-crater",
+   "cat": "incident",
+   "date": "2026-07-30",
+   "countryId": "616",
+   "lat": 50.9,
+   "lng": 22.6,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "name": "Notes from Poland",
+     "url": "https://notesfrompoland.com/2026/07/30/unidentified-object-crashes-in-poland-after-russian-attack-on-ukraine/",
+     "date": "2026-07-30"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Airspace",
+   "country": "Poland",
+   "place": "Lublin province",
+   "title": "Missile leaves crater in Polish field",
+   "summary": "It came down about 100 km inside Poland during a Russian attack on Ukraine. Nobody was reported hurt.",
+   "aggressor": "Russia, probably, according to Poland’s prime minister",
+   "target": "Polish airspace",
+   "unclear": "Investigators still had to confirm the missile type and who launched it.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-30-ceuta-crossing",
+   "cat": "incident",
+   "date": "2026-07-30",
+   "countryId": "724",
+   "lat": 35.89,
+   "lng": -5.31,
+   "killed": 57,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/31/spain-pm-to-visit-ceuta-after-19-migrants-die-breaching-border-from-morocco",
+     "date": "2026-07-31"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Migration",
+   "country": "Spain",
+   "place": "Ceuta",
+   "title": "At least 57 die in mass crossing to Ceuta",
+   "summary": "About 60,000 people crossed from Morocco within a day, according to the regional president. Many swam around the border barrier.",
+   "casualtyNote": "At least 57 according to the Spanish government on 31 July.",
+   "unclear": "The cause of the sudden crossing is disputed, and there was no official breakdown of how people died.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-25-berlin-pride",
+   "cat": "incident",
+   "date": "2026-07-25",
+   "countryId": "276",
+   "lat": 52.51,
+   "lng": 13.36,
+   "killed": 1,
+   "injured": 29,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Berlin_Pride_attack",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Terror",
+   "country": "Germany",
+   "place": "Tiergarten, Berlin",
+   "title": "Car driven into crowd at Berlin Pride",
+   "summary": "A man drove into people on a path during Berlin Pride. Police shot him dead the next day.",
+   "aggressor": "A lone attacker. Investigators believed he was an Islamist with links to ISIS",
+   "target": "People at Berlin Pride",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-24-kyiv-arms-exhibition",
+   "cat": "war",
+   "date": "2026-07-24",
+   "countryId": "804",
+   "lat": 50.35,
+   "lng": 30.7,
+   "killed": 10,
+   "injured": 100,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia, war timeline",
+     "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Russo-Ukrainian_war_(1_June_2026_%E2%80%93_31_August_2026)",
+     "date": "2026-11-30"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kyiv area",
+   "title": "Missile hits arms exhibition near Kyiv",
+   "summary": "A ballistic missile struck a military training ground during an arms exhibition.",
+   "aggressor": "Russia",
+   "target": "Arms exhibition",
+   "casualtyNote": "At least 10 killed and about 100 injured.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-24-buzau-drone",
+   "cat": "incident",
+   "date": "2026-07-24",
+   "countryId": "642",
+   "lat": 45.15,
+   "lng": 26.82,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "name": "Wikipedia, airspace violations",
+     "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Airspace",
+   "country": "Romania",
+   "place": "Buzău",
+   "title": "Romanian F-16 shoots down drone",
+   "summary": "It was reported as the first drone shot down in Romanian airspace. Prosecutors said it was a Russian Shahed-type drone.",
+   "aggressor": "Russia, according to Romanian prosecutors",
+   "target": "Romanian airspace",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-02-kyiv-attack",
+   "cat": "war",
+   "date": "2026-07-02",
+   "countryId": "804",
+   "lat": 50.45,
+   "lng": 30.52,
+   "killed": 31,
+   "injured": 102,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/explosions-rock-kyiv-as-ukraine-braces-for-russias-next-bombardment/",
+     "date": "2026-07-04"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kyiv",
+   "title": "Massive attack on Kyiv kills 31",
+   "summary": "Russia launched 74 missiles and 496 long-range drones overnight, most of them at Kyiv, according to Ukraine’s air force.",
+   "aggressor": "Russia",
+   "target": "Kyiv",
+   "casualtyNote": "From Ukraine’s State Emergency Service.",
+   "unclear": "The Kremlin says only military or “quasi-military” targets were hit.",
+   "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-01-thessaloniki-firebombs",
+   "cat": "incident",
+   "date": "2026-07-01",
+   "countryId": "300",
+   "lat": 40.64,
+   "lng": 22.94,
+   "killed": 1,
+   "injured": 4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Wikipedia, terrorist incidents",
+     "url": "https://en.wikipedia.org/wiki/List_of_terrorist_incidents_in_2026",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:32:47Z",
+   "type": "Attack",
+   "country": "Greece",
+   "place": "Thessaloniki",
+   "title": "Firebombs thrown at homes of party members",
+   "summary": "Homes of members of the ruling New Democracy party were attacked. Two suspects were arrested.",
+   "aggressor": "Two suspects arrested",
+   "target": "Members of New Democracy",
+   "addedAt": "2026-12-25T17:32:47Z"
   }
  ]
 }

@@ -9,7 +9,7 @@ from pathlib import Path
 CATS = {"war", "incident", "threat", "politics", "good", "health", "disaster"}
 CERTAINTY = {"Confirmed", "Likely", "Claimed by one side"}
 NEED = ["type", "country", "place", "title", "summary"]
-OPTIONAL = ["role", "aggressor", "target", "casualtyNote", "unclear", "fromId", "fromLat", "fromLng"]
+OPTIONAL = ["role", "aggressor", "target", "casualtyNote", "unclear", "fromId", "fromLat", "fromLng", "addedAt"]
 number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
 
 folder, last_run = Path(sys.argv[1]), sys.argv[2]
