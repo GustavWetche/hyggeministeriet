@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A globe with news on the war between Russia and Ukraine, and who supports each side.">
+<title>Ukraine Russia war globe</title>
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+html{scroll-padding-top:12px}body{margin:0}[hidden]{display:none!important}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131514);--ink:light-dark(#151817,#f0eee6);--soft:light-dark(#55605d,#a9b0aa);--line:light-dark(#d5d9d5,#343a37);--sea:light-dark(#1f5666,#143844);--land:light-dark(#eadfc4,#8e8873);--edge:light-dark(#a8987a,#4b4739);--hot:light-dark(#cf2318,#ff5a48);--hit:light-dark(#fbe6e2,#3b1d19);--ally:light-dark(#2353b8,#6f9bff);--mid:light-dark(#7ea0e6,#3f63b0);--pale:light-dark(#c3a13a,#d9b957)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;padding-block:20px 40px;padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.05;margin:0}h2{font-size:26px;line-height:1.1;margin:0 0 12px}h3{font-size:18px;line-height:1.3;margin:4px 0 6px}p{margin:0 0 10px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:14px}
+#fresh{color:var(--soft);font-size:14px;margin:4px 0 0}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}
+#stage{position:sticky;top:12px;align-self:start}
+#globe{display:block;width:100%;height:min(78vh,760px);touch-action:none;cursor:grab;border-radius:8px}
+#globe:active{cursor:grabbing}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+#zoom{position:absolute;right:8px;top:8px;display:grid;gap:6px}#zoom button{width:44px;padding:0;background:var(--bg);font-size:20px}
+.key{font-size:14px;color:var(--soft);margin-top:8px}
+#lands{margin-bottom:22px}#lands button b{color:var(--hot);margin-left:6px}
+article{border-top:1px solid var(--line);padding:16px 0}article.on{background:var(--hit);margin-inline:-12px;padding-inline:12px}
+.meta{font-size:14px;color:var(--soft)}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0 0 10px;font-size:15px}dt{color:var(--soft)}dd{margin:0}
+a{color:inherit;text-underline-offset:3px}.src{font-size:14px;overflow-wrap:anywhere}
+.tag{font-weight:700}.tag.no{color:var(--hot)}
+.don{display:block;width:100%;border:0;border-top:1px solid var(--line);border-radius:0;padding:9px 0;text-align:left}.don span{display:flex;justify-content:space-between;gap:12px}.don:hover b{text-decoration:underline}
+.bar{display:flex;height:9px;margin-top:5px}.bar i{display:block}.mil{background:var(--ally)}.fin{background:var(--mid)}.hum{background:var(--pale)}.sw{display:inline-block;width:12px;height:12px;margin:0 5px 0 12px}.sw:first-child{margin-left:0}
+.side{margin:26px 0 8px;font-size:21px}.side:first-child{margin-top:0}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);gap:16px}#stage{position:relative;top:0}#globe{height:min(56vh,100vw)}}
+</style>
+</head>
+<body>
+<header><div><h1>War globe</h1><p id="fresh">Loading news …</p></div>
+<div class="row"><div class="row" id="mode" role="group" aria-label="View"><button id="mn" data-m="n" aria-pressed="true">News</button><button id="ms" data-m="s" aria-pressed="false">Support</button></div><div class="row" id="span" role="group" aria-label="Period"><button id="d2" data-d="2" aria-pressed="false">2 days</button><button id="d7" data-d="7" aria-pressed="true">7 days</button><button id="d30" data-d="30" aria-pressed="false">30 days</button></div></div></header>
+<main><div id="stage"><canvas id="globe" tabindex="0" role="img" aria-label="Globe with events. Use the arrow keys to turn it. The countries are also listed as buttons beside it."></canvas>
+<div id="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+<p class="key" id="ks" hidden>Blue: supports Ukraine, darker means more money. Red: supports Russia. Grey: the two countries at war. No colour: no recorded support.</p>
+<p class="key" id="kn">Blinking: new within two days. Steady dot: older. Borders are the internationally recognised ones, so Crimea and the occupied areas are shown as Ukraine.</p>
+<p class="key">The front line hour by hour: <a href="https://deepstatemap.live/en" target="_blank" rel="noopener">DeepStateMap</a>, <a href="https://liveuamap.com" target="_blank" rel="noopener">Liveuamap</a></p>
+<p class="key"><b>This page is updated automatically by AI, and nobody checks each entry before it appears.</b> It can contain mistakes. Check the linked sources before you rely on it. <a href="https://github.com/GustavWetche/hyggeministeriet/issues" target="_blank" rel="noopener">Report an error</a></p></div>
+<section id="panel" aria-live="polite"><h2 id="ttl">Countries with news</h2><div class="row" id="lands"></div><div id="list"></div></section></main>
+<script src="d3.min.js"></script>
+<script src="topojson-client.min.js"></script>
+<script>
+{
+document.documentElement.lang='en';
+const $=s=>document.querySelector(s),cv=$('#globe'),cx=cv.getContext('2d'),base=document.createElement('canvas'),bx=base.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+let ev=[],days=7,land=null,pick=null,lo=null,hi=null,moving=false,W=0,H=0,D=1,zoom=1,hot=[],state='load',meta=null,mode='n',sup=null,by='tot',all=false;
+const pr=d3.geoOrthographic().rotate([-32,-52]).clipAngle(90).precision(.4);
+const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+const age=e=>{const[y,m,d]=String(e.date).split('-').map(Number),n=new Date();return Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(y,m-1,d))/864e5)};
+const shown=()=>ev.filter(e=>age(e)<=days);
+const id3=v=>String(v).padStart(3,'0');
+const css=v=>{const s=el('i');s.style.color=`var(${v})`;document.body.append(s);const c=getComputedStyle(s).color;s.remove();return c};
+let C={};const colors=()=>{C={};for(const k of['bg','ink','sea','land','edge','hot','ally'])C[k]=css('--'+k)};
+function draw(){
+ if(!W)return;const w=(moving?lo:hi)||lo;
+ pr.translate([W/2,H/2]).scale(Math.min(W,H)/2*.96*zoom);
+ bx.setTransform(D,0,0,D,0,0);bx.clearRect(0,0,W,H);
+ const p=d3.geoPath(pr,bx);
+ bx.beginPath();p({type:'Sphere'});bx.fillStyle=C.sea;bx.fill();
+ hot=[];
+ if(w){bx.beginPath();p(w.all);bx.fillStyle=C.land;bx.fill();
+  if(mode==='s'){if(sup){const u=new Map(sup.ua.map(x=>[x.id,x])),r=new Set(sup.ru.map(x=>x.id));
+   for(const f of w.f){const i=f.id&&id3(f.id);if(!i)continue;let c=null,o=1;if(i==='804'||i==='643'){c=C.ink;o=.5}else if(r.has(i)){c=C.hot;o=.85}else if(u.has(i)){c=C.ally;o=Math.max(.12,Math.min(.95,.28+.23*Math.log10(Math.max(.2,u.get(i).tot))))}
+    if(c){bx.beginPath();p(f);bx.globalAlpha=o;bx.fillStyle=c;bx.fill();bx.globalAlpha=1}
+    if(i===land){bx.beginPath();p(f);bx.strokeStyle=C.ink;bx.lineWidth=2.5;bx.stroke()}}}}
+  else{
+  const s=shown(),live=new Set(s.filter(e=>age(e)<=2).map(e=>id3(e.countryId))),ids=new Set(s.map(e=>id3(e.countryId)));
+  for(const f of w.f){const i=f.id&&id3(f.id);if(ids.has(i)){const q=new Path2D();d3.geoPath(pr,q)(f);if(live.has(i))hot.push(q);bx.globalAlpha=.3;bx.fillStyle=C.hot;bx.fill(q);bx.globalAlpha=1}
+   if(land&&i===land){bx.beginPath();p(f);bx.strokeStyle=C.ink;bx.lineWidth=2.5;bx.stroke()}}
+  }
+  bx.beginPath();p(w.b);bx.strokeStyle=C.edge;bx.lineWidth=.8;bx.stroke();}
+ paint(performance.now());
+}
+const seen=e=>d3.geoDistance([+e.lng,+e.lat],[-pr.rotate()[0],-pr.rotate()[1]])<1.5;
+function paint(t){
+ cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);cx.drawImage(base,0,0);cx.setTransform(D,0,0,D,0,0);
+ const k=calm.matches?.5:(t%1800)/1800;
+ cx.fillStyle=C.hot;cx.globalAlpha=calm.matches?.15:.35*(.5+.5*Math.sin(k*2*Math.PI));for(const q of hot)cx.fill(q);cx.globalAlpha=1;if(mode==='s')return;
+ for(const e of shown()){if(!seen(e))continue;const[x,y]=pr([+e.lng,+e.lat]);
+  if(age(e)<=2){cx.globalAlpha=1-k;cx.strokeStyle=C.hot;cx.lineWidth=2.5;cx.beginPath();cx.arc(x,y,6+k*18,0,7);cx.stroke();cx.globalAlpha=1}
+  cx.beginPath();cx.arc(x,y,e.id===pick?9:6,0,7);cx.fillStyle=C.hot;cx.fill();cx.lineWidth=2;cx.strokeStyle='#fff';cx.stroke()}
+}
+let last=0;const loop=t=>{if(t-last>33&&!document.hidden&&!calm.matches){last=t;paint(t)}requestAnimationFrame(loop)};
+function size(){W=cv.clientWidth;H=cv.clientHeight;D=Math.min(devicePixelRatio||1,2);for(const c of[cv,base]){c.width=W*D;c.height=H*D}draw()}
+let settle;const turned=()=>{moving=true;draw();clearTimeout(settle);settle=setTimeout(()=>{moving=false;draw()},160)};
+const setZoom=z=>{zoom=Math.max(.9,Math.min(9,z));turned()};
+function fly(lng,lat){const a=pr.rotate(),b=[-lng,-lat],f=d3.interpolate(a,[a[0]+((b[0]-a[0]+540)%360+360)%360-180,b[1],0]);if(calm.matches){pr.rotate(f(1));draw();return}
+ const s=performance.now();const go=t=>{const k=Math.min(1,Math.max(0,(t-s)/600));pr.rotate(f(d3.easeCubicInOut(k)));turned();if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)}
+const pts=new Map();let trav=0,gap=0;
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===1)trav=0;gap=0});
+cv.addEventListener('pointermove',e=>{const o=pts.get(e.pointerId);if(!o)return;const n=[e.clientX,e.clientY];pts.set(e.pointerId,n);
+ if(pts.size===2){const[a,b]=[...pts.values()],g=Math.hypot(a[0]-b[0],a[1]-b[1]);if(gap)setZoom(zoom*g/gap);gap=g;trav=99;return}
+ const dx=n[0]-o[0],dy=n[1]-o[1];trav+=Math.abs(dx)+Math.abs(dy);if(trav<5)return;const r=pr.rotate(),k=57/pr.scale();pr.rotate([r[0]+dx*k,Math.max(-85,Math.min(85,r[1]-dy*k))]);turned()});
+const up=e=>{if(!pts.delete(e.pointerId))return;gap=0;if(e.type==='pointerup'&&trav<5)hit(e)};
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',e=>{e.preventDefault();setZoom(zoom*Math.exp(-e.deltaY*.0015))},{passive:false});
+cv.addEventListener('keydown',e=>{const m={ArrowLeft:[8,0],ArrowRight:[-8,0],ArrowUp:[0,-8],ArrowDown:[0,8]}[e.key];if(!m)return;e.preventDefault();const r=pr.rotate();pr.rotate([r[0]+m[0],Math.max(-85,Math.min(85,r[1]+m[1]))]);turned()});
+$('#zin').onclick=()=>setZoom(zoom*1.4);$('#zout').onclick=()=>setZoom(zoom/1.4);
+function hit(e){const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;let best=null,bd=20;
+ if(mode==='n')for(const v of shown()){if(!seen(v))continue;const q=pr([+v.lng,+v.lat]),d=Math.hypot(q[0]-x,q[1]-y);if(d<bd){bd=d;best=v}}
+ if(best){pick=best.id;choose(id3(best.countryId),false);return}
+ if(Math.hypot(x-W/2,y-H/2)>pr.scale())return;const g=pr.invert([x,y]);const f=lo&&(hi||lo).f.find(f=>d3.geoContains(f,g));pick=null;choose(f&&f.id?id3(f.id):null,false)}
+const spot=i=>{const f=(lo?.f||[]).find(f=>f.id&&id3(f.id)===i)||(hi?.f||[]).find(f=>f.id&&id3(f.id)===i);if(!f)return;const g=f.geometry;return d3.geoCentroid(g.type==='MultiPolygon'?{type:'Polygon',coordinates:g.coordinates.reduce((a,b)=>d3.geoArea({type:'Polygon',coordinates:a})>d3.geoArea({type:'Polygon',coordinates:b})?a:b)}:g)};
+function choose(i,go=true){land=i;if(mode==='s'){render();draw();const c=go&&i&&spot(i);if(c)fly(...c);return}const s=shown().find(e=>id3(e.countryId)===i);render();draw();if(go&&s)fly(+s.lng,+s.lat);const a=$('article.on');if(a)a.scrollIntoView({block:'nearest'})}
+const num=v=>typeof v==='number'?String(v):'not reported';
+function card(e){const a=el('article',e.id===pick?'on':'');const[y,m,d]=String(e.date).split('-').map(Number);
+ a.append(el('div','meta',`${new Date(y,m-1,d).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})} · ${e.place}, ${e.country}`),el('h3','',e.title),el('p','',e.summary));
+ const l=el('dl'),r=(k,v,c)=>{if(v)l.append(el('dt','',k),el('dd',c,v))};
+ r('Attacker',e.aggressor);r('Target',e.target);r('Country role',e.role);r('Killed',num(e.killed));r('Injured',num(e.injured));r('About the figures',e.casualtyNote);
+ r('Certainty',e.certainty,'tag'+(e.certainty==='Confirmed'?'':' no'));r('Unclear',e.unclear);a.append(l);
+ const p=el('p','src','Sources: ');(Array.isArray(e.sources)?e.sources:[]).forEach((s,i)=>{if(!String(s.url).startsWith('https://'))return;if(i)p.append(', ');const k=el('a','',`${s.name} (${s.date})`);k.href=s.url;k.target='_blank';k.rel='noopener';p.append(k)});a.append(p);return a}
+const kr=v=>'DKK '+(v>=100?Math.round(v)+' bn':v>=1?v.toFixed(1)+' bn':v>=.001?Math.round(v*1000)+' m':'0');
+const links=a=>{const p=el('p','src','Sources: ');a.forEach((s,i)=>{if(!String(s.url).startsWith('https://'))return;if(i)p.append(', ');const k=el('a','',`${s.name} (${s.date})`);k.href=s.url;k.target='_blank';k.rel='noopener';p.append(k)});return p};
+const KIEL={name:'Kiel Institute via DataHub',url:'https://datahub.io/core/ukraine-military-aid',date:'2026-10-31'};
+function rows(a){const l=el('dl');for(const[k,v]of a)if(v)l.append(el('dt','',k),el('dd','',v));return l}
+function renderSup(){
+ const box=$('#lands'),o=$('#list');box.replaceChildren();o.replaceChildren();$('#fresh').textContent=sup?`Figures for Ukraine through ${sup.asOf}`:'Loading figures …';
+ const B=(t,on,f)=>{const k=el('button','',t);k.setAttribute('aria-pressed',String(on));k.onclick=f;box.append(k)};
+ if(!sup){$('#ttl').textContent='Who supports whom';return}
+ if(land!=null){B('Back to overview',false,()=>choose(null));const u=sup.ua.find(x=>x.id===land),r=sup.ru.find(x=>x.id===land),f=(hi||lo)?.f.find(f=>f.id&&id3(f.id)===land);
+  $('#ttl').textContent=u?.name||r?.name||f?.properties.name||'Country';
+  if(u){o.append(el('h3','','Supports Ukraine'),rows([['Total',kr(u.tot)],['Share of GDP',u.pct+'% of 2021 GDP'],['Military',kr(u.mil)],['Financial',kr(u.fin)],['Humanitarian',kr(u.hum)],['Heavy weapons',u.arms.length?u.arms.join(', ')+' (allocated)':'None recorded'],['Know-how',u.know||'Not tallied']]),links([KIEL,...(u.src||[])]))}
+  else if(r)o.append(el('h3','','Supports Russia: '+r.short[0].toLowerCase()+r.short.slice(1)),rows(r.rows),links(r.src));
+  else o.append(el('p','',land==='804'||land==='643'?'At war. Choose another country to see who it supports.':'The sources record no support for either side.'));return}
+ $('#ttl').textContent='Who supports whom';B('By amount',by==='tot',()=>{by='tot';render()});B('By share of GDP',by==='pct',()=>{by='pct';render()});
+ const s=[...sup.ua].sort((a,b)=>b[by]-a[by]),mx=s[0][by];
+ o.append(el('h3','side',`Ukraine: about DKK ${(Math.round(sup.ua.reduce((a,x)=>a+x.tot,0)/10)*10).toLocaleString('en-GB')} bn from ${sup.ua.length} donors`));
+ const k=el('p','meta');for(const[c,t]of[['mil','Military'],['fin','Financial'],['hum','Humanitarian']])k.append(el('i','sw '+c),t);o.append(k);
+ for(const x of all?s:s.slice(0,12)){const b=el('button','don'),t=el('span');t.append(el('b','',x.name),el('span','',by==='tot'?kr(x.tot):x.pct+'%'));const r=el('div','bar');for(const c of['mil','fin','hum']){const i=el('i',c);i.style.width=100*x[by]/mx*(x.tot?x[c]/x.tot:0)+'%';r.append(i)}b.append(t,r);b.onclick=()=>choose(x.id);o.append(b)}
+ const m=el('button','',all?'Show fewer':`Show all ${s.length}`);m.onclick=()=>{all=!all;render()};o.append(m);
+ o.append(el('h3','side','Russia: four countries, no combined total'));
+ for(const x of sup.ru){const b=el('button','don'),t=el('span');t.append(el('b','',x.name),el('span','',x.short));b.append(t);b.onclick=()=>choose(x.id);o.append(b)}
+ o.append(el('p','meta','The two sides cannot be compared krone for krone. Support for Ukraine is publicly allocated. Support for Russia is mostly sales and rests on estimates. Countries that only trade with Russia are left out. The EU institutions’ money comes from member states and loans. Converted at DKK 7.46 per euro and DKK 7.00 per dollar.'),links([KIEL]))}
+function render(){if(mode==='s'){renderSup();return}
+ const s=shown().sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.updatedAt).localeCompare(String(a.updatedAt))),m=new Map();for(const e of s){const i=id3(e.countryId);m.set(i,{n:(m.get(i)?.n||0)+1,name:e.country})}
+ const box=$('#lands');box.replaceChildren();const b=(t,i,n)=>{const k=el('button','',t);if(n)k.append(el('b','',n));k.setAttribute('aria-pressed',String(land===i));k.onclick=()=>{pick=null;choose(i)};box.append(k)};
+ b('All',null);for(const[i,v]of m)b(v.name,i,v.n);
+ const f=land&&lo?.f.find(f=>f.id&&id3(f.id)===land)||land&&hi?.f.find(f=>f.id&&id3(f.id)===land);
+ $('#ttl').textContent=land?(m.get(land)?.name||f?.properties.name||'Country'):'Countries with news';
+ const q=land?s.filter(e=>id3(e.countryId)===land):s,o=$('#list');o.replaceChildren(...q.map(card));
+ if(!q.length)o.append(el('p','',state==='load'?'Loading news …':state==='off'?'The news could not be loaded. Try again in a moment.':land?'No recorded events here in this period.':'No events in this period. Choose a longer one.'));
+ const u=meta?.lastRun&&new Date(meta.lastRun);$('#fresh').textContent=u&&!isNaN(u)?`Last updated ${u.toLocaleString('en-GB',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}`:state==='load'?'Loading news …':'Not updated yet';
+}
+for(const k of document.querySelectorAll('#span button'))k.onclick=()=>{days=+k.dataset.d;for(const o of document.querySelectorAll('#span button'))o.setAttribute('aria-pressed',String(o===k));render();draw()};
+for(const k of document.querySelectorAll('#mode button'))k.onclick=()=>{mode=k.dataset.m;land=null;pick=null;for(const o of document.querySelectorAll('#mode button'))o.setAttribute('aria-pressed',String(o===k));const s=mode==='s';$('#span').hidden=s;$('#kn').hidden=s;$('#ks').hidden=!s;render();draw()};
+fetch('support.json').then(r=>r.json()).then(j=>{sup=j;if(mode==='s'){render();draw()}}).catch(()=>{});
+const world=async r=>{const t=await(await fetch(`world-${r}.json`)).json(),o=t.objects.countries;return{f:topojson.feature(t,o).features,all:topojson.merge(t,o.geometries),b:topojson.mesh(t,o,(a,b)=>a!==b)}};
+async function data(){
+ try{const r=await fetch('events.json',{cache:'no-cache'});if(!r.ok)throw 0;const j=await r.json();ev=j.events;meta={lastRun:j.lastRun};state='ok';if(mode==='n')render();draw()}
+ catch{if(!ev.length){state='off';render()}}
+}
+setInterval(()=>{if(!document.hidden)data()},3e5);
+const theme=()=>{colors();draw()};
+const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
+colors();const ro=new ResizeObserver(size);ro.observe(cv);render();requestAnimationFrame(loop);data();
+world('110m').then(w=>{lo=w;render();draw();return world('50m')}).then(w=>{hi=w;draw()}).catch(()=>{});
+}
+</script>
+</body>
+</html>
