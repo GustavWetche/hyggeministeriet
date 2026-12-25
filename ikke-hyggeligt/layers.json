@@ -1,0 +1,647 @@
+{
+ "war": [
+  {
+   "ids": [
+    "804",
+    "643"
+   ],
+   "name": "Russia–Ukraine war",
+   "text": "UCDP counted at least 94,700 deaths in 2025, more than in any other conflict that year.",
+   "sources": [
+    {
+     "name": "Uppsala University, UCDP",
+     "url": "https://www.uu.se/en/news/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states",
+     "date": "2026-06-09"
+    }
+   ]
+  }
+ ],
+ "frozen": [
+  {
+   "ids": [
+    "498"
+   ],
+   "name": "Transnistria, Moldova",
+   "text": "A ceasefire has held since 1992. About 1,500 Russian soldiers are in the breakaway region.",
+   "sources": [
+    {
+     "name": "Modern Diplomacy",
+     "url": "https://moderndiplomacy.eu/2026/11/02/ukraine-ceasefire-freeze-korea-cyprus-transnistria-karabakh/",
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "196"
+   ],
+   "name": "Cyprus",
+   "text": "Divided since 1974. UN peacekeepers patrol the buffer zone. The two leaders agreed on confidence-building measures in November 2026.",
+   "sources": [
+    {
+     "name": "Modern Diplomacy",
+     "url": "https://moderndiplomacy.eu/2026/11/02/ukraine-ceasefire-freeze-korea-cyprus-transnistria-karabakh/",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "Crisis Group",
+     "url": "https://www.crisisgroup.org/sites/default/files/crisiswatch/crisiswatch-november-2026-europe-and-central-asia.pdf",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "268"
+   ],
+   "name": "Abkhazia and South Ossetia, Georgia",
+   "text": "Russian forces are there without Georgia’s consent, according to the EU. An EU mission monitors the situation.",
+   "sources": [
+    {
+     "name": "EU External Action Service",
+     "url": "https://www.eeas.europa.eu/eeas/georgia-statement-spokesperson-marking-18-years-outbreak-war-between-russia-and-georgia_en",
+     "date": "2026-08-07"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "051",
+    "031"
+   ],
+   "name": "Armenia–Azerbaijan",
+   "text": "Relations are improving, but no peace treaty has been signed. Azerbaijan first wants Armenia to change its constitution.",
+   "sources": [
+    {
+     "name": "Hetq",
+     "url": "https://hetq.am/en/article/185073",
+     "date": "2026-10-28"
+    },
+    {
+     "name": "Crisis Group",
+     "url": "https://www.crisisgroup.org/sites/default/files/crisiswatch/crisiswatch-november-2026-europe-and-central-asia.pdf",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "XKX",
+    "688"
+   ],
+   "name": "Kosovo–Serbia",
+   "text": "Relations are not normalised. Crisis Group noted rising tension in Kosovo in November 2026.",
+   "sources": [
+    {
+     "name": "Crisis Group",
+     "url": "https://www.crisisgroup.org/sites/default/files/crisiswatch/crisiswatch-november-2026-europe-and-central-asia.pdf",
+     "date": "2026-11-30"
+    }
+   ]
+  }
+ ],
+ "alliances": [
+  {
+   "key": "nato",
+   "name": "NATO",
+   "guarantee": true,
+   "members": [
+    "008",
+    "056",
+    "100",
+    "124",
+    "191",
+    "203",
+    "208",
+    "233",
+    "246",
+    "250",
+    "276",
+    "300",
+    "348",
+    "352",
+    "380",
+    "428",
+    "440",
+    "442",
+    "499",
+    "528",
+    "807",
+    "578",
+    "616",
+    "620",
+    "642",
+    "703",
+    "705",
+    "724",
+    "752",
+    "792",
+    "826",
+    "840"
+   ],
+   "text": "An armed attack on one member is considered an attack on all. Each member decides what help it gives. Greenland and the Faroe Islands are covered through Denmark.",
+   "sources": [
+    {
+     "name": "NATO, Article 5",
+     "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "Clash Report, member list",
+     "url": "https://clashreport.com/world/articles/nato-countries-list-members-map-itpyf3yrpj",
+     "date": "2026-12-15"
+    }
+   ],
+   "also": [
+    "304",
+    "234"
+   ]
+  },
+  {
+   "key": "eu",
+   "name": "EU",
+   "guarantee": true,
+   "members": [
+    "040",
+    "056",
+    "100",
+    "191",
+    "196",
+    "203",
+    "208",
+    "233",
+    "246",
+    "250",
+    "276",
+    "300",
+    "348",
+    "372",
+    "380",
+    "428",
+    "440",
+    "442",
+    "470",
+    "528",
+    "616",
+    "620",
+    "642",
+    "703",
+    "705",
+    "724",
+    "752"
+   ],
+   "text": "Members must help one another with all the means in their power if one is attacked. Neutral members may keep their own policy.",
+   "sources": [
+    {
+     "name": "Wikipedia, Article 42.7",
+     "url": "https://en.wikipedia.org/wiki/Common_Security_and_Defence_Policy",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "csto",
+   "name": "CSTO",
+   "guarantee": true,
+   "members": [
+    "112",
+    "398",
+    "417",
+    "643",
+    "762"
+   ],
+   "text": "An attack on one member is seen as an attack on all. Armenia has frozen its membership and is not shown.",
+   "sources": [
+    {
+     "name": "Wikipedia, CSTO",
+     "url": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "Armenpress",
+     "url": "https://armenpress.am/en/article/1263627",
+     "date": "2026-10-23"
+    }
+   ]
+  },
+  {
+   "key": "jef",
+   "name": "JEF",
+   "guarantee": false,
+   "members": [
+    "826",
+    "208",
+    "233",
+    "246",
+    "352",
+    "428",
+    "440",
+    "528",
+    "578",
+    "752"
+   ],
+   "text": "A British-led force that can act quickly together. It is cooperation, with no defence promise recorded in the source.",
+   "sources": [
+    {
+     "name": "Wikipedia, JEF",
+     "url": "https://en.wikipedia.org/wiki/Joint_Expeditionary_Force",
+     "date": "2026-11-02"
+    }
+   ]
+  }
+ ],
+ "freedom": {
+  "title": "Press freedom 2026",
+  "countries": [
+   {
+    "id": "578",
+    "name": "Norway",
+    "score": 92.72
+   },
+   {
+    "id": "528",
+    "name": "Netherlands",
+    "score": 88.92
+   },
+   {
+    "id": "233",
+    "name": "Estonia",
+    "score": 88.54
+   },
+   {
+    "id": "208",
+    "name": "Denmark",
+    "score": 88.47
+   },
+   {
+    "id": "752",
+    "name": "Sweden",
+    "score": 87.61
+   },
+   {
+    "id": "246",
+    "name": "Finland",
+    "score": 86.22
+   },
+   {
+    "id": "372",
+    "name": "Ireland",
+    "score": 85.93
+   },
+   {
+    "id": "756",
+    "name": "Switzerland",
+    "score": 84.83
+   },
+   {
+    "id": "442",
+    "name": "Luxembourg",
+    "score": 84.14
+   },
+   {
+    "id": "620",
+    "name": "Portugal",
+    "score": 83.71
+   },
+   {
+    "id": "203",
+    "name": "Czechia",
+    "score": 83.01
+   },
+   {
+    "id": "352",
+    "name": "Iceland",
+    "score": 82.77
+   },
+   {
+    "id": "438",
+    "name": "Liechtenstein",
+    "score": 82.62
+   },
+   {
+    "id": "276",
+    "name": "Germany",
+    "score": 82.17
+   },
+   {
+    "id": "440",
+    "name": "Lithuania",
+    "score": 81.34
+   },
+   {
+    "id": "056",
+    "name": "Belgium",
+    "score": 81.17
+   },
+   {
+    "id": "428",
+    "name": "Latvia",
+    "score": 81.0
+   },
+   {
+    "id": "826",
+    "name": "United Kingdom",
+    "score": 79.45
+   },
+   {
+    "id": "040",
+    "name": "Austria",
+    "score": 79.43
+   },
+   {
+    "id": "250",
+    "name": "France",
+    "score": 76.68
+   },
+   {
+    "id": "616",
+    "name": "Poland",
+    "score": 75.52
+   },
+   {
+    "id": "724",
+    "name": "Spain",
+    "score": 75.42
+   },
+   {
+    "id": "498",
+    "name": "Moldova",
+    "score": 74.77
+   },
+   {
+    "id": "705",
+    "name": "Slovenia",
+    "score": 72.88
+   },
+   {
+    "id": "703",
+    "name": "Slovakia",
+    "score": 72.71
+   },
+   {
+    "id": "499",
+    "name": "Montenegro",
+    "score": 71.8
+   },
+   {
+    "id": "807",
+    "name": "North Macedonia",
+    "score": 69.49
+   },
+   {
+    "id": "642",
+    "name": "Romania",
+    "score": 67.71
+   },
+   {
+    "id": "051",
+    "name": "Armenia",
+    "score": 67.02
+   },
+   {
+    "id": "191",
+    "name": "Croatia",
+    "score": 66.31
+   },
+   {
+    "id": "804",
+    "name": "Ukraine",
+    "score": 66.1
+   },
+   {
+    "id": "380",
+    "name": "Italy",
+    "score": 65.16
+   },
+   {
+    "id": "020",
+    "name": "Andorra",
+    "score": 63.91
+   },
+   {
+    "id": "470",
+    "name": "Malta",
+    "score": 61.44
+   },
+   {
+    "id": "100",
+    "name": "Bulgaria",
+    "score": 60.28
+   },
+   {
+    "id": "348",
+    "name": "Hungary",
+    "score": 59.85
+   },
+   {
+    "id": "196",
+    "name": "Cyprus",
+    "score": 56.91
+   },
+   {
+    "id": "008",
+    "name": "Albania",
+    "score": 56.52
+   },
+   {
+    "id": "XKX",
+    "name": "Kosovo",
+    "score": 55.89
+   },
+   {
+    "id": "300",
+    "name": "Greece",
+    "score": 55.05
+   },
+   {
+    "id": "070",
+    "name": "Bosnia-Herzegovina",
+    "score": 54.29
+   },
+   {
+    "id": "688",
+    "name": "Serbia",
+    "score": 50.79
+   },
+   {
+    "id": "268",
+    "name": "Georgia",
+    "score": 40.77
+   },
+   {
+    "id": "792",
+    "name": "Türkiye",
+    "score": 27.94
+   },
+   {
+    "id": "112",
+    "name": "Belarus",
+    "score": 27.72
+   },
+   {
+    "id": "031",
+    "name": "Azerbaijan",
+    "score": 23.95
+   },
+   {
+    "id": "643",
+    "name": "Russia",
+    "score": 23.15
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reporters Without Borders",
+    "url": "https://rsf.org/en/index",
+    "date": "2026-12-25"
+   }
+  ]
+ },
+ "displacement": {
+  "fromId": "804",
+  "fromLat": 49,
+  "fromLng": 31.5,
+  "note": "4.38 million people from Ukraine had temporary protection in the EU at the end of October 2026. Eurostat’s news item gives totals for these four countries only.",
+  "countries": [
+   {
+    "id": "276",
+    "name": "Germany",
+    "n": 1306865,
+    "asOf": "31 October 2026"
+   },
+   {
+    "id": "616",
+    "name": "Poland",
+    "n": 848285,
+    "asOf": "31 October 2026"
+   },
+   {
+    "id": "203",
+    "name": "Czechia",
+    "n": 391720,
+    "asOf": "30 September 2026"
+   },
+   {
+    "id": "724",
+    "name": "Spain",
+    "n": 276710,
+    "asOf": "31 October 2026"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Eurostat",
+    "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261222-3",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ "chokepoints": [
+  {
+   "key": "hormuz",
+   "name": "Strait of Hormuz",
+   "lat": 26.57,
+   "lng": 56.25,
+   "status": "Severe",
+   "text": "Eight vessels were hit from 14 to 20 December. Ship crossings are far below normal.",
+   "sources": [
+    {
+     "name": "Palaemon Maritime",
+     "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026",
+     "date": "2026-12-20"
+    },
+    {
+     "name": "TI Insight",
+     "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "key": "bab",
+   "name": "Bab el-Mandeb and Red Sea",
+   "lat": 12.6,
+   "lng": 43.3,
+   "status": "Disrupted",
+   "text": "Tankers were hit in Yemen and Saudi Arabia on 19 and 20 December.",
+   "sources": [
+    {
+     "name": "Palaemon Maritime",
+     "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "key": "blacksea",
+   "name": "Western Black Sea",
+   "lat": 44.6,
+   "lng": 30.6,
+   "status": "Disrupted",
+   "text": "Four merchant ships were hit by drones from 14 to 18 December.",
+   "sources": [
+    {
+     "name": "Palaemon Maritime",
+     "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "key": "baltic",
+   "name": "Gulf of Finland and Baltic cables",
+   "lat": 59.7,
+   "lng": 24.9,
+   "status": "Watch",
+   "text": "At least eight cable or pipeline incidents from 2023 to 2025. No incident against shipping was logged from 14 to 20 December.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Baltic_Sea_underwater_infrastructure_incidents",
+     "date": "2026-09-04"
+    },
+    {
+     "name": "Palaemon Maritime",
+     "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "key": "danish",
+   "name": "Danish Straits",
+   "lat": 55.6,
+   "lng": 10.9,
+   "status": "Not assessed",
+   "text": "The way in and out of the Baltic Sea. No current status checked yet.",
+   "sources": []
+  },
+  {
+   "key": "turkish",
+   "name": "Turkish Straits",
+   "lat": 41.1,
+   "lng": 29.05,
+   "status": "Not assessed",
+   "text": "The only sea route between the Black Sea and the Mediterranean. No current status checked yet.",
+   "sources": []
+  },
+  {
+   "key": "suez",
+   "name": "Suez Canal",
+   "lat": 30.6,
+   "lng": 32.33,
+   "status": "Not assessed",
+   "text": "Links the Mediterranean and the Red Sea. No current status checked yet.",
+   "sources": []
+  },
+  {
+   "key": "gibraltar",
+   "name": "Strait of Gibraltar",
+   "lat": 35.97,
+   "lng": -5.5,
+   "status": "Not assessed",
+   "text": "Links the Mediterranean and the Atlantic. No current status checked yet.",
+   "sources": []
+  }
+ ]
+}

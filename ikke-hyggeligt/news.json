@@ -1,0 +1,871 @@
+{
+ "lastRun": "2026-12-25T17:08:52Z",
+ "items": [
+  {
+   "id": "2026-12-25-zaporizjzja",
+   "cat": "war",
+   "date": "2026-12-25",
+   "countryId": "804",
+   "lat": 47.6,
+   "lng": 35.6,
+   "injured": 4,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    }
+   ],
+   "updatedAt": "2026-12-25T15:44:17Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Zaporizhzhia region",
+   "title": "Four injured in Ukrainian-held Zaporizhzhia",
+   "summary": "Regional head Ivan Fedorov reports 516 Russian attacks on 47 settlements in one day.",
+   "role": "At war",
+   "aggressor": "Russia, according to Ukrainian authorities",
+   "target": "Ukraine",
+   "casualtyNote": "From the regional head."
+  },
+  {
+   "id": "2026-12-25-zaporizhzhia-occupied-drone",
+   "cat": "war",
+   "date": "2026-12-25",
+   "countryId": "804",
+   "lat": 46.85,
+   "lng": 35.37,
+   "injured": 1,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "AP via Spectrum News",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/25/russian-attack-kills-2-christmas-truce-violations"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Russian-occupied part of Zaporizhzhia region",
+   "title": "Teenager injured by drone in occupied area",
+   "summary": "The Moscow-installed head of the area says a drone injured a 15-year-old boy during the Christmas truce.",
+   "role": "At war",
+   "aggressor": "Ukraine, according to the Moscow-installed head of the area",
+   "target": "Civilians in Russian-held territory",
+   "casualtyNote": "From the Moscow-installed head of the area.",
+   "unclear": "The exact place and time are not given. The date is the day it was reported, and the dot is approximate."
+  },
+  {
+   "id": "2026-12-25-kherson-boligblok",
+   "cat": "war",
+   "date": "2026-12-25",
+   "countryId": "804",
+   "lat": 46.64,
+   "lng": 32.62,
+   "injured": 2,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kherson city",
+   "title": "Drone hit apartment block during Christmas truce",
+   "summary": "A drone hit a nine-storey apartment block in the Ukrainian-held city of Kherson around midnight and started a fire. Two women were rescued from smoke-filled flats.",
+   "role": "At war",
+   "aggressor": "Russia, according to Ukrainian authorities",
+   "target": "Ukraine",
+   "casualtyNote": "From Ukraine's State Emergency Service."
+  },
+  {
+   "id": "2026-12-25-kherson-besat",
+   "cat": "war",
+   "date": "2026-12-25",
+   "countryId": "804",
+   "lat": 46.35,
+   "lng": 33.6,
+   "killed": 1,
+   "injured": 1,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    }
+   ],
+   "updatedAt": "2026-12-25T15:44:17Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Russian-held part of Kherson region",
+   "title": "Drone attacks on vehicles reported in occupied area",
+   "summary": "The Russian-installed governor, Vladimir Saldo, says drones hit vehicles and killed a truck driver.",
+   "role": "At war",
+   "aggressor": "Not named in the source",
+   "target": "Civilians in Russian-held territory",
+   "casualtyNote": "From the Russian-installed governor.",
+   "unclear": "The source does not say who was behind it."
+  },
+  {
+   "id": "2026-12-24-rostov-brjansk",
+   "cat": "war",
+   "date": "2026-12-24",
+   "countryId": "643",
+   "lat": 47.24,
+   "lng": 39.7,
+   "killed": 2,
+   "injured": 6,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "Reuters via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/two-dead-ukrainian-drone-strikes-061751279.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T15:44:17Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Rostov and Bryansk regions",
+   "title": "Two killed in drone attacks on Rostov and Bryansk",
+   "summary": "Russian governors report attacks in two regions. Over 20 drones are said to have been used in Rostov. The dot is placed at Rostov.",
+   "role": "At war",
+   "aggressor": "Ukraine, according to Russian governors",
+   "target": "Russia",
+   "casualtyNote": "Combined for both regions, from the governors.",
+   "unclear": "Reuters could not confirm it, and the timing is unclear."
+  },
+  {
+   "id": "2026-12-24-kramatorsk-gas",
+   "cat": "war",
+   "date": "2026-12-24",
+   "countryId": "804",
+   "lat": 48.74,
+   "lng": 37.58,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-governors-say-a812609"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kramatorsk, Donetsk region",
+   "title": "Kramatorsk left without gas on first day of truce",
+   "summary": "The mayor says new Russian strikes cut the city's gas supply. Power and water were already out.",
+   "role": "At war",
+   "aggressor": "Russia, according to the mayor",
+   "target": "Ukraine",
+   "casualtyNote": "The source gives no casualty figures.",
+   "unclear": "Reuters could not independently verify the reports."
+  },
+  {
+   "id": "2026-12-24-donetsk",
+   "cat": "war",
+   "date": "2026-12-24",
+   "countryId": "804",
+   "lat": 48.72,
+   "lng": 37.55,
+   "killed": 2,
+   "injured": 6,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes"
+    }
+   ],
+   "updatedAt": "2026-12-25T15:44:17Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Donetsk region",
+   "title": "Two killed in Donetsk region on first day of truce",
+   "summary": "Ukrainian police report deaths and injuries after Russian attacks.",
+   "role": "At war",
+   "aggressor": "Russia, according to Ukrainian police",
+   "target": "Ukraine",
+   "casualtyNote": "From Ukrainian police.",
+   "unclear": "Each side accuses the other of breaking the truce. The violations are not independently confirmed."
+  },
+  {
+   "id": "2026-12-23-zaporizjzja-by",
+   "cat": "war",
+   "date": "2026-12-23",
+   "countryId": "804",
+   "lat": 47.84,
+   "lng": 35.14,
+   "killed": 9,
+   "injured": 15,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "Reuters via Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261224/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire"
+    }
+   ],
+   "updatedAt": "2026-12-25T15:44:17Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Zaporizhzhia",
+   "title": "Nine killed in Zaporizhzhia",
+   "summary": "The city was hit overnight and on Wednesday morning, and again during the day.",
+   "role": "At war",
+   "aggressor": "Russia",
+   "target": "Ukraine",
+   "casualtyNote": "From local authorities. The 15 injured are from the daytime attacks.",
+   "unclear": "Russia confirms strikes in the area, but the casualty figures come only from Ukraine."
+  },
+  {
+   "id": "2026-12-23-serbia-prime-minister",
+   "cat": "politics",
+   "date": "2026-12-23",
+   "countryId": "688",
+   "lat": 44.82,
+   "lng": 20.46,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/serbia-baric-explosion-russia-student-list/33926468.html",
+     "date": "2026-12-23"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Government",
+   "country": "Serbia",
+   "place": "Belgrade",
+   "title": "Student List names candidate for prime minister",
+   "summary": "The Student List, which has a majority in parliament, nominated economist and former central bank governor Dejan Šoškić.",
+   "unclear": "Parliament has not voted yet."
+  },
+  {
+   "id": "2026-12-23-moscow-region-drones",
+   "cat": "war",
+   "date": "2026-12-23",
+   "countryId": "643",
+   "lat": 55.75,
+   "lng": 37.62,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Moscow region",
+   "title": "Hundreds of drones reported heading for Moscow region",
+   "summary": "Moscow's mayor says 581 drones headed for the region from Tuesday evening to Wednesday morning, and 94 were shot down on approach.",
+   "role": "At war",
+   "aggressor": "Ukraine, according to Russia's defence ministry",
+   "target": "Russia",
+   "casualtyNote": "The source mentions no casualties here.",
+   "unclear": "The drone figures come only from Russian officials."
+  },
+  {
+   "id": "2026-12-23-kyiv",
+   "cat": "war",
+   "date": "2026-12-23",
+   "countryId": "804",
+   "lat": 50.45,
+   "lng": 30.52,
+   "killed": 6,
+   "injured": 20,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "Reuters via Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261224/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
+    },
+    {
+     "date": "2026-12-23",
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kyiv",
+   "title": "Large missile and drone attack on Kyiv before truce",
+   "summary": "Russia attacked Kyiv and other cities hours before the Christmas truce. Over 330,000 people in Kyiv lost power, and the Red Cross (ICRC) office was damaged.",
+   "role": "At war",
+   "aggressor": "Russia",
+   "target": "Ukraine",
+   "casualtyNote": "6 killed in Kyiv according to the mayor. The 20 injured are from the overnight attack only, according to authorities. At least 20 killed nationwide according to Reuters. Al Jazeera says at least 5 killed in Kyiv.",
+   "unclear": "Russia says the targets were military, energy and ports."
+  },
+  {
+   "id": "2026-12-23-finland-pihtipudas",
+   "cat": "incident",
+   "date": "2026-12-23",
+   "countryId": "246",
+   "lat": 63.5,
+   "lng": 25.85,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "AP via WDSU",
+     "url": "https://www.wdsu.com/article/nato-eastern-flank-airspace-violation-finland/74793773"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Airspace",
+   "country": "Finland",
+   "place": "Pihtipudas",
+   "title": "Finnish fighter jet shot down an unmanned object",
+   "summary": "The object crossed Finland’s eastern border and was shot down about 20 km northeast of Pihtipudas. President Stubb says it was highly likely a Russian KH-101 cruise missile carrying explosives.",
+   "role": "Third country, not a party to the war",
+   "aggressor": "Russia, highly likely according to Finland’s president",
+   "target": "Finnish airspace",
+   "casualtyNote": "The sources mention no casualties.",
+   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Russia had made no immediate comment."
+  },
+  {
+   "id": "2026-12-23-eu-renewables",
+   "cat": "good",
+   "date": "2026-12-23",
+   "countryId": "208",
+   "lat": 56.2,
+   "lng": 9.3,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261223-3",
+     "date": "2026-12-23"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Climate",
+   "country": "Denmark",
+   "place": "EU, shown at Denmark",
+   "title": "Renewables supply half of EU electricity",
+   "summary": "Renewable sources made 50.7% of EU electricity from July to September, up from 49.6% a year earlier. In Denmark it was 96.2%."
+  },
+  {
+   "id": "2026-12-23-belgorod-bryansk",
+   "cat": "war",
+   "date": "2026-12-23",
+   "countryId": "643",
+   "lat": 50.6,
+   "lng": 36.59,
+   "injured": 19,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Belgorod and Bryansk regions",
+   "title": "19 injured in overnight attacks on two border regions",
+   "summary": "Russian officials report injuries in both regions, hours before the Christmas truce. The dot is placed at Belgorod.",
+   "role": "At war",
+   "aggressor": "Not named in the source for these two regions",
+   "target": "Russia",
+   "casualtyNote": "Combined for both regions, from Russian officials.",
+   "unclear": "The source does not split the figure by region or name the weapons used."
+  },
+  {
+   "id": "2026-12-22-kursk-drone",
+   "cat": "war",
+   "date": "2026-12-22",
+   "countryId": "643",
+   "lat": 51.73,
+   "lng": 36.4,
+   "killed": 1,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Village east of Kursk",
+   "title": "Man killed by drone on the ground near Kursk",
+   "summary": "Authorities say a man was killed when he approached a drone lying on the ground.",
+   "role": "At war",
+   "aggressor": "Not named in the source",
+   "target": "Russia",
+   "casualtyNote": "From regional authorities.",
+   "unclear": "The source does not say whose drone it was. The dot is approximate."
+  },
+  {
+   "id": "2026-12-19-romania-sabotage-plots",
+   "cat": "incident",
+   "date": "2026-12-19",
+   "countryId": "642",
+   "lat": 44.36,
+   "lng": 28.49,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/19/romania-says-it-foiled-russian-sabotage-plots-against-nato-air-base/",
+     "date": "2026-12-19"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Sabotage",
+   "country": "Romania",
+   "place": "Mihail Kogălniceanu air base",
+   "title": "Romania says it stopped sabotage plots",
+   "summary": "The defence ministry says it prevented several attempts against a NATO air base, defence plants and energy sites. The date shown is when it was reported.",
+   "aggressor": "Russia, according to Romania’s defence ministry",
+   "target": "Military and energy sites",
+   "unclear": "The source does not say whether anyone was arrested, and has no Russian response."
+  },
+  {
+   "id": "2026-12-19-ilsky-refinery",
+   "cat": "war",
+   "date": "2026-12-19",
+   "countryId": "643",
+   "lat": 44.84,
+   "lng": 38.57,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "NV",
+     "url": "https://english.nv.ua/russian-war/drone-strike-destroys-fuel-tanks-at-russia-s-ilsky-refinery-50669886.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:52:44Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Ilsky, Krasnodar region",
+   "title": "Fuel tanks destroyed at Ilsky oil refinery",
+   "summary": "Ukraine says it struck the refinery overnight. Satellite images show at least two fuel tanks destroyed, and NASA's fire monitoring detected a blaze.",
+   "role": "At war",
+   "aggressor": "Ukraine, according to its General Staff",
+   "target": "Russian oil refinery",
+   "casualtyNote": "The source mentions no casualties.",
+   "unclear": "The source does not include a Russian response."
+  },
+  {
+   "id": "2026-12-18-sulina",
+   "cat": "incident",
+   "date": "2026-12-18",
+   "countryId": "642",
+   "lat": 45.08,
+   "lng": 29.8,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-19",
+     "name": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/romanian-president-nicusor-dan-blames-russia-drone-attacks-3-ships/"
+    }
+   ],
+   "updatedAt": "2026-12-25T15:44:17Z",
+   "type": "Ships",
+   "country": "Romania",
+   "place": "Sulina, Black Sea",
+   "title": "Three ships hit by drones in Romanian waters",
+   "summary": "Oris Sofi, Queen B II and GMA Sultan were hit near the mouth of the Danube. Two of them caught fire.",
+   "role": "Third country, not a party to the war",
+   "aggressor": "Russia, according to Romania’s president",
+   "target": "Civilian shipping",
+   "casualtyNote": "It was unclear whether any of the 16 on GMA Sultan were injured or missing.",
+   "unclear": "Russia has previously denied being behind similar attacks."
+  },
+  {
+   "id": "2026-12-17-orlen-cyberattack",
+   "cat": "incident",
+   "date": "2026-12-17",
+   "countryId": "616",
+   "lat": 52.55,
+   "lng": 19.7,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "TVP World",
+     "url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack",
+     "date": "2026-12-17"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Cyber",
+   "country": "Poland",
+   "place": "Orlen",
+   "title": "Cyberattack on energy company Orlen",
+   "summary": "Poland’s Orlen temporarily shut down some IT systems after an attack. The date shown is when it was reported.",
+   "aggressor": "Not established",
+   "target": "Energy company",
+   "unclear": "Orlen says the attack probably came “from the east”. No group has been named."
+  },
+  {
+   "id": "2026-12-17-denmark-hybrid-warning",
+   "cat": "threat",
+   "date": "2026-12-17",
+   "countryId": "208",
+   "lat": 55.68,
+   "lng": 12.57,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "name": "The Local, AFP",
+     "url": "https://www.thelocal.dk/20261217/danish-intelligence-warns-russias-hybrid-attacks-set-to-intensify",
+     "date": "2026-12-17"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Warning",
+   "country": "Denmark",
+   "place": "Copenhagen",
+   "title": "Denmark warns of more Russian hybrid attacks",
+   "summary": "The head of Danish military intelligence says Russia’s hybrid warfare against Europe will intensify in the coming period.",
+   "aggressor": "Russia, according to Danish military intelligence",
+   "target": "Europe",
+   "unclear": "This is an intelligence assessment, not an event.",
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62
+  },
+  {
+   "id": "2026-12-17-belgium-snap-election",
+   "cat": "politics",
+   "date": "2026-12-17",
+   "countryId": "056",
+   "lat": 50.85,
+   "lng": 4.35,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/belgium-takes-first-steps-towards-snap-vote-amid-government-deadlock",
+     "date": "2026-12-17"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Government",
+   "country": "Belgium",
+   "place": "Brussels",
+   "title": "Belgium prepares for possible early election",
+   "summary": "Prime Minister Bart De Wever resigned on 12 December after his coalition failed to agree on a budget. He says an election is the only option if new talks fail.",
+   "unclear": "No election date has been set."
+  },
+  {
+   "id": "2026-12-16-prisoner-exchange",
+   "cat": "good",
+   "date": "2026-12-16",
+   "countryId": "804",
+   "lat": 50.0,
+   "lng": 29.2,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Mezha",
+     "url": "https://mezha.net/eng/news/0197dfff_ukraine_brings_502_more",
+     "date": "2026-12-16"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Peace",
+   "country": "Ukraine",
+   "place": "Ukraine",
+   "title": "Over 1,000 Ukrainian prisoners of war come home",
+   "summary": "502 returned on 16 December, a day after 500 others, in an exchange with Russia.",
+   "unclear": "More exchanges were expected before the end of the year."
+  },
+  {
+   "id": "2026-12-15-shamonda-france",
+   "cat": "health",
+   "date": "2026-12-15",
+   "countryId": "250",
+   "lat": 46.6,
+   "lng": 2.4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events",
+     "date": "2026-12-19"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "New virus",
+   "country": "France",
+   "place": "France",
+   "title": "First known human infection with Shamonda virus",
+   "summary": "The virus was found in one patient with a weakened immune system, who died in October."
+  },
+  {
+   "id": "2026-12-15-mpox",
+   "cat": "health",
+   "date": "2026-12-15",
+   "countryId": "276",
+   "lat": 52.52,
+   "lng": 13.4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Outbreak",
+   "country": "Germany",
+   "place": "EU, shown at Germany",
+   "title": "Mpox: 184 clade I cases in EU in November",
+   "summary": "15 countries reported cases, with most in Germany (76). Numbers have fallen since September. ECDC rates the risk to the general population as low."
+  },
+  {
+   "id": "2026-12-15-moshchny-island",
+   "cat": "threat",
+   "date": "2026-12-15",
+   "countryId": "246",
+   "lat": 60.17,
+   "lng": 24.94,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/russia-moshchny-island-military-base-soviet-rebuild/33920219.html",
+     "date": "2026-12-15"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Build-up",
+   "country": "Finland",
+   "place": "Gulf of Finland",
+   "title": "Russia rebuilds base on island in Gulf of Finland",
+   "summary": "Satellite images show new buildings, helicopter pads and harbour works on Moshchny Island.",
+   "aggressor": "Russia",
+   "target": "Region around the Gulf of Finland",
+   "unclear": "The construction is visible, the purpose is not known. A Finnish expert says it may be meant to protect oil terminals and St Petersburg from drones.",
+   "fromId": "643",
+   "fromLat": 60.0,
+   "fromLng": 27.85
+  },
+  {
+   "id": "2026-12-15-moldova",
+   "cat": "incident",
+   "date": "2026-12-15",
+   "countryId": "498",
+   "lat": 47.77,
+   "lng": 29,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-15",
+     "name": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/15/54700_drone_breaches_moldovas_airspace.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T15:44:17Z",
+   "type": "Airspace",
+   "country": "Moldova",
+   "place": "Rîbnița, Transnistria",
+   "title": "Drone spent 12 minutes in Moldovan airspace",
+   "summary": "The drone flew in from Odesa region during a Russian attack on Ukraine and continued to Vinnytsia region.",
+   "role": "Third country, not a party to the war",
+   "aggressor": "Not established",
+   "target": "Moldovan airspace",
+   "casualtyNote": "The source mentions no casualties.",
+   "unclear": "The defence ministry confirms the overflight but does not say whose drone it was."
+  },
+  {
+   "id": "2026-12-14-typhoid-belgium",
+   "cat": "health",
+   "date": "2026-12-14",
+   "countryId": "056",
+   "lat": 50.6,
+   "lng": 4.7,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events",
+     "date": "2026-12-19"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Outbreak",
+   "country": "Belgium",
+   "place": "Belgium",
+   "title": "Typhoid fever in travellers",
+   "summary": "13 cases in Belgium are linked to travel to Senegal and Guinea. Six other countries also report cases."
+  },
+  {
+   "id": "2026-12-14-sinop-ship",
+   "cat": "incident",
+   "date": "2026-12-14",
+   "countryId": "792",
+   "lat": 42.3,
+   "lng": 35.2,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "Palaemon Maritime",
+     "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026",
+     "date": "2026-12-20"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Ships",
+   "country": "Turkey",
+   "place": "Black Sea, off Sinop",
+   "title": "Bulk carrier hit by three drones",
+   "summary": "A Panama-flagged ship caught fire off Sinop. All 21 crew were safe. It later ran aground off Trabzon.",
+   "aggressor": "Not established",
+   "target": "Civilian shipping",
+   "unclear": "Nobody has been established as responsible."
+  },
+  {
+   "id": "2026-12-14-eu-iran-cyber-sanctions",
+   "cat": "incident",
+   "date": "2026-12-14",
+   "countryId": "250",
+   "lat": 48.86,
+   "lng": 2.35,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "name": "Brussels Signal",
+     "url": "https://brusselssignal.eu/2026/12/eu-sanctions-iranian-cyber-unit-and-irgc-commanders-over-sabotage-of-french-supermarkets-and-hydro-plants/",
+     "date": "2026-12-15"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Cyber",
+   "country": "France",
+   "place": "France",
+   "title": "EU sanctions Iranian unit over supermarket attacks",
+   "summary": "The sanctions follow October attacks that pushed fridge temperatures up in about 700 French shops and hit small hydropower plants.",
+   "aggressor": "Iran’s Revolutionary Guard, according to French intelligence and the EU",
+   "target": "Shops and power plants",
+   "unclear": "Iran calls the accusations baseless."
+  },
+  {
+   "id": "2026-12-12-baric-explosions",
+   "cat": "incident",
+   "date": "2026-12-12",
+   "countryId": "688",
+   "lat": 44.657,
+   "lng": 20.262,
+   "killed": 20,
+   "injured": 1700,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/serbia-baric-explosion-russia-student-list/33926468.html",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
+     "date": "2026-12-21"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Explosion",
+   "country": "Serbia",
+   "place": "Barič, near Belgrade",
+   "title": "Explosions at Serbian explosives factory",
+   "summary": "A series of blasts hit the Prva Iskra plant at night. More than 6,000 residents were displaced.",
+   "aggressor": "Not established",
+   "target": "Explosives plant",
+   "casualtyNote": "20 killed and over 1,700 injured, according to RFE/RL on 23 December.",
+   "unclear": "The explosions are confirmed, the cause is not. US sources told RFE/RL that US intelligence suspects Russian military intelligence. Russia denies it, and the investigation continues."
+  },
+  {
+   "id": "2026-12-07-botulism-greece",
+   "cat": "health",
+   "date": "2026-12-07",
+   "countryId": "300",
+   "lat": 37.98,
+   "lng": 23.73,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "name": "ECDC",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events",
+     "date": "2026-12-19"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Outbreak",
+   "country": "Greece",
+   "place": "Greece",
+   "title": "Suspected botulism after cosmetic injections",
+   "summary": "Three probable cases after botulinum toxin injections. The risk to the public is assessed as low."
+  },
+  {
+   "id": "2026-11-29-spain-election",
+   "cat": "politics",
+   "date": "2026-11-29",
+   "countryId": "724",
+   "lat": 40.42,
+   "lng": -3.7,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "name": "LSE European Politics",
+     "url": "https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/",
+     "date": "2026-12-01"
+    }
+   ],
+   "updatedAt": "2026-12-25T17:08:52Z",
+   "type": "Election",
+   "country": "Spain",
+   "place": "Madrid",
+   "title": "PP largest party in Spain’s election",
+   "summary": "Provisional count: PP 132 seats, PSOE 116, Vox 52. A majority takes 176. Pedro Sánchez resigned as party leader and stays on as acting prime minister.",
+   "unclear": "The source predates the final count. PP needs support from others to govern."
+  }
+ ]
+}
