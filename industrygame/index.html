@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Industry game</title>
+<meta name="description" content="A game about how countries are connected. Break a cable, a pipeline or a power line and see where the lights go out.">
+<style>
+@font-face{font-family:Archivo;src:url(../ikke-hyggeligt/archivo.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--ink:#f4efe2;--soft:#a9b3bd;--line:#2b3947;--card:#101b27;--light:#ffd66b;--gas:#ff8a4c;--net:#5cc8ff;--oil:#c9a27a;--hit:#ff5a48}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html,body{height:100%;margin:0}
+body{background:#050a11;color:var(--ink);font:16px/1.45 Archivo,system-ui,sans-serif;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 360px;grid-template-rows:minmax(0,1fr) auto}
+#stage{position:relative;overflow:hidden}#globe{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+h1{font-size:clamp(24px,3vw,36px);line-height:1.05;margin:0}h2{font-size:20px;line-height:1.2;margin:0 0 8px}p{margin:0 0 10px}.soft{color:var(--soft);font-size:14px}
+#head{position:absolute;left:max(18px,env(safe-area-inset-left));top:max(16px,env(safe-area-inset-top));max-width:330px;pointer-events:none}#head p{margin:6px 0 0}
+#zoom{position:absolute;right:14px;top:max(14px,env(safe-area-inset-top));display:grid;gap:6px}#zoom button{width:44px;padding:0;font-size:20px;background:var(--card)}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:7px;min-height:44px;padding:0 14px;cursor:pointer}button:hover{border-color:var(--soft)}button:focus-visible,canvas:focus-visible,a:focus-visible{outline:3px solid var(--net);outline-offset:2px}button:disabled{opacity:.4;cursor:default}
+#tools{grid-column:1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 18px max(12px,env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}
+#tools [aria-pressed=true]{background:var(--ink);color:#101b27;border-color:var(--ink)}#tools svg{width:20px;height:20px;margin-right:8px;vertical-align:-4px}#tools .gap{flex:1}
+#panel{grid-column:2;grid-row:1/3;background:var(--card);border-left:1px solid var(--line);overflow-y:auto;padding:20px 18px 28px}
+.big{font-size:44px;line-height:1;font-weight:700}.c{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:11px 0}.c b{display:block;margin-bottom:5px}.c:hover b{text-decoration:underline}
+.m{display:grid;grid-template-columns:62px minmax(0,1fr) 88px;gap:8px;align-items:center;font-size:14px;margin:3px 0}.m i{display:block;height:9px;border-radius:2px;background:#26333f;overflow:hidden}.m u{display:block;height:100%}.m span:last-child{text-align:right;white-space:nowrap}
+#lay{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}#lay button{min-height:36px;padding:0 10px;font-size:14px}#lay i{display:inline-block;width:14px;height:4px;margin-right:7px;vertical-align:4px}#lay [aria-pressed=false]{color:var(--soft);text-decoration:line-through}
+details{border-top:1px solid var(--line);padding-top:12px;margin-top:18px}summary{cursor:pointer;font-weight:700}details p{margin-top:8px;font-size:14px;color:var(--soft)}a{color:inherit}
+#msg{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:var(--ink);color:#101b27;border-radius:7px;padding:8px 14px;max-width:88%;text-align:center}
+@media(max-width:820px){body{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto 38vh}#panel{grid-column:1;grid-row:3;border:0;border-top:1px solid var(--line);padding:14px 16px 24px}#tools{padding:8px 12px;gap:6px}#tools button{padding:0 10px;font-size:15px}#tools svg{margin-right:5px}#tools .gap{display:none}#head p{display:none}.big{font-size:32px}}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="globe" tabindex="0" role="img" aria-label="Globe at night. Drag to turn it, click to use the chosen tool. Arrow keys turn it, and Enter uses the tool in the middle of the globe."></canvas>
+<div id="head"><h1>Industry game</h1><p class="soft">Cables, pipelines and power lines keep countries running. Break something and see who notices.</p></div>
+<div id="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div><div id="msg" role="status">Loading the world …</div></div>
+<div id="tools" role="group" aria-label="Tools"></div>
+<aside id="panel"><div id="lay" role="group" aria-label="Layers"></div><div id="out" aria-live="polite"></div>
+<details><summary>How real is this?</summary><p>The routes are real but simplified to a few kilometres. The effects are game rules, not a forecast.</p><p><b>Internet</b> counts sea cables only. Countries with neighbours keep some connection over land. <b>Gas</b> counts pipelines and terminals and guesses when capacity is unknown. <b>Light</b> uses power lines of 345 kV and above, which we only have for 50 countries, and gas. “Est.” means the game had to guess.</p><p>Not included: storage, spare capacity, satellites, local networks and military installations. Nobody gets hurt in this game.</p><p>Data: Global Energy Monitor (CC BY 4.0), TeleGeography (CC BY-NC-SA 3.0), OpenStreetMap contributors (ODbL). Data was changed. <a href="SOURCES.md">Sources and licences</a></p></details></aside>
+<script src="../ikke-hyggeligt/d3.min.js"></script><script src="../ikke-hyggeligt/topojson-client.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),cv=$('#globe'),cx=cv.getContext('2d'),mk=()=>document.createElement('canvas'),land=mk(),wire=mk(),lx=land.getContext('2d'),wx=wire.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const R=Math.PI/180,KM=6371,COL={gas:'#ff8a4c',oil:'#c9a27a',net:'#5cc8ff',power:'#ffd66b'},LAY={power:'Power',gas:'Gas',oil:'Oil',net:'Internet'};
+const TOOLS={bomb:{t:'Bomb',r:150,k:['gas','oil','net','power','lng'],i:'<circle cx="9" cy="13" r="7"/><path d="M13 8l3-3M16 5c2-2 3 0 5-2" fill="none" stroke="currentColor" stroke-width="2"/>'},storm:{t:'Storm',r:450,k:['power','lng'],i:'<path d="M3 7h12a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 17h8a2.500 2.500 0 1 1-2.500 2.500" fill="none" stroke="currentColor" stroke-width="2"/>'},quake:{t:'Earthquake',r:300,k:['gas','oil','net','power','lng'],i:'<path d="M1 12h4l3-8 4 16 4-12 2 4h5" fill="none" stroke="currentColor" stroke-width="2"/>'},anchor:{t:'Ship anchor',r:40,k:['gas','oil','net'],i:'<path d="M12 7v14M5 13c0 5 3 8 7 8s7-3 7-8M8 10h8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="4.500" r="2.500" fill="none" stroke="currentColor" stroke-width="2"/>'}};
+const D={},on=new Set(Object.keys(LAY));let W3=null,F=[],near={},lights={},names={},tool='bomb',ev=[],W=0,H=0,Q=1,zoom=1,moving=false,shapes=[],flow=[],base={},cur={},sel=null,ready=false,boom=[],cuts=[],broke={};
+const pr=d3.geoOrthographic().rotate([-15,-42]).clipAngle(90).precision(.5),id3=v=>String(v).padStart(3,'0'),el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+const vec=(x,y)=>{const c=Math.cos(y*R);return[c*Math.cos(x*R),c*Math.sin(x*R),Math.sin(y*R)]},say=t=>{$('#msg').textContent=t;$('#msg').hidden=!t;clearTimeout(say.t);if(t&&ready)say.t=setTimeout(()=>$('#msg').hidden=true,3200)};
+function pack(g){const o=[];for(let i=0;i<g.length;i+=2){const p=vec(g[i],g[i+1]);if(o.length){const m=o.length-3,q=[o[m],o[m+1],o[m+2]],d=Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2]),n=Math.min(40,Math.ceil(d/.04));for(let k=1;k<n;k++){const t=k/n,a=[0,1,2].map(j=>q[j]+(p[j]-q[j])*t),l=Math.hypot(...a);o.push(a[0]/l,a[1]/l,a[2]/l)}}o.push(...p)}return new Float32Array(o)}
+function axes(){const r=pr.rotate(),a=-r[0]*R,b=-r[1]*R,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b);return{e:[-sa,ca],n:[-sb*ca,-sb*sa,cb],o:[cb*ca,cb*sa,sb],s:pr.scale()}}
+const P=(A,x,y,z)=>x*A.o[0]+y*A.o[1]+z*A.o[2]<.02?null:[W/2+A.s*(x*A.e[0]+y*A.e[1]),H/2-A.s*(x*A.n[0]+y*A.n[1]+z*A.n[2])];
+function trace(c,v,A,st){let pen=false,px=0,py=0;const L=v.length;for(let m=0;m<L;m+=3*st){if(m+3*st>=L)m=L-3;const q=P(A,v[m],v[m+1],v[m+2]);if(!q){pen=false;continue}if(pen){if(Math.abs(q[0]-px)+Math.abs(q[1]-py)<.8&&m!==L-3)continue;c.lineTo(q[0],q[1])}else{c.moveTo(q[0],q[1]);pen=true}px=q[0];py=q[1]}}
+function draw(){if(!W)return;pr.translate([W/2,H/2]).scale(Math.min(W,H)/2*.92*zoom);const A=axes(),f=W3&&((moving?W3.lo:W3.hi)||W3.lo),p=d3.geoPath(pr,lx);
+ for(const c of[lx,wx]){c.setTransform(Q,0,0,Q,0,0);c.clearRect(0,0,W,H)}
+ const g=lx.createRadialGradient(W/2,H/2,pr.scale()*.95,W/2,H/2,pr.scale()*1.12);g.addColorStop(0,'#3f7fae');g.addColorStop(1,'#3f7fae00');lx.fillStyle=g;lx.beginPath();lx.arc(W/2,H/2,pr.scale()*1.12,0,7);lx.fill();
+ lx.beginPath();p({type:'Sphere'});lx.fillStyle='#0b2233';lx.fill();shapes=[];
+ if(f){lx.beginPath();p(f.all);lx.fillStyle='#16212b';lx.fill();for(const c of f.f){if(!c.id)continue;const q=new Path2D();d3.geoPath(pr,q)(c);shapes.push([id3(c.id),q])}lx.beginPath();p(f.b);lx.strokeStyle='#3c4d5c';lx.lineWidth=.7;lx.stroke()}
+ wx.lineJoin='round';const st=moving?3:1;for(const k of['power','oil','gas','net']){if(!on.has(k)||!D[k])continue;for(const bad of[0,1]){wx.beginPath();D[k].forEach((x,i)=>{if(!!broke[k]?.has(i)!==!!bad)return;for(const v of x.v)trace(wx,v,A,st)});wx.strokeStyle=bad?'#8b949c':COL[k];wx.globalAlpha=bad?.55:k==='power'?.34:.5;wx.setLineDash(bad&&k!=='power'?[2,4]:[]);wx.lineWidth=k==='net'?1:.9;if(k==='power'&&bad)wx.globalAlpha=.2;wx.stroke()}}
+ wx.setLineDash([]);wx.globalAlpha=1;if(calm.matches)paint(performance.now())}
+const lev=(i,t)=>{const c=cur[i];if(!c)return base[i]?.light??.6;const k=calm.matches?1:Math.max(0,Math.min(1,(t-c.at)/900));return c.a+(c.b-c.a)*k};
+function paint(t){cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);cx.drawImage(land,0,0);cx.setTransform(Q,0,0,Q,0,0);const A=axes();
+ for(const[i,q]of shapes){const l=lev(i,t),c=cur[i],bl=c&&t>c.at&&t<c.at+1500&&c.b<c.a-.02;cx.globalAlpha=.05+.24*l;cx.fillStyle='#ffce5c';cx.fill(q);if(bl&&!calm.matches){cx.globalAlpha=.5*Math.abs(Math.sin((t-c.at)/110));cx.fillStyle='#ff5a48';cx.fill(q)}if(i===sel){cx.globalAlpha=1;cx.strokeStyle='#f4efe2';cx.lineWidth=2;cx.stroke(q)}}cx.globalAlpha=1;
+ cx.save();cx.setTransform(1,0,0,1,0,0);cx.drawImage(wire,0,0);cx.restore();
+ const sz=Math.min(2.6,1.1+zoom*.28);cx.fillStyle='#ffe9a8';cx.beginPath();for(const i in lights){const L=lights[i],n=Math.round(L.length/3*lev(i,t));for(let m=0;m<n*3;m+=3){const q=P(A,L[m],L[m+1],L[m+2]);if(q&&q[0]>0&&q[0]<W&&q[1]>0&&q[1]<H)cx.rect(q[0]-sz/2,q[1]-sz/2,sz,sz)}}cx.fill();
+ if(!moving&&!calm.matches)for(const k of['gas','oil','net']){if(!on.has(k))continue;cx.fillStyle=k==='net'?'#c9efff':k==='gas'?'#ffd0b0':'#ecd6bd';cx.beginPath();for(const w of flow){if(w.k!==k||broke[k]?.has(w.i))continue;const v=w.v,n=v.length/3-1,u=((t*w.s+w.o)%1)*n,j=Math.floor(u),r=u-j,m=j*3,q=P(A,v[m]+(v[m+3]-v[m])*r,v[m+1]+(v[m+4]-v[m+1])*r,v[m+2]+(v[m+5]-v[m+2])*r);if(q)cx.rect(q[0]-1.5,q[1]-1.5,3,3)}cx.fill()}
+ cx.lineCap='round';for(const c of cuts){const q=P(A,...c);if(!q)continue;for(const[w,s]of[[5,'#050a11'],[2.5,'#ff5a48']]){cx.lineWidth=w;cx.strokeStyle=s;cx.beginPath();cx.moveTo(q[0]-4,q[1]-4);cx.lineTo(q[0]+4,q[1]+4);cx.moveTo(q[0]+4,q[1]-4);cx.lineTo(q[0]-4,q[1]+4);cx.stroke()}}
+ for(const e of ev){const q=P(A,...e.v);if(!q)continue;cx.beginPath();cx.arc(q[0],q[1],Math.max(4,e.r/KM*A.s),0,7);cx.strokeStyle='#ff5a48';cx.globalAlpha=.7;cx.lineWidth=1.5;cx.setLineDash([4,4]);cx.stroke();cx.setLineDash([]);cx.globalAlpha=1}
+ boom=boom.filter(b=>t-b.t<1100);for(const b of boom){const q=P(A,...b.v),k=(t-b.t)/1100;if(!q||k<0)continue;const r=Math.max(26,b.r/KM*A.s)*(.4+1.5*k);cx.globalAlpha=1-k;if(b.tool==='bomb'){cx.beginPath();for(let j=0;j<20;j++){const a=j/20*2*Math.PI,s=r*(j%2?.55:1);cx.lineTo(q[0]+Math.cos(a)*s,q[1]+Math.sin(a)*s)}cx.closePath();cx.fillStyle='#ff5a48';cx.fill();cx.beginPath();cx.arc(q[0],q[1],r*.42,0,7);cx.fillStyle='#ffe27a';cx.fill()}else for(let j=0;j<3;j++){cx.beginPath();const s=b.tool==='storm'?j*2.1+k*9:0;cx.arc(q[0],q[1],r*(.4+j*.3),s,s+(b.tool==='storm'?4:7));cx.lineWidth=4;cx.strokeStyle=b.tool==='storm'?'#dfeaf2':b.tool==='anchor'?'#5cc8ff':'#ff9a5c';cx.stroke()}cx.globalAlpha=1}}
+const DEF=4;
+/* the game rules */
+function levels(B){const S={},g=i=>S[i]??={gt:0,gl:0,dt:0,dl:0,nt:0,nl:0,pt:0,pl:0};
+ D.gas.forEach((x,i)=>{const b=B.gas?.has(i),w=x.w||DEF;for(const c of x.e){g(c).gt+=w;if(b)g(c).gl+=w}if(x.c.length===1){g(x.c[0]).dt+=x.k;if(b)g(x.c[0]).dl+=x.k}});
+ D.lng.forEach((x,i)=>{for(const c of x.c){g(c).gt+=x.w;if(B.lng?.has(i))g(c).gl+=x.w}});
+ D.net.forEach((x,i)=>{const b=B.net?.has(i);for(const c of x.c){g(c).nt++;if(b)g(c).nl+=x.c.length<=3?1:.5}});
+ D.power.forEach((x,i)=>{for(const c of x.c){g(c).pt+=x.len;if(B.power?.has(i))g(c).pl+=x.len}});
+ const O={},ids=new Set([...Object.keys(S),...Object.keys(lights)]);
+ for(const i of ids){const s=S[i]||g(i),e=s.gt?1-s.gl/s.gt:null,d=s.dt?1-s.dl/s.dt:null;O[i]={gas:e!=null&&d!=null?.7*e+.3*d:e??d,net:s.nt?1-s.nl/s.nt:null,cab:s.nt,cabLost:s.nl,light:s.pt?1-s.pl/s.pt:1,est:!s.pt,netEst:!s.nt}}
+ const close=i=>!ev.length||!spot[i]||ev.some(e=>d3.geoDistance(e.g,spot[i])*KM<2500),nb=(i,k)=>{if(!close(i))return O[i][k]==null&&!(near[i]||[]).length?null:1;const v=(near[i]||[]).map(j=>O[j]?.[k]).filter(x=>x!=null);return v.length?v.reduce((a,b)=>a+b,0)/v.length:null},sea={},li={};
+ for(const i of ids)sea[i]=nb(i,'net');for(const i of ids){const o=O[i];if(o.net==null)o.net=sea[i];else if(sea[i]!=null)o.net=Math.max(o.net,.6*sea[i])}
+ for(const i of ids){const o=O[i];if(o.gas!=null)o.light*=1-.25*(1-o.gas)}for(const i of ids)li[i]=nb(i,'light');for(const i of ids)if(li[i]!=null)O[i].light=Math.max(0,O[i].light-.15*(1-li[i]));return O}
+
+function hits(e){const h={},c=[],lim=2*Math.sin(e.r/KM/2),[a,b,d]=e.v,l2=lim*lim;for(const k of e.k){h[k]=[];if(k==='lng'){D.lng.forEach((x,i)=>{if((x.v[0]-a)**2+(x.v[1]-b)**2+(x.v[2]-d)**2<l2)h.lng.push(i)});continue}
+  D[k].forEach((x,i)=>{let bd=l2,bp=null;for(const v of x.v)for(let m=0;m<v.length-3;m+=3){const ux=v[m+3]-v[m],uy=v[m+4]-v[m+1],uz=v[m+5]-v[m+2],q=ux*ux+uy*uy+uz*uz||1e-12,s=Math.max(0,Math.min(1,((a-v[m])*ux+(b-v[m+1])*uy+(d-v[m+2])*uz)/q)),X=v[m]+s*ux,Y=v[m+1]+s*uy,Z=v[m+2]+s*uz,r=(X-a)**2+(Y-b)**2+(Z-d)**2;if(r<bd){bd=r;bp=[X,Y,Z]}}if(bp){h[k].push(i);if(k!=='power')c.push(bp)}})}
+ e.h=h;e.c=c}
+function solve(from){broke={};cuts=[];for(const e of ev){for(const k in e.h){broke[k]??=new Set;for(const i of e.h[k])broke[k].add(i)}cuts.push(...e.c)}const O=levels(broke),t=performance.now();for(const i in O){const a=lev(i,t),s=from&&spot[i]?d3.geoDistance(from,spot[i])*KM:0;cur[i]={a,b:O[i].light,at:t+(from?250+Math.min(2600,s*.7):0)}}now=O;draw();render()}
+let now={},spot={};
+function use(g){if(!ready)return;const T=TOOLS[tool];if(tool==='anchor'&&W3.hi&&W3.hi.f.some(f=>d3.geoContains(f,g))){say('An anchor needs water. Try the sea.');return}
+ const e={tool,r:T.r,k:T.k,g,v:vec(...g)};hits(e);ev.push(e);boom.push({...e,t:performance.now()});sel=null;solve(g);const n=T.k.reduce((a,k)=>a+e.h[k].length,0);say(n?`${T.t}: ${n} ${n===1?'connection':'connections'} hit`:`${T.t}: nothing important was hit here`)}
+const pct=v=>v==null?'no data':Math.round(v*100)+'%';
+function meters(i,b){const o=now[i],z=base[i];for(const[k,t,c]of[['light','Light','--light'],['gas','Gas','--gas'],['net','Internet','--net']]){const m=el('span','m'),l=el('i'),u=el('u');u.style.width=(o[k]??0)*100+'%';u.style.background=`var(${c})`;l.append(u);const est=o[k]!=null&&((k==='light'&&o.est)||(k==='net'&&o.netEst));m.append(el('span','',t),l,el('span','',pct(o[k])+(est?' est.':'')));b.append(m)}}
+function render(){const o=$('#out');o.replaceChildren();$('#undo').disabled=$('#reset').disabled=!ev.length;if(!ready)return;
+ const drop=i=>['light','gas','net'].reduce((a,k)=>a+Math.max(0,(base[i][k]??0)-(now[i][k]??0)),0),hit=Object.keys(now).filter(i=>names[i]&&['light','gas','net'].some(k=>(base[i][k]??0)-(now[i][k]??0)>=.03)).sort((a,b)=>names[a].localeCompare(names[b]));
+ if(sel&&now[sel]){o.append(el('h2','',names[sel]||'Country'));meters(sel,o);const s=now[sel];o.append(el('p','soft',s.cab?`Connected to ${s.cab} sea ${s.cab===1?'cable':'cables'} in use.`:'No sea cables of its own recorded.'));const b=el('button','','Back');b.onclick=()=>{sel=null;render();if(calm.matches)draw()};o.append(b);return}
+ if(!ev.length){o.append(el('h2','','Everything is running'),el('p','','Pick a tool below and click on the globe. Drag to turn it.'),el('p','soft','Hold Shift and click a country to see how well it is connected. On a phone, press and hold.'));return}
+ const x=el('p');x.append(el('span','big',hit.length),` ${hit.length===1?'country notices':'countries notice'}`);o.append(x);const n=k=>broke[k]?.size||0;o.append(el('p','soft',[[n('net'),'internet cable'],[n('gas'),'gas pipeline'],[n('oil'),'oil pipeline'],[n('power'),'power line'],[n('lng'),'gas terminal']].filter(a=>a[0]).map(a=>`${a[0]} ${a[1]}${a[0]>1?'s':''}`).join(', ')+(ev.some(e=>Object.values(e.h).some(a=>a.length))?' out of action. In alphabetical order:':'Nothing is broken.')));
+ for(const i of hit){const b=el('button','c');b.append(el('b','',names[i]));meters(i,b);b.onclick=()=>{sel=i;render();if(spot[i])fly(spot[i])};o.append(b)}}
+let settle;const turned=()=>{moving=true;draw();clearTimeout(settle);settle=setTimeout(()=>{moving=false;draw()},170)},setZoom=z=>{zoom=Math.max(.8,Math.min(9,z));turned()};
+function fly(g){const a=pr.rotate(),f=d3.interpolate(a,[a[0]+((-g[0]-a[0]+540)%360+360)%360-180,-g[1],0]),s=performance.now();if(calm.matches){pr.rotate(f(1));draw();return}const go=t=>{const k=Math.min(1,Math.max(0,(t-s)/600));pr.rotate(f(d3.easeCubicInOut(k)));turned();if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)}
+const pts=new Map();let trav=0,gap=0,hold=0,held=false;
+const at=e=>{const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;return Math.hypot(x-W/2,y-H/2)>pr.scale()?null:pr.invert([x,y])},look=g=>{const f=(W3?.hi||W3?.lo)?.f.find(f=>d3.geoContains(f,g));sel=f?.id?id3(f.id):null;render();if(calm.matches)draw()};
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===1){trav=0;held=false;clearTimeout(hold);if(e.pointerType!=='mouse')hold=setTimeout(()=>{const g=at(e);if(trav<6&&g){held=true;look(g)}},480)}gap=0});
+cv.addEventListener('pointermove',e=>{const o=pts.get(e.pointerId);if(!o)return;const n=[e.clientX,e.clientY];pts.set(e.pointerId,n);if(pts.size===2){const[a,b]=[...pts.values()],g=Math.hypot(a[0]-b[0],a[1]-b[1]);if(gap)setZoom(zoom*g/gap);gap=g;trav=99;return}const dx=n[0]-o[0],dy=n[1]-o[1];trav+=Math.abs(dx)+Math.abs(dy);if(trav<6)return;const r=pr.rotate(),k=57/pr.scale();pr.rotate([r[0]+dx*k,Math.max(-88,Math.min(88,r[1]-dy*k))]);turned()});
+const up=e=>{clearTimeout(hold);if(!pts.delete(e.pointerId))return;gap=0;if(e.type!=='pointerup'||trav>=6||held)return;const g=at(e);if(g)e.shiftKey?look(g):use(g)};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',e=>{e.preventDefault();setZoom(zoom*Math.exp(-e.deltaY*.0015))},{passive:false});
+cv.addEventListener('keydown',e=>{if(e.key==='Enter'){const r=pr.rotate();use([-r[0],-r[1]]);return}const m={ArrowLeft:[8,0],ArrowRight:[-8,0],ArrowUp:[0,-8],ArrowDown:[0,8]}[e.key];if(!m)return;e.preventDefault();const r=pr.rotate();pr.rotate([r[0]+m[0],Math.max(-88,Math.min(88,r[1]+m[1]))]);turned()});
+$('#zin').onclick=()=>setZoom(zoom*1.4);$('#zout').onclick=()=>setZoom(zoom/1.4);
+for(const[k,T]of Object.entries(TOOLS)){const b=el('button');b.innerHTML=`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${T.i}</svg>`;b.append(T.t);b.id='t-'+k;b.setAttribute('aria-pressed',String(k===tool));b.onclick=()=>{tool=k;for(const x of Object.keys(TOOLS))$('#t-'+x).setAttribute('aria-pressed',String(x===k))};$('#tools').append(b)}
+$('#tools').append(el('span','gap'));for(const[i,t,f]of[['undo','Repair last',()=>ev.pop()],['reset','Repair everything',()=>ev=[]]]){const b=el('button','',t);b.id=i;b.disabled=true;b.onclick=()=>{f();sel=null;boom=[];solve();say('')};$('#tools').append(b)}
+for(const[k,t]of Object.entries(LAY)){const b=el('button'),i=el('i');i.style.background=COL[k];b.append(i,t);b.id='l-'+k;b.setAttribute('aria-pressed','true');b.onclick=()=>{on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',String(on.has(k)));draw()};$('#lay').append(b)}
+function size(){W=cv.clientWidth;H=cv.clientHeight;Q=Math.min(devicePixelRatio||1,2);for(const c of[cv,land,wire]){c.width=W*Q;c.height=H*Q}draw()}const ro=new ResizeObserver(size);ro.observe(cv);
+let last=0;const loop=t=>{if(t-last>30&&!document.hidden&&!calm.matches){last=t;paint(t)}requestAnimationFrame(loop)};requestAnimationFrame(loop);
+const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u);return r.json()},world=async r=>{const t=await get(`../ikke-hyggeligt/world-${r}.json`),o=t.objects.countries;return{f:topojson.feature(t,o).features,all:topojson.merge(t,o.geometries),b:topojson.mesh(t,o,(a,b)=>a!==b)}};
+const len=v=>{let s=0;for(let m=3;m<v.length;m+=3)s+=Math.hypot(v[m]-v[m-3],v[m+1]-v[m-2],v[m+2]-v[m-1]);return s};
+(async()=>{try{W3={lo:await world('110m')};draw();const hi=world('50m').then(w=>{W3.hi=w});const[g,o,n,p,l,q,li]=await Promise.all(['gas','oil','net','power','lng','near','lights'].map(x=>get(x+'.json')));await hi;
+ const P1=a=>a.map(x=>({...x,v:x.g.map(pack),g:null}));D.gas=P1(g);D.oil=P1(o);D.net=P1(n);D.power=p.flatMap(x=>x.g.map(z=>{const v=pack(z);return{c:x.c,v:[v],len:len(v)}}));D.lng=l.map(x=>({...x,v:vec(...x.p)}));near=q;
+ for(const i in li){const a=li[i],v=new Float32Array(a.length/2*3);for(let j=0,m=0;j<a.length;j+=2,m+=3)v.set(vec(a[j],a[j+1]),m);lights[i]=v}
+ for(const f of W3.hi.f)if(f.id){const i=id3(f.id);names[i]??=f.properties.name;const G=f.geometry;spot[i]??=d3.geoCentroid(G.type==='MultiPolygon'?{type:'Polygon',coordinates:G.coordinates.reduce((a,b)=>d3.geoArea({type:'Polygon',coordinates:a})>d3.geoArea({type:'Polygon',coordinates:b})?a:b)}:G)}
+ for(const[k,N]of[['net',420],['gas',420],['oil',160]]){const c=[];let s=0;D[k].forEach((x,i)=>x.v.forEach(v=>{if(v.length>5){s+=len(v);c.push([s,i,v])}}));for(let j=0;j<N;j++){const r=Math.random()*s,[,i,v]=c[d3.bisector(a=>a[0]).left(c,r)];flow.push({k,i,v,o:Math.random(),s:Math.min(4e-4,(k==='net'?9e-5:3e-5)/Math.max(.05,len(v)))})}}
+ base=levels({});now=base;ready=true;say('');draw();render()}catch(e){$('#msg').textContent='The map could not be loaded. Reload the page to try again.';console.error(e)}})();
+window.__g={use,levels,get now(){return now},get base(){return base},names,setTool:t=>$('#t-'+t).click()};render();
+}
+</script>
+</body>
+</html>
