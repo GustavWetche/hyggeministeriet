@@ -14,6 +14,277 @@
      "date": "2026-06-09"
     }
    ]
+  },
+  {
+   "ids": [
+    "364",
+    "368",
+    "414"
+   ],
+   "name": "Iran war",
+   "text": "Began on 28 February 2026 with US and Israeli strikes on Iran. A ceasefire collapsed on 8 July. In December, tankers were still being hit in the Strait of Hormuz, and strikes were reported in Kuwait and Iraq.",
+   "sources": [
+    {
+     "name": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "Wikipedia, 2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "376",
+    "275",
+    "422"
+   ],
+   "name": "Israel, Gaza and Lebanon",
+   "text": "Israeli strikes continue in Gaza despite the ceasefire from October 2025. Gaza’s health ministry counts more than 74,900 killed since October 2023.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "887",
+    "682"
+   ],
+   "name": "Yemen and Saudi Arabia",
+   "text": "About 12,900 deaths in 2026. The Houthis began a new ground offensive in September, and they and Saudi Arabia strike each other. More than 400,000 people have fled inside Yemen since August.",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169058",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "729"
+   ],
+   "name": "Sudan",
+   "text": "The army and the RSF have fought since 2023. About 13,700 deaths in 2026 in the conflicts in Sudan and South Sudan.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "466",
+    "854",
+    "562"
+   ],
+   "name": "Sahel: Mali, Burkina Faso and Niger",
+   "text": "Armed Islamist groups fight the armies. About 22,500 deaths in 2026 across the Sahel and Maghreb, the highest count outside Ukraine.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "566",
+    "120"
+   ],
+   "name": "Nigeria and Cameroon",
+   "text": "Islamist groups, bandits and separatists. About 3,650 deaths in Nigeria and 1,800 in Cameroon in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "180"
+   ],
+   "name": "DR Congo",
+   "text": "Several rebel groups fight the army in the east. About 4,300 deaths in 2026. The fighting also slows the response to a large Ebola outbreak.",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169058",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "706"
+   ],
+   "name": "Somalia",
+   "text": "The government fights al-Shabaab. About 7,300 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "231"
+   ],
+   "name": "Ethiopia",
+   "text": "A rebel alliance led largely by Tigrayan fighters began an offensive in September. About 7,100 deaths in Ethiopia’s conflicts in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, 2026 Ethiopian offensive",
+     "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "104"
+   ],
+   "name": "Myanmar",
+   "text": "The military fights many armed groups. About 10,100 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "004",
+    "586"
+   ],
+   "name": "Afghanistan and Pakistan",
+   "text": "Pakistan strikes targets in Afghanistan and fights armed groups at home. About 6,300 deaths in Afghanistan’s conflicts and 2,000 in Pakistan’s in 2026.",
+   "sources": [
+    {
+     "name": "Al-Monitor / Reuters",
+     "url": "https://www.al-monitor.com/originals/2026/12/pakistani-airstrike-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "760"
+   ],
+   "name": "Syria",
+   "text": "Violence after the civil war. About 1,900 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "170"
+   ],
+   "name": "Colombia",
+   "text": "The state fights guerrillas and other armed groups. About 2,000 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "484"
+   ],
+   "name": "Mexico",
+   "text": "Drug cartels fight each other and the state. About 6,900 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ],
+   "kind": "Gang war"
+  },
+  {
+   "ids": [
+    "218"
+   ],
+   "name": "Ecuador",
+   "text": "Gangs fight each other and the state. About 3,400 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ],
+   "kind": "Gang war"
+  },
+  {
+   "ids": [
+    "332"
+   ],
+   "name": "Haiti",
+   "text": "Gangs control large areas, and a foreign force is fighting them. About 3,300 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ],
+   "kind": "Gang war"
   }
  ],
  "frozen": [
@@ -96,6 +367,135 @@
      "name": "Crisis Group",
      "url": "https://www.crisisgroup.org/sites/default/files/crisiswatch/crisiswatch-november-2026-europe-and-central-asia.pdf",
      "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "728"
+   ],
+   "name": "South Sudan",
+   "text": "Fighting between armed groups continues. Its deaths are counted together with Sudan in the source.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "434"
+   ],
+   "name": "Libya",
+   "text": "The country is split between rival governments. About 210 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "140"
+   ],
+   "name": "Central African Republic",
+   "text": "Armed groups fight the government. About 550 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "508"
+   ],
+   "name": "Cabo Delgado, Mozambique",
+   "text": "Islamist insurgency in the north. About 560 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "356",
+    "586"
+   ],
+   "name": "Kashmir",
+   "text": "India and Pakistan both claim the whole area. About 300 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "608"
+   ],
+   "name": "Philippines",
+   "text": "Islamist and communist insurgencies. About 410 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "360"
+   ],
+   "name": "Western New Guinea, Indonesia",
+   "text": "Conflict over independence. About 310 deaths in 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, List of ongoing armed conflicts",
+     "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "408",
+    "410"
+   ],
+   "name": "North and South Korea",
+   "text": "The war from 1950 to 1953 ended in a ceasefire, not a peace treaty. North Korea tested missiles three times in one week in December 2026.",
+   "sources": [
+    {
+     "name": "AP via WSLS",
+     "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "158",
+    "156"
+   ],
+   "name": "Taiwan and China",
+   "text": "China claims Taiwan, which governs itself. China began a new law enforcement operation east of the island on 23 December.",
+   "sources": [
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders",
+     "date": "2026-12-25"
     }
    ]
   }
@@ -248,6 +648,205 @@
      "date": "2026-11-02"
     }
    ]
+  },
+  {
+   "key": "usjp",
+   "name": "US–Japan",
+   "guarantee": true,
+   "members": [
+    "840",
+    "392"
+   ],
+   "text": "A treaty from 1960. The United States has promised to help defend Japan.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "uskr",
+   "name": "US–South Korea",
+   "guarantee": true,
+   "members": [
+    "840",
+    "410"
+   ],
+   "text": "A mutual defence treaty from 1953. The United States repeated its promise in December 2026.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "AP via WSLS",
+     "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "key": "usph",
+   "name": "US–Philippines",
+   "guarantee": true,
+   "members": [
+    "840",
+    "608"
+   ],
+   "text": "A mutual defence treaty from 1951.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "anzus",
+   "name": "ANZUS",
+   "guarantee": true,
+   "members": [
+    "036",
+    "554",
+    "840"
+   ],
+   "text": "A security treaty from 1951 between Australia, New Zealand and the United States.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca Alliance",
+   "guarantee": true,
+   "members": [
+    "682",
+    "586",
+    "792"
+   ],
+   "text": "Signed on 7 August 2026. An attack on one is seen as an attack on all, but each decides what help it gives. It was invoked on 5 October after Houthi attacks on Saudi Arabia.",
+   "sources": [
+    {
+     "name": "Wikipedia, Mecca Defence Alliance",
+     "url": "https://en.wikipedia.org/wiki/Mecca_Defence_Alliance",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "key": "gcc",
+   "name": "Gulf states (GCC)",
+   "guarantee": true,
+   "members": [
+    "048",
+    "414",
+    "512",
+    "634",
+    "682",
+    "784"
+   ],
+   "text": "A joint defence agreement from 2000 between six Gulf states.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "aes",
+   "name": "Sahel states (AES)",
+   "guarantee": true,
+   "members": [
+    "854",
+    "466",
+    "562"
+   ],
+   "text": "A mutual defence pact from 2023 between three military-led countries.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "cnkp",
+   "name": "China–North Korea",
+   "guarantee": true,
+   "members": [
+    "156",
+    "408"
+   ],
+   "text": "A mutual aid treaty from 1961.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "rukp",
+   "name": "Russia–North Korea",
+   "guarantee": true,
+   "members": [
+    "643",
+    "408"
+   ],
+   "text": "A partnership treaty from 2024 with a promise of mutual defence.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "aztr",
+   "name": "Azerbaijan–Turkey",
+   "guarantee": true,
+   "members": [
+    "031",
+    "792"
+   ],
+   "text": "A strategic partnership from 2010 with mutual support.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "key": "aupg",
+   "name": "Australia–Papua New Guinea",
+   "guarantee": true,
+   "members": [
+    "036",
+    "598"
+   ],
+   "text": "The Pukpuk treaty from 2025.",
+   "sources": [
+    {
+     "name": "Wikipedia, Defense pact",
+     "url": "https://en.wikipedia.org/wiki/Defense_pact",
+     "date": "2026-12-07"
+    }
+   ]
   }
  ],
  "freedom": {
@@ -349,9 +948,39 @@
     "score": 79.43
    },
    {
+    "id": "124",
+    "name": "Canada",
+    "score": 78.76
+   },
+   {
+    "id": "710",
+    "name": "South Africa",
+    "score": 77.95
+   },
+   {
+    "id": "554",
+    "name": "New Zealand",
+    "score": 77.38
+   },
+   {
+    "id": "516",
+    "name": "Namibia",
+    "score": 76.97
+   },
+   {
+    "id": "242",
+    "name": "Fiji",
+    "score": 76.76
+   },
+   {
     "id": "250",
     "name": "France",
     "score": 76.68
+   },
+   {
+    "id": "388",
+    "name": "Jamaica",
+    "score": 75.87
    },
    {
     "id": "616",
@@ -359,14 +988,44 @@
     "score": 75.52
    },
    {
+    "id": "158",
+    "name": "Taiwan",
+    "score": 75.44
+   },
+   {
     "id": "724",
     "name": "Spain",
     "score": 75.42
    },
    {
+    "id": "626",
+    "name": "Timor-Leste",
+    "score": 75.29
+   },
+   {
     "id": "498",
     "name": "Moldova",
     "score": 74.77
+   },
+   {
+    "id": "780",
+    "name": "Trinidad and Tobago",
+    "score": 74.7
+   },
+   {
+    "id": "036",
+    "name": "Australia",
+    "score": 74.58
+   },
+   {
+    "id": "740",
+    "name": "Suriname",
+    "score": 73.2
+   },
+   {
+    "id": "690",
+    "name": "Seychelles",
+    "score": 73.04
    },
    {
     "id": "705",
@@ -379,14 +1038,59 @@
     "score": 72.71
    },
    {
+    "id": "188",
+    "name": "Costa Rica",
+    "score": 72.35
+   },
+   {
+    "id": "288",
+    "name": "Ghana",
+    "score": 72.2
+   },
+   {
+    "id": "132",
+    "name": "Cape Verde",
+    "score": 71.98
+   },
+   {
     "id": "499",
     "name": "Montenegro",
     "score": 71.8
    },
    {
+    "id": "480",
+    "name": "Mauritius",
+    "score": 70.92
+   },
+   {
+    "id": "266",
+    "name": "Gabon",
+    "score": 70.57
+   },
+   {
+    "id": "214",
+    "name": "Dominican Republic",
+    "score": 69.73
+   },
+   {
     "id": "807",
     "name": "North Macedonia",
     "score": 69.49
+   },
+   {
+    "id": "270",
+    "name": "Gambia",
+    "score": 69.42
+   },
+   {
+    "id": "410",
+    "name": "South Korea",
+    "score": 69.12
+   },
+   {
+    "id": "858",
+    "name": "Uruguay",
+    "score": 68.72
    },
    {
     "id": "642",
@@ -399,9 +1103,24 @@
     "score": 67.02
    },
    {
+    "id": "776",
+    "name": "Tonga",
+    "score": 66.62
+   },
+   {
+    "id": "076",
+    "name": "Brazil",
+    "score": 66.37
+   },
+   {
     "id": "191",
     "name": "Croatia",
     "score": 66.31
+   },
+   {
+    "id": "384",
+    "name": "Ivory Coast",
+    "score": 66.27
    },
    {
     "id": "804",
@@ -414,9 +1133,49 @@
     "score": 65.16
    },
    {
+    "id": "430",
+    "name": "Liberia",
+    "score": 64.54
+   },
+   {
+    "id": "882",
+    "name": "Samoa",
+    "score": 64.53
+   },
+   {
     "id": "020",
     "name": "Andorra",
     "score": 63.91
+   },
+   {
+    "id": "478",
+    "name": "Mauritania",
+    "score": 63.36
+   },
+   {
+    "id": "392",
+    "name": "Japan",
+    "score": 62.9
+   },
+   {
+    "id": "072",
+    "name": "Botswana",
+    "score": 62.89
+   },
+   {
+    "id": "840",
+    "name": "United States",
+    "score": 62.61
+   },
+   {
+    "id": "591",
+    "name": "Panama",
+    "score": 62.14
+   },
+   {
+    "id": "084",
+    "name": "Belize",
+    "score": 61.66
    },
    {
     "id": "470",
@@ -424,9 +1183,34 @@
     "score": 61.44
    },
    {
+    "id": "178",
+    "name": "Congo",
+    "score": 61.21
+   },
+   {
+    "id": "454",
+    "name": "Malawi",
+    "score": 60.96
+   },
+   {
+    "id": "152",
+    "name": "Chile",
+    "score": 60.84
+   },
+   {
     "id": "100",
     "name": "Bulgaria",
     "score": 60.28
+   },
+   {
+    "id": "174",
+    "name": "Comoros",
+    "score": 60.23
+   },
+   {
+    "id": "598",
+    "name": "Papua New Guinea",
+    "score": 60.11
    },
    {
     "id": "348",
@@ -434,9 +1218,39 @@
     "score": 59.85
    },
    {
+    "id": "634",
+    "name": "Qatar",
+    "score": 59.79
+   },
+   {
+    "id": "328",
+    "name": "Guyana",
+    "score": 59.58
+   },
+   {
+    "id": "894",
+    "name": "Zambia",
+    "score": 58.58
+   },
+   {
+    "id": "686",
+    "name": "Senegal",
+    "score": 58.11
+   },
+   {
+    "id": "694",
+    "name": "Sierra Leone",
+    "score": 57.06
+   },
+   {
     "id": "196",
     "name": "Cyprus",
     "score": 56.91
+   },
+   {
+    "id": "140",
+    "name": "Central African Republic",
+    "score": 56.73
    },
    {
     "id": "008",
@@ -449,9 +1263,29 @@
     "score": 55.89
    },
    {
+    "id": "496",
+    "name": "Mongolia",
+    "score": 55.79
+   },
+   {
     "id": "300",
     "name": "Greece",
     "score": 55.05
+   },
+   {
+    "id": "524",
+    "name": "Nepal",
+    "score": 54.8
+   },
+   {
+    "id": "600",
+    "name": "Paraguay",
+    "score": 54.67
+   },
+   {
+    "id": "426",
+    "name": "Lesotho",
+    "score": 54.37
    },
    {
     "id": "070",
@@ -459,9 +1293,219 @@
     "score": 54.29
    },
    {
+    "id": "068",
+    "name": "Bolivia",
+    "score": 54.25
+   },
+   {
+    "id": "764",
+    "name": "Thailand",
+    "score": 53.97
+   },
+   {
+    "id": "148",
+    "name": "Chad",
+    "score": 53.9
+   },
+   {
+    "id": "226",
+    "name": "Equatorial Guinea",
+    "score": 52.79
+   },
+   {
+    "id": "458",
+    "name": "Malaysia",
+    "score": 52.73
+   },
+   {
+    "id": "096",
+    "name": "Brunei",
+    "score": 52.58
+   },
+   {
+    "id": "768",
+    "name": "Togo",
+    "score": 52.56
+   },
+   {
+    "id": "032",
+    "name": "Argentina",
+    "score": 52.44
+   },
+   {
+    "id": "508",
+    "name": "Mozambique",
+    "score": 52.27
+   },
+   {
+    "id": "624",
+    "name": "Guinea-Bissau",
+    "score": 51.99
+   },
+   {
+    "id": "748",
+    "name": "Eswatini",
+    "score": 51.94
+   },
+   {
+    "id": "170",
+    "name": "Colombia",
+    "score": 51.66
+   },
+   {
+    "id": "450",
+    "name": "Madagascar",
+    "score": 50.95
+   },
+   {
     "id": "688",
     "name": "Serbia",
     "score": 50.79
+   },
+   {
+    "id": "504",
+    "name": "Morocco",
+    "score": 50.55
+   },
+   {
+    "id": "404",
+    "name": "Kenya",
+    "score": 50.51
+   },
+   {
+    "id": "332",
+    "name": "Haiti",
+    "score": 50.32
+   },
+   {
+    "id": "462",
+    "name": "Maldives",
+    "score": 49.23
+   },
+   {
+    "id": "024",
+    "name": "Angola",
+    "score": 48.82
+   },
+   {
+    "id": "854",
+    "name": "Burkina Faso",
+    "score": 48.52
+   },
+   {
+    "id": "324",
+    "name": "Guinea",
+    "score": 48.45
+   },
+   {
+    "id": "566",
+    "name": "Nigeria",
+    "score": 48.11
+   },
+   {
+    "id": "204",
+    "name": "Benin",
+    "score": 47.39
+   },
+   {
+    "id": "608",
+    "name": "Philippines",
+    "score": 46.79
+   },
+   {
+    "id": "422",
+    "name": "Lebanon",
+    "score": 46.49
+   },
+   {
+    "id": "376",
+    "name": "Israel",
+    "score": 46.46
+   },
+   {
+    "id": "834",
+    "name": "Tanzania",
+    "score": 46.22
+   },
+   {
+    "id": "728",
+    "name": "South Sudan",
+    "score": 46.16
+   },
+   {
+    "id": "108",
+    "name": "Burundi",
+    "score": 46.14
+   },
+   {
+    "id": "562",
+    "name": "Niger",
+    "score": 46.02
+   },
+   {
+    "id": "466",
+    "name": "Mali",
+    "score": 45.63
+   },
+   {
+    "id": "484",
+    "name": "Mexico",
+    "score": 45.23
+   },
+   {
+    "id": "702",
+    "name": "Singapore",
+    "score": 44.57
+   },
+   {
+    "id": "716",
+    "name": "Zimbabwe",
+    "score": 44.37
+   },
+   {
+    "id": "218",
+    "name": "Ecuador",
+    "score": 44.37
+   },
+   {
+    "id": "706",
+    "name": "Somalia",
+    "score": 43.84
+   },
+   {
+    "id": "512",
+    "name": "Oman",
+    "score": 43.67
+   },
+   {
+    "id": "320",
+    "name": "Guatemala",
+    "score": 43.21
+   },
+   {
+    "id": "360",
+    "name": "Indonesia",
+    "score": 43.02
+   },
+   {
+    "id": "180",
+    "name": "DR Congo",
+    "score": 42.16
+   },
+   {
+    "id": "800",
+    "name": "Uganda",
+    "score": 41.98
+   },
+   {
+    "id": "340",
+    "name": "Honduras",
+    "score": 41.02
+   },
+   {
+    "id": "120",
+    "name": "Cameroon",
+    "score": 40.88
    },
    {
     "id": "268",
@@ -469,14 +1513,184 @@
     "score": 40.77
    },
    {
+    "id": "144",
+    "name": "Sri Lanka",
+    "score": 40.77
+   },
+   {
+    "id": "414",
+    "name": "Kuwait",
+    "score": 40.44
+   },
+   {
+    "id": "788",
+    "name": "Tunisia",
+    "score": 40.43
+   },
+   {
+    "id": "434",
+    "name": "Libya",
+    "score": 40.34
+   },
+   {
+    "id": "646",
+    "name": "Rwanda",
+    "score": 39.58
+   },
+   {
+    "id": "344",
+    "name": "Hong Kong",
+    "score": 39.49
+   },
+   {
+    "id": "760",
+    "name": "Syria",
+    "score": 39.44
+   },
+   {
+    "id": "400",
+    "name": "Jordan",
+    "score": 39.33
+   },
+   {
+    "id": "222",
+    "name": "El Salvador",
+    "score": 38.88
+   },
+   {
+    "id": "604",
+    "name": "Peru",
+    "score": 37.86
+   },
+   {
+    "id": "012",
+    "name": "Algeria",
+    "score": 37.38
+   },
+   {
+    "id": "417",
+    "name": "Kyrgyzstan",
+    "score": 35.06
+   },
+   {
+    "id": "860",
+    "name": "Uzbekistan",
+    "score": 34.95
+   },
+   {
+    "id": "231",
+    "name": "Ethiopia",
+    "score": 34.66
+   },
+   {
+    "id": "398",
+    "name": "Kazakhstan",
+    "score": 34.41
+   },
+   {
+    "id": "064",
+    "name": "Bhutan",
+    "score": 33.5
+   },
+   {
+    "id": "116",
+    "name": "Cambodia",
+    "score": 33.28
+   },
+   {
+    "id": "050",
+    "name": "Bangladesh",
+    "score": 33.05
+   },
+   {
+    "id": "586",
+    "name": "Pakistan",
+    "score": 32.61
+   },
+   {
+    "id": "418",
+    "name": "Laos",
+    "score": 32.54
+   },
+   {
+    "id": "762",
+    "name": "Tajikistan",
+    "score": 32.22
+   },
+   {
+    "id": "275",
+    "name": "Palestine",
+    "score": 32.09
+   },
+   {
+    "id": "356",
+    "name": "India",
+    "score": 31.96
+   },
+   {
+    "id": "784",
+    "name": "United Arab Emirates",
+    "score": 30.86
+   },
+   {
+    "id": "862",
+    "name": "Venezuela",
+    "score": 30.48
+   },
+   {
+    "id": "192",
+    "name": "Cuba",
+    "score": 29.22
+   },
+   {
+    "id": "729",
+    "name": "Sudan",
+    "score": 29.02
+   },
+   {
+    "id": "368",
+    "name": "Iraq",
+    "score": 28.85
+   },
+   {
     "id": "792",
     "name": "Türkiye",
     "score": 27.94
    },
    {
+    "id": "887",
+    "name": "Yemen",
+    "score": 27.89
+   },
+   {
     "id": "112",
     "name": "Belarus",
     "score": 27.72
+   },
+   {
+    "id": "104",
+    "name": "Myanmar",
+    "score": 26.38
+   },
+   {
+    "id": "262",
+    "name": "Djibouti",
+    "score": 25.04
+   },
+   {
+    "id": "558",
+    "name": "Nicaragua",
+    "score": 24.98
+   },
+   {
+    "id": "818",
+    "name": "Egypt",
+    "score": 24.92
+   },
+   {
+    "id": "048",
+    "name": "Bahrain",
+    "score": 24.84
    },
    {
     "id": "031",
@@ -487,6 +1701,46 @@
     "id": "643",
     "name": "Russia",
     "score": 23.15
+   },
+   {
+    "id": "795",
+    "name": "Turkmenistan",
+    "score": 23.06
+   },
+   {
+    "id": "704",
+    "name": "Vietnam",
+    "score": 21.15
+   },
+   {
+    "id": "004",
+    "name": "Afghanistan",
+    "score": 19.51
+   },
+   {
+    "id": "682",
+    "name": "Saudi Arabia",
+    "score": 19.11
+   },
+   {
+    "id": "364",
+    "name": "Iran",
+    "score": 17.45
+   },
+   {
+    "id": "156",
+    "name": "China",
+    "score": 13.85
+   },
+   {
+    "id": "408",
+    "name": "North Korea",
+    "score": 12.67
+   },
+   {
+    "id": "232",
+    "name": "Eritrea",
+    "score": 10.24
    }
   ],
   "sources": [
@@ -494,45 +1748,265 @@
     "name": "Reporters Without Borders",
     "url": "https://rsf.org/en/index",
     "date": "2026-12-25"
+   },
+   {
+    "name": "Wikipedia, table of all scores",
+    "url": "https://en.wikipedia.org/wiki/World_Press_Freedom_Index",
+    "date": "2026-10-26"
    }
   ]
  },
  "displacement": {
-  "fromId": "804",
-  "fromLat": 49,
-  "fromLng": 31.5,
-  "note": "4.38 million people from Ukraine had temporary protection in the EU at the end of October 2026. Eurostat’s news item gives totals for these four countries only.",
-  "countries": [
-   {
-    "id": "276",
-    "name": "Germany",
-    "n": 1306865,
-    "asOf": "31 October 2026"
-   },
-   {
-    "id": "616",
-    "name": "Poland",
-    "n": 848285,
-    "asOf": "31 October 2026"
-   },
-   {
-    "id": "203",
-    "name": "Czechia",
-    "n": 391720,
-    "asOf": "30 September 2026"
-   },
-   {
-    "id": "724",
-    "name": "Spain",
-    "n": 276710,
-    "asOf": "31 October 2026"
-   }
-  ],
+  "asOf": "mid-2026",
+  "note": "41.7 million people had fled their country by the middle of 2026, including 6 million Palestine refugees. The map shows the largest movements that UNHCR gives figures for, not all of them.",
   "sources": [
    {
-    "name": "Eurostat",
-    "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261222-3",
-    "date": "2026-12-22"
+    "name": "UNHCR, Mid-Year Trends 2026",
+    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+    "date": "2026-10-20"
+   }
+  ],
+  "flows": [
+   {
+    "id": "862",
+    "name": "Venezuela",
+    "at": [
+     -66,
+     7.5
+    ],
+    "total": 6600000,
+    "to": [
+     {
+      "id": "170",
+      "n": 2800000
+     },
+     {
+      "id": "604",
+      "n": 1100000
+     },
+     {
+      "id": "076",
+      "n": 760400
+     }
+    ],
+    "note": "Country figures: end of June 2026.",
+    "sources": [
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   {
+    "id": "804",
+    "name": "Ukraine",
+    "at": [
+     31.5,
+     49
+    ],
+    "total": 5200000,
+    "to": [
+     {
+      "id": "276",
+      "n": 1306865
+     },
+     {
+      "id": "616",
+      "n": 848285
+     },
+     {
+      "id": "203",
+      "n": 391720
+     },
+     {
+      "id": "724",
+      "n": 276710
+     }
+    ],
+    "note": "Country figures: temporary protection in the EU, September and October 2026.",
+    "sources": [
+     {
+      "name": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261222-3",
+      "date": "2026-12-22"
+     },
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   {
+    "id": "760",
+    "name": "Syria",
+    "at": [
+     38.5,
+     35
+    ],
+    "total": 5000000,
+    "to": [
+     {
+      "id": "792",
+      "n": 2300000
+     },
+     {
+      "id": "422",
+      "n": 889600
+     },
+     {
+      "id": "276",
+      "n": 646800
+     },
+     {
+      "id": "400",
+      "n": 370200
+     }
+    ],
+    "note": "Country figures: end of June 2026.",
+    "sources": [
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   {
+    "id": "004",
+    "name": "Afghanistan",
+    "at": [
+     66,
+     34
+    ],
+    "total": 3300000,
+    "to": [
+     {
+      "id": "364",
+      "n": 1600000
+     },
+     {
+      "id": "586",
+      "n": 955700
+     }
+    ],
+    "note": "Country figures: end of June 2026.",
+    "sources": [
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   {
+    "id": "729",
+    "name": "Sudan",
+    "at": [
+     30,
+     15.5
+    ],
+    "total": 2900000,
+    "to": [
+     {
+      "id": "148",
+      "n": 1400000
+     },
+     {
+      "id": "818",
+      "n": 1100000
+     },
+     {
+      "id": "728",
+      "n": 615000
+     },
+     {
+      "id": "434",
+      "n": 567700
+     }
+    ],
+    "note": "Country figures: end of June 2026.",
+    "sources": [
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   {
+    "id": "728",
+    "name": "South Sudan",
+    "at": [
+     30.5,
+     7.3
+    ],
+    "total": 2400000,
+    "to": [
+     {
+      "id": "800",
+      "n": 1060000
+     },
+     {
+      "id": "231",
+      "n": 420000
+     }
+    ],
+    "note": "Country figures are worked out from UNHCR’s percentages, end of June 2026.",
+    "sources": [
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   {
+    "id": "104",
+    "name": "Myanmar",
+    "at": [
+     96,
+     21
+    ],
+    "total": null,
+    "to": [
+     {
+      "id": "050",
+      "n": 1200000
+     }
+    ],
+    "note": "Country figures: end of June 2026.",
+    "sources": [
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   {
+    "id": "180",
+    "name": "DR Congo",
+    "at": [
+     27.5,
+     -3
+    ],
+    "total": null,
+    "to": [
+     {
+      "id": "108",
+      "n": 157900
+     }
+    ],
+    "note": "Country figures: end of June 2026.",
+    "sources": [
+     {
+      "name": "UNHCR, Mid-Year Trends 2026",
+      "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+      "date": "2026-10-20"
+     }
+    ]
    }
   ]
  },
@@ -543,17 +2017,17 @@
    "lat": 26.57,
    "lng": 56.25,
    "status": "Severe",
-   "text": "Eight vessels were hit from 14 to 20 December. Ship crossings are far below normal.",
+   "text": "Traffic is about 80% below normal. Three tankers were hit on 22 December.",
    "sources": [
     {
-     "name": "Palaemon Maritime",
-     "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026",
-     "date": "2026-12-20"
+     "name": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran",
+     "date": "2026-12-25"
     },
     {
-     "name": "TI Insight",
-     "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/",
-     "date": "2026-12-16"
+     "name": "Forwarder News tracker",
+     "url": "https://www.forwardernews.com/trackers/red-sea-hormuz",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -563,12 +2037,17 @@
    "lat": 12.6,
    "lng": 43.3,
    "status": "Disrupted",
-   "text": "Tankers were hit in Yemen and Saudi Arabia on 19 and 20 December.",
+   "text": "The Houthis threaten ships linked to Saudi Arabia. Traffic is growing again, with about 29 ships a day.",
    "sources": [
     {
-     "name": "Palaemon Maritime",
-     "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026",
+     "name": "Forwarder News tracker",
+     "url": "https://www.forwardernews.com/trackers/red-sea-hormuz",
      "date": "2026-12-20"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat",
+     "date": "2026-12-05"
     }
    ]
   },
@@ -608,6 +2087,66 @@
    ]
   },
   {
+   "key": "suez",
+   "name": "Suez Canal",
+   "lat": 30.6,
+   "lng": 32.33,
+   "status": "Watch",
+   "text": "About 43 ships a day in mid-December. Several large shipping lines have come back from the route around Africa.",
+   "sources": [
+    {
+     "name": "Forwarder News tracker",
+     "url": "https://www.forwardernews.com/trackers/red-sea-hormuz",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "key": "panama",
+   "name": "Panama Canal",
+   "lat": 9.1,
+   "lng": -79.7,
+   "status": "Watch",
+   "text": "Record-low rain in November. From 27 December, the largest ships must lie 30 cm higher in the water, so they can carry less.",
+   "sources": [
+    {
+     "name": "gCaptain",
+     "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "key": "malacca",
+   "name": "Straits of Malacca and Singapore",
+   "lat": 1.9,
+   "lng": 102.4,
+   "status": "Watch",
+   "text": "Three ships were boarded by robbers in early November. There were 28 cases this year by mid-November, far fewer than in 2025.",
+   "sources": [
+    {
+     "name": "Kuehne+Nagel / Lloyd’s List",
+     "url": "https://mykn.kuehne-nagel.com/news/article/recaap-issues-alert-over-singapore-strait-as",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "key": "taiwan",
+   "name": "Waters around Taiwan",
+   "lat": 23.6,
+   "lng": 123,
+   "status": "Watch",
+   "text": "China began a law enforcement operation on 23 December. Taiwan told ships to ignore Chinese orders.",
+   "sources": [
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
    "key": "danish",
    "name": "Danish Straits",
    "lat": 55.6,
@@ -626,15 +2165,6 @@
    "sources": []
   },
   {
-   "key": "suez",
-   "name": "Suez Canal",
-   "lat": 30.6,
-   "lng": 32.33,
-   "status": "Not assessed",
-   "text": "Links the Mediterranean and the Red Sea. No current status checked yet.",
-   "sources": []
-  },
-  {
    "key": "gibraltar",
    "name": "Strait of Gibraltar",
    "lat": 35.97,
@@ -643,5 +2173,227 @@
    "text": "Links the Mediterranean and the Atlantic. No current status checked yet.",
    "sources": []
   }
- ]
+ ],
+ "warNote": "Counted as war here: at least 1,000 deaths this year. Figures from Wikipedia’s running list are estimates, and some cover several conflicts at once.",
+ "regions": {
+  "152": "americas",
+  "600": "americas",
+  "858": "americas",
+  "068": "americas",
+  "218": "americas",
+  "740": "americas",
+  "076": "americas",
+  "604": "americas",
+  "328": "americas",
+  "862": "americas",
+  "170": "americas",
+  "032": "americas",
+  "064": "asia",
+  "144": "asia",
+  "586": "asia",
+  "050": "asia",
+  "524": "asia",
+  "462": "asia",
+  "004": "asia",
+  "356": "asia",
+  "232": "africa",
+  "266": "africa",
+  "646": "africa",
+  "270": "africa",
+  "384": "africa",
+  "180": "africa",
+  "710": "africa",
+  "504": "africa",
+  "478": "africa",
+  "678": "africa",
+  "566": "africa",
+  "178": "africa",
+  "226": "africa",
+  "694": "africa",
+  "450": "africa",
+  "716": "africa",
+  "174": "africa",
+  "729": "africa",
+  "404": "africa",
+  "324": "africa",
+  "466": "africa",
+  "686": "africa",
+  "728": "africa",
+  "024": "africa",
+  "706": "africa",
+  "834": "africa",
+  "108": "africa",
+  "430": "africa",
+  "012": "africa",
+  "562": "africa",
+  "854": "africa",
+  "768": "africa",
+  "204": "africa",
+  "454": "africa",
+  "426": "africa",
+  "818": "africa",
+  "120": "africa",
+  "140": "africa",
+  "231": "africa",
+  "800": "africa",
+  "516": "africa",
+  "148": "africa",
+  "748": "africa",
+  "434": "africa",
+  "508": "africa",
+  "288": "africa",
+  "690": "africa",
+  "732": "africa",
+  "132": "africa",
+  "894": "africa",
+  "480": "africa",
+  "788": "africa",
+  "262": "africa",
+  "624": "africa",
+  "072": "africa",
+  "304": "americas",
+  "124": "americas",
+  "840": "americas",
+  "666": "americas",
+  "060": "americas",
+  "484": "americas",
+  "702": "asia",
+  "496": "asia",
+  "104": "asia",
+  "360": "asia",
+  "626": "asia",
+  "598": "oceania",
+  "408": "asia",
+  "392": "asia",
+  "344": "asia",
+  "704": "asia",
+  "458": "asia",
+  "608": "asia",
+  "418": "asia",
+  "156": "asia",
+  "764": "asia",
+  "158": "asia",
+  "096": "asia",
+  "116": "asia",
+  "410": "asia",
+  "795": "asia",
+  "643": "europe",
+  "051": "europe",
+  "417": "asia",
+  "860": "asia",
+  "268": "europe",
+  "031": "europe",
+  "762": "asia",
+  "398": "asia",
+  "752": "europe",
+  "620": "europe",
+  "203": "europe",
+  "578": "europe",
+  "380": "europe",
+  "008": "europe",
+  "056": "europe",
+  "112": "europe",
+  "492": "europe",
+  "191": "europe",
+  "498": "europe",
+  "442": "europe",
+  "674": "europe",
+  "499": "europe",
+  "XKX": "europe",
+  "826": "europe",
+  "703": "europe",
+  "250": "europe",
+  "040": "europe",
+  "020": "europe",
+  "352": "europe",
+  "832": "europe",
+  "833": "europe",
+  "233": "europe",
+  "100": "europe",
+  "438": "europe",
+  "372": "europe",
+  "642": "europe",
+  "688": "europe",
+  "807": "europe",
+  "246": "europe",
+  "234": "europe",
+  "070": "europe",
+  "724": "europe",
+  "428": "europe",
+  "300": "europe",
+  "196": "europe",
+  "470": "europe",
+  "528": "europe",
+  "348": "europe",
+  "276": "europe",
+  "616": "europe",
+  "804": "europe",
+  "208": "europe",
+  "705": "europe",
+  "831": "europe",
+  "756": "europe",
+  "440": "europe",
+  "090": "oceania",
+  "554": "oceania",
+  "580": "oceania",
+  "242": "oceania",
+  "876": "oceania",
+  "520": "oceania",
+  "612": "oceania",
+  "585": "oceania",
+  "540": "oceania",
+  "570": "oceania",
+  "548": "oceania",
+  "258": "oceania",
+  "776": "oceania",
+  "036": "oceania",
+  "882": "oceania",
+  "316": "oceania",
+  "584": "oceania",
+  "184": "oceania",
+  "296": "oceania",
+  "016": "oceania",
+  "574": "oceania",
+  "332": "americas",
+  "212": "americas",
+  "044": "americas",
+  "630": "americas",
+  "388": "americas",
+  "780": "americas",
+  "796": "americas",
+  "308": "americas",
+  "660": "americas",
+  "340": "americas",
+  "662": "americas",
+  "192": "americas",
+  "136": "americas",
+  "533": "americas",
+  "188": "americas",
+  "558": "americas",
+  "028": "americas",
+  "084": "americas",
+  "659": "americas",
+  "591": "americas",
+  "500": "americas",
+  "222": "americas",
+  "670": "americas",
+  "052": "americas",
+  "214": "americas",
+  "320": "americas",
+  "792": "europe",
+  "682": "mideast",
+  "414": "mideast",
+  "512": "mideast",
+  "784": "mideast",
+  "364": "mideast",
+  "634": "mideast",
+  "048": "mideast",
+  "760": "mideast",
+  "887": "mideast",
+  "400": "mideast",
+  "422": "mideast",
+  "376": "mideast",
+  "368": "mideast",
+  "275": "mideast"
+ }
 }

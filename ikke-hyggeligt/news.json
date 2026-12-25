@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-25T17:52:33Z",
+ "lastRun": "2026-12-25T20:10:00Z",
  "items": [
   {
    "id": "2026-12-25-zaporizjzja",
@@ -57,6 +57,64 @@
    "casualtyNote": "From the Moscow-installed head of the area.",
    "unclear": "The exact place and time are not given. The date is the day it was reported, and the dot is approximate.",
    "addedAt": "2026-12-25T16:52:44Z"
+  },
+  {
+   "id": "2026-12-25-tavriiske-car",
+   "cat": "war",
+   "date": "2026-12-25",
+   "countryId": "804",
+   "lat": 47.65,
+   "lng": 35.7,
+   "killed": 1,
+   "injured": 2,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T19:53:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Tavriiske, near Orikhiv, Zaporizhzhia region",
+   "title": "Woman killed as drones hit car during Christmas truce",
+   "summary": "Drones hit a civilian car in Tavriiske and set it on fire. Ukraine's military says three civilians were leaving the front-line area, hoping the ceasefire would hold.",
+   "role": "At war",
+   "aggressor": "Russia, according to Ukraine's 65th Mechanized Brigade",
+   "target": "Civilians in a car",
+   "casualtyNote": "From the Ukrainian brigade. One of the injured is in serious condition.",
+   "unclear": "The account comes only from the Ukrainian military. The position on the map is approximate.",
+   "addedAt": "2026-12-25T19:53:00Z"
+  },
+  {
+   "id": "2026-12-25-sudan-gedaref",
+   "cat": "war",
+   "date": "2026-12-25",
+   "countryId": "729",
+   "lat": 14.03,
+   "lng": 35.38,
+   "killed": 3,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Al-Monitor / AFP",
+     "url": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Sudan",
+   "place": "Gedaref and Gallabat",
+   "title": "Sudan’s army says RSF attacked from Ethiopia",
+   "summary": "Drones hit the city of Gedaref, and there was fighting near the border town of Gallabat. Ethiopia says it is neutral.",
+   "aggressor": "RSF, according to the army",
+   "target": "Sudan’s army",
+   "casualtyNote": "From a hospital source. Claims about fighters killed could not be checked.",
+   "unclear": "An RSF ally says it took Gallabat. The army says it stopped the attack.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-12-25-kherson-boligblok",
@@ -127,6 +185,33 @@
    "addedAt": "2026-12-25T15:44:17Z"
   },
   {
+   "id": "2026-12-25-bockau-explosion",
+   "cat": "incident",
+   "date": "2026-12-25",
+   "countryId": "276",
+   "lat": 50.54,
+   "lng": 12.69,
+   "injured": 10,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "AFP via Yahoo Nachrichten",
+     "url": "https://de.nachrichten.yahoo.com/zehn-verletzte-explosion-wohnhaus-sachsen-132313298.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T19:53:00Z",
+   "type": "Explosion",
+   "country": "Germany",
+   "place": "Bockau, Saxony",
+   "title": "Ten injured in explosion in German apartment building",
+   "summary": "A blast in the cellar and a fire hit a residential building on Christmas night. Two men were seriously injured, and children were among the others hurt.",
+   "aggressor": "Not established",
+   "casualtyNote": "At least ten, according to Chemnitz police.",
+   "unclear": "The cause is not established. Police found fireworks in the building and are checking whether they set off the blast, and whether it was negligent or deliberate.",
+   "addedAt": "2026-12-25T19:53:00Z"
+  },
+  {
    "id": "2026-12-24-rostov-brjansk",
    "cat": "war",
    "date": "2026-12-24",
@@ -183,6 +268,60 @@
    "casualtyNote": "The source gives no casualty figures.",
    "unclear": "Reuters could not independently verify the reports.",
    "addedAt": "2026-12-25T16:52:44Z"
+  },
+  {
+   "id": "2026-12-24-kinshasa-floods",
+   "cat": "disaster",
+   "date": "2026-12-24",
+   "countryId": "180",
+   "lat": -4.33,
+   "lng": 15.3,
+   "killed": 115,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Times of Israel / Reuters",
+     "url": "https://www.timesofisrael.com/liveblog_entry/torrential-rain-in-democratic-republic-of-congo-kills-115-people-in-capital-kinshasa-officials-say"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Flood",
+   "country": "DR Congo",
+   "place": "Kinshasa",
+   "title": "Floods kill at least 115 in Kinshasa",
+   "summary": "Four days of heavy rain caused floods and landslides in the capital. Twelve people are missing.",
+   "casualtyNote": "From the city’s governor and the government.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-24-gaza-strikes",
+   "cat": "war",
+   "date": "2026-12-24",
+   "countryId": "275",
+   "lat": 31.38,
+   "lng": 34.33,
+   "killed": 3,
+   "injured": 11,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Palestine",
+   "place": "Khan Younis and Deir al-Balah, Gaza",
+   "title": "Israeli strikes kill three in Gaza",
+   "summary": "A couple were killed when their house was hit, and a man was killed by a drone. A children’s hospital lost its second generator.",
+   "aggressor": "Israel",
+   "target": "Gaza",
+   "casualtyNote": "From hospitals and the news agency Wafa.",
+   "unclear": "Israel says it hit a Hamas fighter in one strike and did not comment on the rest.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-12-24-donetsk",
@@ -272,6 +411,40 @@
    "unclear": "Parliament has not voted yet."
   },
   {
+   "id": "2026-12-23-paktika-airstrike",
+   "cat": "war",
+   "date": "2026-12-23",
+   "countryId": "004",
+   "lat": 32.6,
+   "lng": 69.2,
+   "killed": 8,
+   "injured": 19,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "Al-Monitor / Reuters",
+     "url": "https://www.al-monitor.com/originals/2026/12/pakistani-airstrike-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Eurasia Review",
+     "url": "https://www.eurasiareview.com/24122026-un-says-at-least-8-civilians-killed-in-pakistani-strike-in-eastern-afghanistan/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Afghanistan",
+   "place": "Barmal, Paktika",
+   "title": "Pakistani airstrike kills civilians in Afghanistan",
+   "summary": "Homes in a border district were hit overnight. Pakistan says it struck militant hideouts.",
+   "aggressor": "Pakistan",
+   "target": "Afghanistan",
+   "casualtyNote": "The UN’s count of civilians. The Taliban say at least 12 were killed. Pakistan says it killed 19 militants.",
+   "unclear": "How many of the dead were civilians.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-12-23-moscow-region-drones",
    "cat": "war",
    "date": "2026-12-23",
@@ -338,6 +511,29 @@
    "unclear": "Russia says the targets were military, energy and ports."
   },
   {
+   "id": "2026-12-23-kenya-ebola-free",
+   "cat": "good",
+   "date": "2026-12-23",
+   "countryId": "404",
+   "lat": -1.29,
+   "lng": 36.82,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169060"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Health",
+   "country": "Kenya",
+   "place": "Nairobi",
+   "title": "Kenya is free of Ebola",
+   "summary": "Kenya went 42 days without a new case. Nine people were infected and two died, all in one cluster.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-12-23-finland-pihtipudas",
    "cat": "incident",
    "date": "2026-12-23",
@@ -362,19 +558,29 @@
      "date": "2026-12-25",
      "name": "The Moscow Times",
      "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
     }
    ],
-   "updatedAt": "2026-12-25T17:52:33Z",
+   "updatedAt": "2026-12-25T18:52:42Z",
    "type": "Airspace",
    "country": "Finland",
    "place": "Pihtipudas",
    "title": "Finnish fighter jet shot down an unmanned object",
-   "summary": "The object crossed Finland’s eastern border and was shot down about 20 km northeast of Pihtipudas. President Stubb says it was highly likely a Russian KH-101 cruise missile carrying explosives.",
+   "summary": "The object crossed Finland’s eastern border and was shot down near Pihtipudas after about 35 minutes. President Stubb says it was highly likely a Russian KH-101 cruise missile carrying explosives, and Finland has summoned Russia's ambassador.",
    "role": "Third country, not a party to the war",
    "aggressor": "Russia, highly likely according to Finland’s president",
    "target": "Finnish airspace",
-   "casualtyNote": "No injuries, according to The Moscow Times.",
-   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Finland's border guard had received no reply from Russia, and the Russian embassy had not commented."
+   "casualtyNote": "No injuries, according to Al Jazeera and The Moscow Times.",
+   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Finnish authorities say Russian air traffic controllers warned them that an object was approaching. The Kremlin says it will wait for an investigation before commenting."
   },
   {
    "id": "2026-12-23-eu-renewables",
@@ -397,6 +603,35 @@
    "place": "EU, shown at Denmark",
    "title": "Renewables supply half of EU electricity",
    "summary": "Renewable sources made 50.7% of EU electricity from July to September, up from 49.6% a year earlier. In Denmark it was 96.2%."
+  },
+  {
+   "id": "2026-12-23-china-taiwan-operation",
+   "cat": "threat",
+   "date": "2026-12-23",
+   "countryId": "158",
+   "lat": 23.6,
+   "lng": 122.6,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Ships",
+   "country": "Taiwan",
+   "place": "Waters east of Taiwan",
+   "title": "China starts law enforcement operation east of Taiwan",
+   "summary": "China says it answers boundary talks between Japan and the Philippines. Taiwan calls it harassment and tells ships to ignore Chinese orders.",
+   "aggressor": "China",
+   "target": "Taiwan",
+   "casualtyNote": "No casualties mentioned.",
+   "fromId": "156",
+   "fromLat": 26.1,
+   "fromLng": 119.3,
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-12-23-belgorod-bryansk",
@@ -427,6 +662,31 @@
    "unclear": "The source does not split the figure by region or name the weapons used."
   },
   {
+   "id": "2026-12-22-texas-tornado",
+   "cat": "disaster",
+   "date": "2026-12-22",
+   "countryId": "840",
+   "lat": 30.35,
+   "lng": -94.05,
+   "killed": 1,
+   "injured": 7,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "The Weather Channel",
+     "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Tornado",
+   "country": "United States",
+   "place": "Evadale to Buna, Texas",
+   "title": "Deadly tornado in Texas before Christmas",
+   "summary": "An EF3 tornado travelled 28 km through east Texas. The same storm brought blizzards and thousands of delayed flights.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-12-22-kursk-drone",
    "cat": "war",
    "date": "2026-12-22",
@@ -455,6 +715,202 @@
    "unclear": "The source does not say whose drone it was. The dot is approximate."
   },
   {
+   "id": "2026-12-22-hormuz-tankers",
+   "cat": "war",
+   "date": "2026-12-22",
+   "countryId": "364",
+   "lat": 26.5,
+   "lng": 56.4,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Council on Foreign Relations",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Ships",
+   "country": "Iran",
+   "place": "Strait of Hormuz",
+   "title": "Three tankers hit in the Strait of Hormuz",
+   "summary": "Unidentified projectiles hit the ships. A fourth ship was hit off Basra in Iraq the next day.",
+   "aggressor": "Not established",
+   "target": "Merchant ships",
+   "unclear": "Who fired.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-22-gulf-of-finland-tanker",
+   "cat": "incident",
+   "date": "2026-12-22",
+   "countryId": "246",
+   "lat": 59.9,
+   "lng": 25.5,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/finland-prevented-damage-to-undersea-cables-by-shadow-fleet-tanker/"
+    }
+   ],
+   "updatedAt": "2026-12-25T19:53:00Z",
+   "type": "Sabotage",
+   "country": "Finland",
+   "place": "Gulf of Finland",
+   "title": "Tanker tracked after tip about undersea cables",
+   "summary": "Foreign Policy reports that a seafarer warned Finland in early December that a Russian-flagged tanker planned to drag its anchor across cables. NATO countries tracked the ship to the Atlantic, and no cables were damaged. The date shown is when it was reported.",
+   "aggressor": "Not established",
+   "target": "Undersea cables",
+   "unclear": "The plan has not been confirmed. The crew's intentions and the seafarer's motives are unknown, and the ship has not been named.",
+   "addedAt": "2026-12-25T19:53:00Z"
+  },
+  {
+   "id": "2026-12-21-jazan-port",
+   "cat": "war",
+   "date": "2026-12-21",
+   "countryId": "682",
+   "lat": 16.89,
+   "lng": 42.55,
+   "killed": 1,
+   "injured": 2,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Saudi Arabia",
+   "place": "Jazan",
+   "title": "Attack on Saudi port kills a worker",
+   "summary": "A projectile hit a berth at Jazan’s port and started a small fire.",
+   "aggressor": "The Houthis, according to Saudi Arabia",
+   "target": "Saudi Arabia",
+   "casualtyNote": "From Saudi authorities.",
+   "unclear": "The article has no Houthi statement about the attack.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-21-burkina-madeni",
+   "cat": "war",
+   "date": "2026-12-21",
+   "countryId": "854",
+   "lat": 11.9,
+   "lng": 0.52,
+   "killed": 30,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Afreeque, citing Al Jazeera and BFMTV",
+     "url": "https://afreeque.com/en/news/armed-attack-kills-at-least-30-civilians-in-eastern-burkina-faso"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Burkina Faso",
+   "place": "Madéni, near Fada N’Gourma",
+   "title": "At least 30 villagers killed in Burkina Faso",
+   "summary": "Armed men on motorcycles attacked a village in the east.",
+   "aggressor": "Not established",
+   "target": "Civilians",
+   "casualtyNote": "Some witnesses say more than 50.",
+   "unclear": "Some survivors blame soldiers, others jihadists dressed as soldiers.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-20-zamfara",
+   "cat": "war",
+   "date": "2026-12-20",
+   "countryId": "566",
+   "lat": 11.96,
+   "lng": 6.92,
+   "killed": 24,
+   "injured": 11,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "Vanguard via allAfrica",
+     "url": "https://allafrica.com/stories/202612240105.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Nigeria",
+   "place": "Tsafe, Zamfara",
+   "title": "Gunmen kill at least 24 in north-west Nigeria",
+   "summary": "People collecting wood were attacked near Kunchin-Kalgo. Police are looking into possible kidnappings.",
+   "aggressor": "Armed bandits",
+   "target": "Civilians",
+   "casualtyNote": "From a local guard. The number may rise.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-20-sange",
+   "cat": "war",
+   "date": "2026-12-20",
+   "countryId": "180",
+   "lat": -3.08,
+   "lng": 29.1,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Fighting",
+   "country": "DR Congo",
+   "place": "Sange, South Kivu",
+   "title": "Rebels reported to have taken town near Uvira",
+   "summary": "The FRN rebels are said to hold Sange. At least 156,000 people have fled in the area since 20 November.",
+   "aggressor": "FRN rebels, according to local sources",
+   "target": "DR Congo’s army",
+   "unclear": "Provincial authorities deny that the town has fallen.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-20-myanmar-karenni",
+   "cat": "war",
+   "date": "2026-12-20",
+   "countryId": "104",
+   "lat": 18.9,
+   "lng": 97.3,
+   "killed": 18,
+   "injured": 11,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "Myanmar Now",
+     "url": "https://myanmar-now.org/en/news/four-young-siblings-among-18-killed-in-myanmar-junta-weekend-airstrikes/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Myanmar",
+   "place": "Hpasawng, Karenni State",
+   "title": "Airstrikes kill at least 18 in Myanmar",
+   "summary": "Villages in Karenni and Rakhine were hit over the weekend. Four siblings under six were among the dead.",
+   "aggressor": "Myanmar’s military",
+   "target": "Civilians",
+   "casualtyNote": "From residents and resistance groups.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-12-19-romania-sabotage-plots",
    "cat": "incident",
    "date": "2026-12-19",
@@ -478,6 +934,38 @@
    "aggressor": "Russia, according to Romania’s defence ministry",
    "target": "Military and energy sites",
    "unclear": "The source does not say whether anyone was arrested, and has no Russian response."
+  },
+  {
+   "id": "2026-12-19-romania-drone-shootdown",
+   "cat": "incident",
+   "date": "2026-12-19",
+   "countryId": "642",
+   "lat": 44.7,
+   "lng": 29.6,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Romania Insider",
+     "url": "https://www.romania-insider.com/society/romanian-f-16s-shoot-down-drone-black-sea-three"
+    },
+    {
+     "date": "2026-12-20",
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+    }
+   ],
+   "updatedAt": "2026-12-25T18:52:42Z",
+   "type": "Airspace",
+   "country": "Romania",
+   "place": "Black Sea, off Romania",
+   "title": "Romanian F-16s shoot down drone over Black Sea",
+   "summary": "The defence ministry says the drone had entered Romanian airspace and was shot down at about 16:00. A day earlier, drones hit three ships off Sulina.",
+   "aggressor": "Not established",
+   "target": "Romanian airspace",
+   "casualtyNote": "The sources mention no casualties.",
+   "unclear": "The sources do not say where the drone came from. The account comes from Romania's defence ministry. The dot is approximate.",
+   "addedAt": "2026-12-25T18:52:42Z"
   },
   {
    "id": "2026-12-19-ilsky-refinery",
@@ -519,9 +1007,19 @@
      "date": "2026-12-19",
      "name": "Washington Times",
      "url": "https://www.washingtontimes.com/news/2026/dec/19/romanian-president-nicusor-dan-blames-russia-drone-attacks-3-ships/"
+    },
+    {
+     "date": "2026-12-20",
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+    },
+    {
+     "date": "2026-12-21",
+     "name": "Romania Insider",
+     "url": "https://www.romania-insider.com/society/romanian-f-16s-shoot-down-drone-black-sea-three"
     }
    ],
-   "updatedAt": "2026-12-25T15:44:17Z",
+   "updatedAt": "2026-12-25T18:52:42Z",
    "type": "Ships",
    "country": "Romania",
    "place": "Sulina, Black Sea",
@@ -530,8 +1028,38 @@
    "role": "Third country, not a party to the war",
    "aggressor": "Russia, according to Romania’s president",
    "target": "Civilian shipping",
-   "casualtyNote": "It was unclear whether any of the 16 on GMA Sultan were injured or missing.",
-   "unclear": "Russia has previously denied being behind similar attacks."
+   "casualtyNote": "The crews of Oris Sofi and Queen B II were later reported safe, according to ABC News. It was unclear whether any of the 16 on GMA Sultan were injured or missing.",
+   "unclear": "Russia denies any involvement. Romania Insider reported on 21 December that the captain of Oris Sofi was missing, while ABC News reported that the whole crew had been accounted for."
+  },
+  {
+   "id": "2026-12-18-congo-ebola",
+   "cat": "health",
+   "date": "2026-12-18",
+   "countryId": "180",
+   "lat": 1.57,
+   "lng": 30.25,
+   "killed": 6800,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169060"
+    },
+    {
+     "date": "2026-12-21",
+     "name": "AP via WSLS",
+     "url": "https://www.wsls.com/news/world/2026/12/21/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Outbreak",
+   "country": "DR Congo",
+   "place": "Ituri and North Kivu",
+   "title": "Ebola outbreak passes 13,500 cases",
+   "summary": "More than 6,800 people have died since May. Transmission has stopped in four provinces and continues where there is fighting.",
+   "casualtyNote": "Total since May, rounded, as of 18 December.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-12-17-orlen-cyberattack",
@@ -633,6 +1161,31 @@
    "unclear": "More exchanges were expected before the end of the year."
   },
   {
+   "id": "2026-12-16-north-korea-missile",
+   "cat": "incident",
+   "date": "2026-12-16",
+   "countryId": "408",
+   "lat": 39.6,
+   "lng": 125.3,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-16",
+     "name": "AP via WSLS",
+     "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Missile test",
+   "country": "North Korea",
+   "place": "North-west coast",
+   "title": "North Korea fires missiles for third time in a week",
+   "summary": "At least one short-range missile flew towards the sea to the west.",
+   "aggressor": "North Korea, according to South Korea’s military",
+   "casualtyNote": "No casualties mentioned.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-12-15-shamonda-france",
    "cat": "health",
    "date": "2026-12-15",
@@ -653,6 +1206,34 @@
    "place": "France",
    "title": "First known human infection with Shamonda virus",
    "summary": "The virus was found in one patient with a weakened immune system, who died in October."
+  },
+  {
+   "id": "2026-12-15-north-korea-nuclear",
+   "cat": "threat",
+   "date": "2026-12-15",
+   "countryId": "410",
+   "lat": 37.57,
+   "lng": 126.98,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-16",
+     "name": "AP via WSLS",
+     "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Statement",
+   "country": "South Korea",
+   "place": "Seoul",
+   "title": "North Korea vows to build up its nuclear forces",
+   "summary": "A senior official says US and South Korean talks push the country to speed up. More steps are due at a party meeting in late December.",
+   "aggressor": "North Korea",
+   "target": "South Korea and the United States",
+   "fromId": "408",
+   "fromLat": 39.03,
+   "fromLng": 125.75,
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-12-15-mpox",
@@ -732,6 +1313,57 @@
    "unclear": "The defence ministry confirms the overflight but does not say whose drone it was."
   },
   {
+   "id": "2026-12-15-haiti-soldiers",
+   "cat": "war",
+   "date": "2026-12-15",
+   "countryId": "332",
+   "lat": 18.53,
+   "lng": -72.4,
+   "killed": 3,
+   "injured": 2,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-20",
+     "name": "Latin Post",
+     "url": "https://www.latinpost.com/articles/167900/20261220/6-salvadoran-soldiers-dead-haiti-latest-3-died-gang-clash.htm"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Fighting",
+   "country": "Haiti",
+   "place": "Carrefour, near Port-au-Prince",
+   "title": "Three Salvadoran soldiers killed in Haiti",
+   "summary": "They were part of an offensive against gangs. The UN counts at least 297 dead in the operation from 2 to 10 December.",
+   "aggressor": "Gangs, according to a police source",
+   "target": "El Salvador’s soldiers",
+   "casualtyNote": "The three soldiers only.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-15-ecuador-emergency",
+   "cat": "politics",
+   "date": "2026-12-15",
+   "countryId": "218",
+   "lat": -2.19,
+   "lng": -79.89,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-19",
+     "name": "The Rio Times",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-13-19-2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Government",
+   "country": "Ecuador",
+   "place": "Guayaquil and six other provinces",
+   "title": "State of emergency in seven provinces of Ecuador",
+   "summary": "It lasts 60 days. The decree cites 404 murders from 15 November to 7 December.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-12-14-typhoid-belgium",
    "cat": "health",
    "date": "2026-12-14",
@@ -779,6 +1411,34 @@
    "unclear": "Nobody has been established as responsible."
   },
   {
+   "id": "2026-12-14-nyala",
+   "cat": "war",
+   "date": "2026-12-14",
+   "countryId": "729",
+   "lat": 12.05,
+   "lng": 24.88,
+   "killed": 150,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-15",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Sudan",
+   "place": "Nyala, Darfur",
+   "title": "Army bombs RSF headquarters in Darfur",
+   "summary": "An army source says fighters were training there before being sent to other fronts.",
+   "aggressor": "Sudan’s army",
+   "target": "RSF",
+   "casualtyNote": "From an army source. Not confirmed by others.",
+   "unclear": "The RSF had not commented.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-12-14-eu-iran-cyber-sanctions",
    "cat": "incident",
    "date": "2026-12-14",
@@ -802,6 +1462,34 @@
    "aggressor": "Iran’s Revolutionary Guard, according to French intelligence and the EU",
    "target": "Shops and power plants",
    "unclear": "Iran calls the accusations baseless."
+  },
+  {
+   "id": "2026-12-12-colombia-abrego",
+   "cat": "war",
+   "date": "2026-12-12",
+   "countryId": "170",
+   "lat": 8.08,
+   "lng": -73.22,
+   "killed": 6,
+   "injured": 4,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-19",
+     "name": "The Rio Times",
+     "url": "https://www.riotimesonline.com/latin-america-defense-monitor-december-13-19-2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Colombia",
+   "place": "Ábrego, Norte de Santander",
+   "title": "Six soldiers killed in drone attack in Colombia",
+   "summary": "Drones dropped grenades before soldiers came under fire.",
+   "aggressor": "ELN, according to early army information",
+   "target": "Colombia’s army",
+   "casualtyNote": "From the army.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-12-12-baric-explosions",
@@ -835,6 +1523,29 @@
    "target": "Explosives plant",
    "casualtyNote": "20 killed and over 1,700 injured, according to RFE/RL on 23 December.",
    "unclear": "The explosions are confirmed, the cause is not. US sources told RFE/RL that US intelligence suspects Russian military intelligence. Russia denies it, and the investigation continues."
+  },
+  {
+   "id": "2026-12-10-israel-government",
+   "cat": "politics",
+   "date": "2026-12-10",
+   "countryId": "376",
+   "lat": 31.78,
+   "lng": 35.2,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-10",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Government",
+   "country": "Israel",
+   "place": "Jerusalem",
+   "title": "Gadi Eisenkot becomes Israel’s prime minister",
+   "summary": "He replaces Benjamin Netanyahu. His government won the vote by 58 to 50, with 11 abstentions.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-12-07-botulism-greece",
@@ -886,6 +1597,110 @@
    "addedAt": "2026-12-25T17:52:33Z"
   },
   {
+   "id": "2026-12-05-gambia-election",
+   "cat": "politics",
+   "date": "2026-12-05",
+   "countryId": "270",
+   "lat": 13.45,
+   "lng": -16.58,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-06",
+     "name": "APA News",
+     "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "Gambia",
+   "place": "Banjul",
+   "title": "Adama Barrow wins third term in Gambia",
+   "summary": "He got 39.3% of the vote, ahead of Ousainou Darboe with 34.5%.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-04-reko-diq",
+   "cat": "incident",
+   "date": "2026-12-04",
+   "countryId": "586",
+   "lat": 29.1,
+   "lng": 62,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Al-Monitor / Reuters",
+     "url": "https://www.al-monitor.com/originals/2026/12/pakistani-airstrike-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Pakistan",
+   "place": "Reko Diq mine, Balochistan",
+   "title": "Gunmen attack large mine in Pakistan",
+   "summary": "Attackers took hostages at a copper and gold mine. Three of the dead were foreigners.",
+   "aggressor": "Balochistan Liberation Front, according to Wikipedia",
+   "target": "Mine workers",
+   "casualtyNote": "Sources differ: Reuters says eight were killed, Wikipedia says 12.",
+   "unclear": "Pakistan sees Afghan and Indian involvement. Both deny it.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-04-china-tunnel-fire",
+   "cat": "incident",
+   "date": "2026-12-04",
+   "countryId": "156",
+   "lat": 26.66,
+   "lng": 119.55,
+   "killed": 26,
+   "injured": 10,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-05",
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/world/news/china-tunnel-fire-kills-26-worlds-deadliest-years-4353131"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "China",
+   "place": "Ningde, Fujian",
+   "title": "26 die in tunnel fire in China",
+   "summary": "A truck caught fire in a motorway tunnel. Most of the dead were on a bus behind it.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-02-west-papua",
+   "cat": "incident",
+   "date": "2026-12-02",
+   "countryId": "360",
+   "lat": -2.6,
+   "lng": 138,
+   "killed": 60,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Unrest",
+   "country": "Indonesia",
+   "place": "Western New Guinea",
+   "title": "Riots in Western New Guinea after student’s death",
+   "summary": "At least 60 people were killed and thousands fled.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-11-29-spain-election",
    "cat": "politics",
    "date": "2026-11-29",
@@ -907,6 +1722,53 @@
    "title": "PP largest party in Spain’s election",
    "summary": "Provisional count: PP 132 seats, PSOE 116, Vox 52. A majority takes 176. Pedro Sánchez resigned as party leader and stays on as acting prime minister.",
    "unclear": "The source predates the final count. PP needs support from others to govern."
+  },
+  {
+   "id": "2026-11-25-giza-fire",
+   "cat": "incident",
+   "date": "2026-11-25",
+   "countryId": "818",
+   "lat": 29.99,
+   "lng": 31.13,
+   "killed": 34,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Egypt",
+   "place": "Giza",
+   "title": "Fuel tanker fire kills 34 in Egypt",
+   "summary": "A tanker crashed and burned on a highway.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-11-19-icj-rohingya",
+   "cat": "politics",
+   "date": "2026-11-19",
+   "countryId": "104",
+   "lat": 20.15,
+   "lng": 92.9,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Court",
+   "country": "Myanmar",
+   "place": "Rakhine",
+   "title": "UN court finds Myanmar guilty of genocide",
+   "summary": "The International Court of Justice ruled on the treatment of the Rohingya. It is the first such ruling against a state.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-11-16-kerch-bridge",
@@ -940,6 +1802,75 @@
    "addedAt": "2026-12-25T17:32:47Z"
   },
   {
+   "id": "2026-11-15-cape-verde-election",
+   "cat": "politics",
+   "date": "2026-11-15",
+   "countryId": "132",
+   "lat": 14.92,
+   "lng": -23.51,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "Cape Verde",
+   "place": "Praia",
+   "title": "José Maria Neves re-elected in Cape Verde",
+   "summary": "He won a new term as president.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-11-07-new-zealand-election",
+   "cat": "politics",
+   "date": "2026-11-07",
+   "countryId": "554",
+   "lat": -41.29,
+   "lng": 174.78,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "New Zealand",
+   "place": "Wellington",
+   "title": "No clear majority in New Zealand’s election",
+   "summary": "The government coalition lost its majority. The Opportunity Party holds the balance of power.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-11-06-paraguay-president",
+   "cat": "politics",
+   "date": "2026-11-06",
+   "countryId": "600",
+   "lat": -25.28,
+   "lng": -57.63,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Government",
+   "country": "Paraguay",
+   "place": "Asunción",
+   "title": "Paraguay’s president removed",
+   "summary": "The Senate removed Santiago Peña over alleged conflicts of interest. Vice President Pedro Alliana took over.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-11-06-bomb-threats",
    "cat": "incident",
    "date": "2026-11-06",
@@ -963,6 +1894,29 @@
    "aggressor": "Not established",
    "target": "Flights and newsrooms",
    "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-11-03-us-midterms",
+   "cat": "politics",
+   "date": "2026-11-03",
+   "countryId": "840",
+   "lat": 38.9,
+   "lng": -77.04,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "United States",
+   "place": "Washington, D.C.",
+   "title": "Democrats win both chambers in US midterms",
+   "summary": "The party won majorities in the House and the Senate.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-11-02-komyshuvakha",
@@ -1043,6 +1997,29 @@
    "addedAt": "2026-12-25T17:32:47Z"
   },
   {
+   "id": "2026-10-25-brazil-election",
+   "cat": "politics",
+   "date": "2026-10-25",
+   "countryId": "076",
+   "lat": -15.79,
+   "lng": -47.88,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "Brazil",
+   "place": "Brasília",
+   "title": "Lula re-elected in Brazil",
+   "summary": "He beat Flávio Bolsonaro in the second round. Right-leaning parties won majorities in Congress.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-10-23-prisoner-exchange",
    "cat": "good",
    "date": "2026-10-23",
@@ -1064,6 +2041,85 @@
    "title": "270 prisoners return on each side",
    "summary": "Ukraine and Russia exchanged 270 people each. Nine of those who came back to Ukraine were civilians.",
    "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-10-23-jordan-church",
+   "cat": "incident",
+   "date": "2026-10-23",
+   "countryId": "400",
+   "lat": 31.18,
+   "lng": 35.7,
+   "killed": 10,
+   "injured": 33,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Jordan",
+   "place": "Near Karak",
+   "title": "Ten killed in attack on church in Jordan",
+   "summary": "A gunman or gunmen opened fire at a Greek Orthodox church.",
+   "aggressor": "Not established",
+   "target": "Churchgoers",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-10-19-abyei-market",
+   "cat": "war",
+   "date": "2026-10-19",
+   "countryId": "729",
+   "lat": 9.6,
+   "lng": 28.43,
+   "killed": 220,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Sudan",
+   "place": "Abyei, disputed with South Sudan",
+   "title": "Drone strike on market kills at least 220",
+   "summary": "The market is in an area claimed by both Sudan and South Sudan.",
+   "aggressor": "Not established",
+   "target": "Civilians",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-10-15-peshawar-school",
+   "cat": "incident",
+   "date": "2026-10-15",
+   "countryId": "586",
+   "lat": 34.01,
+   "lng": 71.58,
+   "killed": 35,
+   "injured": 50,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Pakistan",
+   "place": "Peshawar",
+   "title": "School roof collapses in Peshawar",
+   "summary": "The roof of a private school fell in.",
+   "casualtyNote": "More than 50 injured.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-10-14-istanbul-flood",
@@ -1154,6 +2210,58 @@
    "addedAt": "2026-12-25T17:32:47Z"
   },
   {
+   "id": "2026-10-08-djibouti-boat",
+   "cat": "incident",
+   "date": "2026-10-08",
+   "countryId": "262",
+   "lat": 12,
+   "lng": 43.4,
+   "killed": 139,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Djibouti",
+   "place": "Off the coast",
+   "title": "Migrant boat sinks off Djibouti",
+   "summary": "The boat was on its way to Yemen. 84 people are missing.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-10-06-saudi-airports",
+   "cat": "war",
+   "date": "2026-10-06",
+   "countryId": "682",
+   "lat": 24.71,
+   "lng": 46.68,
+   "killed": 20,
+   "injured": 350,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Saudi Arabia",
+   "place": "Riyadh, Abha and Dammam",
+   "title": "Houthi attacks on Saudi airports",
+   "summary": "Three airports were hit over about two weeks, until 21 October.",
+   "aggressor": "The Houthis",
+   "target": "Saudi Arabia",
+   "casualtyNote": "At least 20 killed and more than 350 injured.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-10-06-moscow-region-drones",
    "cat": "war",
    "date": "2026-10-06",
@@ -1203,6 +2311,104 @@
    "title": "United List wins Latvia’s election",
    "summary": "It won 41 of 100 seats. Andris Kulbergs stayed on as prime minister in a government approved in November.",
    "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-26-india-nepal-floods",
+   "cat": "disaster",
+   "date": "2026-09-26",
+   "countryId": "356",
+   "lat": 27,
+   "lng": 88.3,
+   "killed": 70,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Flood",
+   "country": "India",
+   "place": "India and Nepal",
+   "title": "Floods kill at least 70 in India and Nepal",
+   "summary": "Flash floods and landslides lasted for three days.",
+   "casualtyNote": "56 in India and 14 in Nepal.",
+   "unclear": "The point on the map is approximate.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-09-24-bangkok-floods",
+   "cat": "disaster",
+   "date": "2026-09-24",
+   "countryId": "764",
+   "lat": 13.75,
+   "lng": 100.5,
+   "killed": 40,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Flood",
+   "country": "Thailand",
+   "place": "Bangkok",
+   "title": "Bangkok floods kill at least 40",
+   "summary": "The city was flooded for about a week.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-09-23-morocco-election",
+   "cat": "politics",
+   "date": "2026-09-23",
+   "countryId": "504",
+   "lat": 34.02,
+   "lng": -6.84,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "Morocco",
+   "place": "Rabat",
+   "title": "Morocco gets its first female prime minister",
+   "summary": "The Authenticity and Modernity Party won most seats. Fatima Ezzahra El Mansouri became prime minister.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-09-23-ethiopia-offensive",
+   "cat": "war",
+   "date": "2026-09-23",
+   "countryId": "231",
+   "lat": 13,
+   "lng": 39.4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Offensive",
+   "country": "Ethiopia",
+   "place": "Tigray and Amhara",
+   "title": "New offensive in northern Ethiopia",
+   "summary": "The Tigray People’s Liberation Front and its allies attacked government forces.",
+   "aggressor": "TPLF and allies",
+   "target": "Ethiopia’s government",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-09-22-greenland-agreement",
@@ -1310,6 +2516,56 @@
    "addedAt": "2026-12-25T17:32:47Z"
   },
   {
+   "id": "2026-09-13-java-ferry",
+   "cat": "incident",
+   "date": "2026-09-13",
+   "countryId": "360",
+   "lat": -5.5,
+   "lng": 112.5,
+   "killed": 64,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Indonesia",
+   "place": "Java Sea",
+   "title": "Ferry sinks in the Java Sea",
+   "summary": "71 people are missing after KM Virgo Transport 8 went down.",
+   "unclear": "The point on the map is approximate.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-09-10-mokha",
+   "cat": "war",
+   "date": "2026-09-10",
+   "countryId": "887",
+   "lat": 13.32,
+   "lng": 43.25,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Offensive",
+   "country": "Yemen",
+   "place": "Mokha and Bab el-Mandeb",
+   "title": "Houthis take city of Mokha",
+   "summary": "They also took the coast by the strait, which caused a crisis for shipping.",
+   "aggressor": "The Houthis",
+   "target": "Yemen’s government",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-09-09-pavlohrad-mall",
    "cat": "war",
    "date": "2026-09-09",
@@ -1335,6 +2591,30 @@
    "aggressor": "Russia",
    "target": "Shopping centre",
    "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-09-09-palawan-ferry",
+   "cat": "incident",
+   "date": "2026-09-09",
+   "countryId": "608",
+   "lat": 12,
+   "lng": 120.2,
+   "killed": 76,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Philippines",
+   "place": "Off Coron, Palawan",
+   "title": "Ferry fire in the Philippines kills at least 76",
+   "summary": "MV June Aster caught fire. 13 people are missing.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-09-09-novorossiysk",
@@ -1387,6 +2667,131 @@
    "target": "Moldovan and Romanian airspace",
    "unclear": "The exact crash site is not given. The dot is approximate.",
    "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-29-niger-coup",
+   "cat": "politics",
+   "date": "2026-08-29",
+   "countryId": "562",
+   "lat": 13.51,
+   "lng": 2.11,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Coup attempt",
+   "country": "Niger",
+   "place": "Niamey",
+   "title": "Coup attempt in Niger",
+   "summary": "A group in the armed forces tried to remove President Abdourahamane Tiani.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-08-26-nepal-tibet-floods",
+   "cat": "disaster",
+   "date": "2026-08-26",
+   "countryId": "524",
+   "lat": 28.27,
+   "lng": 85.38,
+   "killed": 5409,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    },
+    {
+     "date": "2026-09-01",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/asia/2nd-ld-writethru-4880-1.500658968"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Flood",
+   "country": "Nepal",
+   "place": "Border between Nepal and Tibet",
+   "title": "Glacier collapse causes floods that kill thousands",
+   "summary": "Rock, ice and water swept through valleys in Nepal and Tibet. Hydropower plants and villages were hit.",
+   "casualtyNote": "From Wikipedia in December, with 1,889 missing. On 1 September, about 1,000 deaths were confirmed.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-08-26-algeria-wildfires",
+   "cat": "disaster",
+   "date": "2026-08-26",
+   "countryId": "012",
+   "lat": 36.6,
+   "lng": 5,
+   "killed": 12,
+   "injured": 56,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Wildfire",
+   "country": "Algeria",
+   "place": "Northern Algeria",
+   "title": "Over 150 wildfires in Algeria",
+   "summary": "At least 12 people died.",
+   "unclear": "The point on the map is approximate.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-08-24-syria-terror-list",
+   "cat": "politics",
+   "date": "2026-08-24",
+   "countryId": "760",
+   "lat": 33.51,
+   "lng": 36.29,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Diplomacy",
+   "country": "Syria",
+   "place": "Damascus",
+   "title": "US takes Syria off its terrorism list",
+   "summary": "The country was removed from the list of states that support terrorism.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-08-23-kazakhstan-election",
+   "cat": "politics",
+   "date": "2026-08-23",
+   "countryId": "398",
+   "lat": 51.17,
+   "lng": 71.43,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "Kazakhstan",
+   "place": "Astana",
+   "title": "Pro-president party wins in Kazakhstan",
+   "summary": "Ädilet won a supermajority in the new parliament.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-08-22-heat-deaths",
@@ -1467,6 +2872,56 @@
    "addedAt": "2026-12-25T17:32:47Z"
   },
   {
+   "id": "2026-08-18-car-mine",
+   "cat": "incident",
+   "date": "2026-08-18",
+   "countryId": "140",
+   "lat": 5.5,
+   "lng": 15.5,
+   "killed": 100,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Central African Republic",
+   "place": "Zamboye gold mine",
+   "title": "Landslide at gold mine kills over 100",
+   "summary": "The mine was dug by hand by local miners.",
+   "unclear": "The point on the map is approximate.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-08-15-flores-earthquake",
+   "cat": "disaster",
+   "date": "2026-08-15",
+   "countryId": "360",
+   "lat": -8.2,
+   "lng": 121.5,
+   "killed": 156,
+   "injured": 1776,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Earthquake",
+   "country": "Indonesia",
+   "place": "Off Flores",
+   "title": "Magnitude 7.8 earthquake off Flores",
+   "summary": "The earthquake struck at sea near the island of Flores.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-08-14-latvia-drone",
    "cat": "incident",
    "date": "2026-08-14",
@@ -1517,6 +2972,53 @@
    "addedAt": "2026-12-25T17:32:47Z"
   },
   {
+   "id": "2026-08-13-zambia-election",
+   "cat": "politics",
+   "date": "2026-08-13",
+   "countryId": "894",
+   "lat": -15.39,
+   "lng": 28.32,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Election",
+   "country": "Zambia",
+   "place": "Lusaka",
+   "title": "Hakainde Hichilema re-elected in Zambia",
+   "summary": "His party UPND also won a majority in the National Assembly.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-08-11-kariba-ferry",
+   "cat": "incident",
+   "date": "2026-08-11",
+   "countryId": "716",
+   "lat": -16.8,
+   "lng": 28.5,
+   "killed": 97,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Zimbabwe",
+   "place": "Lake Kariba",
+   "title": "Ferry capsizes on Lake Kariba",
+   "summary": "It is the deadliest boat accident in Zimbabwe’s history.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-08-10-nizhnekamsk",
    "cat": "war",
    "date": "2026-08-10",
@@ -1543,6 +3045,37 @@
    "target": "Oil facility",
    "casualtyNote": "From Russian authorities.",
    "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-08-10-colombia-earthquake",
+   "cat": "disaster",
+   "date": "2026-08-10",
+   "countryId": "170",
+   "lat": 4.9,
+   "lng": -76.23,
+   "killed": 358,
+   "injured": 4600,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    },
+    {
+     "date": "2026-08-11",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/8/11/colombia-quake-frantic-search-for-survivors-as-over-2700-reported-missing"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Earthquake",
+   "country": "Colombia",
+   "place": "San José del Palmar, Chocó",
+   "title": "Magnitude 7.4 earthquake in Colombia",
+   "summary": "Cali and Pereira were among the worst-hit cities.",
+   "casualtyNote": "More than 4,600 injured.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-08-08-huesca-wildfire",
@@ -1673,6 +3206,32 @@
    "addedAt": "2026-12-25T17:32:47Z"
   },
   {
+   "id": "2026-07-28-kumamoto",
+   "cat": "disaster",
+   "date": "2026-07-28",
+   "countryId": "392",
+   "lat": 32.8,
+   "lng": 130.7,
+   "killed": 30,
+   "injured": 60,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Earthquake",
+   "country": "Japan",
+   "place": "Kumamoto",
+   "title": "Strong earthquake in Kumamoto, Japan",
+   "summary": "The magnitude was 6.8 at a depth of 10 km.",
+   "casualtyNote": "At least 30 killed and 60 injured.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
    "id": "2026-07-25-berlin-pride",
    "cat": "incident",
    "date": "2026-07-25",
@@ -1751,6 +3310,82 @@
    "aggressor": "Russia, according to Romanian prosecutors",
    "target": "Romanian airspace",
    "addedAt": "2026-12-25T17:32:47Z"
+  },
+  {
+   "id": "2026-07-18-guyana-ferry",
+   "cat": "incident",
+   "date": "2026-07-18",
+   "countryId": "328",
+   "lat": 7.9,
+   "lng": -59.2,
+   "killed": 77,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Guyana",
+   "place": "Off Guyana",
+   "title": "MV Barima sinks in Guyana",
+   "summary": "26 people are missing.",
+   "unclear": "The point on the map is approximate.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-07-12-bangkok-fire",
+   "cat": "incident",
+   "date": "2026-07-12",
+   "countryId": "764",
+   "lat": 13.8,
+   "lng": 100.56,
+   "killed": 34,
+   "injured": 70,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Accident",
+   "country": "Thailand",
+   "place": "Chatuchak, Bangkok",
+   "title": "Fire at music venue in Bangkok",
+   "summary": "It broke out at the Rong Beer Na Lat Phrao venue.",
+   "casualtyNote": "More than 70 injured.",
+   "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-07-08-us-iran",
+   "cat": "war",
+   "date": "2026-07-08",
+   "countryId": "364",
+   "lat": 32.6,
+   "lng": 53.7,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "Wikipedia, 2026",
+     "url": "https://en.wikipedia.org/wiki/2026"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:10:00Z",
+   "type": "Attack",
+   "country": "Iran",
+   "place": "Iran",
+   "title": "Deal between US and Iran breaks down",
+   "summary": "The United States attacked again after Iran hit merchant ships in the Strait of Hormuz.",
+   "aggressor": "Both sides accuse the other",
+   "unclear": "The point on the map only shows the country.",
+   "addedAt": "2026-12-25T20:10:00Z"
   },
   {
    "id": "2026-07-02-kyiv-attack",
