@@ -9,7 +9,7 @@ from pathlib import Path
 CATS = {"war", "incident", "threat", "politics", "good", "health", "disaster"}
 CERTAINTY = {"Confirmed", "Likely", "Claimed by one side"}
 NEED = ["type", "country", "place", "title", "summary"]
-OPTIONAL = ["role", "aggressor", "target", "casualtyNote", "unclear", "fromId", "fromLat", "fromLng", "addedAt"]
+OPTIONAL = ["role", "aggressor", "target", "casualtyNote", "unclear", "fromId", "fromLat", "fromLng", "addedAt", "threat", "warnedBy"]
 number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
 
 folder, last_run = Path(sys.argv[1]), sys.argv[2]
@@ -25,7 +25,8 @@ for path in sorted(folder.glob("*.json")):
     if not re.fullmatch(r"\d{3}|XKX", str(d.get("countryId"))): bad.append("countryId")
     bad += [k for k in ("lat", "lng") if not number(d.get(k))]
     bad += [k for k in ("killed", "injured") if d.get(k) is not None and type(d[k]) is not int]
-    if d.get("cat") == "threat" and not (number(d.get("fromLat")) and number(d.get("fromLng"))): bad.append("fromLat/fromLng")
+    if d.get("threat") not in (None, "", "direct", "general"): bad.append("threat")
+    if d.get("cat") == "threat" and d.get("threat") != "general" and d.get("aggressor") != "Not established" and not (number(d.get("fromLat")) and number(d.get("fromLng"))): bad.append("fromLat/fromLng")
     src = d.get("sources")
     if not isinstance(src, list) or not src or any(not str(s.get("url")).startswith("https://") or not s.get("name") or not s.get("date") for s in src): bad.append("sources")
     if bad: sys.exit(f"{path.name}: problem with {bad}")

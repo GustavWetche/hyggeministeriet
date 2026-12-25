@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-25T20:10:00Z",
+ "lastRun": "2026-12-25T21:00:00Z",
  "items": [
   {
    "id": "2026-12-25-zaporizjzja",
@@ -212,6 +212,65 @@
    "addedAt": "2026-12-25T19:53:00Z"
   },
   {
+   "id": "2026-12-24-yemen-taiz",
+   "cat": "war",
+   "date": "2026-12-24",
+   "countryId": "887",
+   "lat": 13.53,
+   "lng": 44.02,
+   "killed": 1,
+   "injured": 3,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "AP via AOL",
+     "url": "https://www.aol.com/articles/attacks-hit-gaza-saudi-arabia-095525000.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:53:20Z",
+   "type": "Offensive",
+   "country": "Yemen",
+   "place": "Taiz",
+   "title": "Houthis say they took high ground near Taiz",
+   "summary": "The Houthis say they captured Mount Al-Arous and nearby villages above the besieged city. They also say a Saudi airstrike on a house in Taiz province killed a child.",
+   "aggressor": "The Houthis in the ground fighting, and Saudi Arabia in the airstrike, both according to the Houthis",
+   "target": "Yemeni government forces, and a house in Taiz province",
+   "casualtyNote": "From the Houthi-run health ministry, and only for the airstrike. No figures for the ground fighting.",
+   "unclear": "AP could not verify the claims. The date is when they were made; the source does not give the exact day of the events.",
+   "addedAt": "2026-12-25T20:53:20Z"
+  },
+  {
+   "id": "2026-12-24-us-cuba",
+   "cat": "threat",
+   "date": "2026-12-24",
+   "countryId": "192",
+   "lat": 23.11,
+   "lng": -82.37,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Statement",
+   "country": "Cuba",
+   "place": "Havana",
+   "title": "Trump to decide on military action against Cuba",
+   "summary": "He says he will decide in the next couple of weeks. Cuba’s president warns of “hell on Earth” if the island is attacked.",
+   "aggressor": "United States",
+   "target": "Cuba",
+   "fromId": "840",
+   "fromLat": 38.9,
+   "fromLng": -77.04,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "The US president"
+  },
+  {
    "id": "2026-12-24-rostov-brjansk",
    "cat": "war",
    "date": "2026-12-24",
@@ -240,6 +299,33 @@
    "casualtyNote": "Combined for both regions, from the governors.",
    "unclear": "Reuters could not confirm it, and the timing is unclear.",
    "addedAt": "2026-12-25T15:44:17Z"
+  },
+  {
+   "id": "2026-12-24-riyadh-yanbu-houthi",
+   "cat": "war",
+   "date": "2026-12-24",
+   "countryId": "682",
+   "lat": 24.71,
+   "lng": 46.68,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "AP via AOL",
+     "url": "https://www.aol.com/articles/attacks-hit-gaza-saudi-arabia-095525000.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:53:20Z",
+   "type": "Attack",
+   "country": "Saudi Arabia",
+   "place": "Riyadh and Yanbu",
+   "title": "Houthis claim attacks on Saudi energy sites",
+   "summary": "The Houthis say they attacked a refinery and a power station in Riyadh and a refinery in Yanbu. The Saudi-led coalition says it shot down drones over Riyadh on Wednesday evening.",
+   "aggressor": "The Houthis, by their own account",
+   "target": "Saudi energy sites",
+   "casualtyNote": "No casualties were reported.",
+   "unclear": "Whether any site was hit. AP could not verify the claims. The date is when they were made.",
+   "addedAt": "2026-12-25T20:53:20Z"
   },
   {
    "id": "2026-12-24-kramatorsk-gas",
@@ -293,6 +379,67 @@
    "summary": "Four days of heavy rain caused floods and landslides in the capital. Twelve people are missing.",
    "casualtyNote": "From the city’s governor and the government.",
    "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-24-khyber-funeral-bombing",
+   "cat": "incident",
+   "date": "2026-12-24",
+   "countryId": "586",
+   "lat": 33.92,
+   "lng": 71.45,
+   "killed": 27,
+   "injured": 20,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "AP via KCRA",
+     "url": "https://www.kcra.com/article/suicide-bomber-kills-injures-dozens-funeral-northwestern-pakistan/74788860"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:53:20Z",
+   "type": "Terror",
+   "country": "Pakistan",
+   "place": "Qambar Khel, Khyber Pakhtunkhwa",
+   "title": "Suicide bomber kills at least 27 at funeral in Pakistan",
+   "summary": "The bomber struck during funeral prayers in a village near the Afghan border. About 20 people were injured.",
+   "aggressor": "The Pakistani Taliban (TTP) and other militant groups, according to provincial police. The TTP denies it.",
+   "target": "Mourners at a funeral",
+   "casualtyNote": "From police and rescue officials. The injured figure is approximate, and officials said the death toll could rise.",
+   "unclear": "No group has claimed the attack. The position on the map is approximate.",
+   "addedAt": "2026-12-25T20:53:20Z"
+  },
+  {
+   "id": "2026-12-24-iraq-jurf-al-sakhar",
+   "cat": "war",
+   "date": "2026-12-24",
+   "countryId": "368",
+   "lat": 32.87,
+   "lng": 44.22,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "AP via AOL",
+     "url": "https://www.aol.com/articles/attacks-hit-gaza-saudi-arabia-095525000.html"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-25-2026/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:53:20Z",
+   "type": "Attack",
+   "country": "Iraq",
+   "place": "Jurf al-Sakhar, southwest of Baghdad",
+   "title": "Strike on militia vehicles reported in Iraq",
+   "summary": "Two militia officials say vehicles of the Iran-backed Kataib Hezbollah were hit shortly after a meeting of militia leaders. Iraq's military denies there was an airstrike.",
+   "aggressor": "Not established",
+   "target": "Kataib Hezbollah, according to militia officials",
+   "casualtyNote": "No casualty figures were available.",
+   "unclear": "Whether it was a strike at all. Iraq's military first reported an explosion involving two pickup trucks, then denied that the vehicles were targeted.",
+   "addedAt": "2026-12-25T20:53:20Z"
   },
   {
    "id": "2026-12-24-gaza-strikes",
@@ -359,6 +506,86 @@
    "addedAt": "2026-12-25T15:44:17Z"
   },
   {
+   "id": "2026-12-24-damascus-car-explosion",
+   "cat": "incident",
+   "date": "2026-12-24",
+   "countryId": "760",
+   "lat": 33.5,
+   "lng": 36.25,
+   "killed": 3,
+   "injured": 7,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "AP via AOL",
+     "url": "https://www.aol.com/articles/attacks-hit-gaza-saudi-arabia-095525000.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:53:20Z",
+   "type": "Explosion",
+   "country": "Syria",
+   "place": "Mazzeh, Damascus",
+   "title": "Taxi explosion kills at least three in Damascus",
+   "summary": "A taxi exploded in the Mazzeh district in the west of the capital. Seven people were injured.",
+   "aggressor": "Not established",
+   "casualtyNote": "From Syria's state news agency SANA.",
+   "unclear": "The cause, and who was behind it. No group immediately claimed responsibility.",
+   "addedAt": "2026-12-25T20:53:20Z"
+  },
+  {
+   "id": "2026-12-24-canterbury-wildfire",
+   "cat": "disaster",
+   "date": "2026-12-24",
+   "countryId": "554",
+   "lat": -43.5,
+   "lng": 172.38,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-26",
+     "name": "1News",
+     "url": "https://1news.co.nz/2026/12/26/firefighters-face-another-full-day-of-battling-west-melton-blaze"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:53:20Z",
+   "type": "Wildfire",
+   "country": "New Zealand",
+   "place": "West Melton, near Christchurch",
+   "title": "Wildfire forces about 600 from homes in New Zealand",
+   "summary": "The fire has burned about 2,900 hectares since Thursday and destroyed some homes. Christchurch and Selwyn are under a local state of emergency.",
+   "unclear": "The cause, and how many homes were lost.",
+   "addedAt": "2026-12-25T20:53:20Z"
+  },
+  {
+   "id": "2026-12-24-belgium-defence-industry",
+   "cat": "threat",
+   "date": "2026-12-24",
+   "countryId": "056",
+   "lat": 50.85,
+   "lng": 4.35,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "Crimesite",
+     "url": "https://crimesite.com/en/be/belga-hatosagok-karacsonyi-terrorfenyegetesre-figyelmeztetnek-a-hadiipar-ellen-65583507"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Sabotage",
+   "country": "Belgium",
+   "place": "Several industrial sites",
+   "title": "Belgium raises threat level for arms companies",
+   "summary": "Information pointed to a possible action on 24 December, perhaps arson.",
+   "aggressor": "Not established",
+   "target": "The defence industry",
+   "unclear": "Who is behind it, and which companies.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "OCAD, Belgium’s threat analysis unit"
+  },
+  {
    "id": "2026-12-23-zaporizjzja-by",
    "cat": "war",
    "date": "2026-12-23",
@@ -386,6 +613,32 @@
    "target": "Ukraine",
    "casualtyNote": "From local authorities. The 15 injured are from the daytime attacks.",
    "unclear": "Russia confirms strikes in the area, but the casualty figures come only from Ukraine."
+  },
+  {
+   "id": "2026-12-23-zaporizhzhia-plant",
+   "cat": "threat",
+   "date": "2026-12-23",
+   "countryId": "804",
+   "lat": 47.51,
+   "lng": 34.59,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93906"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Nuclear safety",
+   "country": "Ukraine",
+   "place": "Zaporizhzhia nuclear plant, occupied by Russia",
+   "title": "Nuclear plant has backup fuel for 20 days",
+   "summary": "If power from outside is lost again, the plant depends on diesel. Work goes on to restore a second power line.",
+   "aggressor": "War and unstable power supply",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "IAEA, the UN’s nuclear agency"
   },
   {
    "id": "2026-12-23-serbia-prime-minister",
@@ -443,6 +696,36 @@
    "casualtyNote": "The UN’s count of civilians. The Taliban say at least 12 were killed. Pakistan says it killed 19 militants.",
    "unclear": "How many of the dead were civilians.",
    "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-23-pakistan-afghanistan",
+   "cat": "threat",
+   "date": "2026-12-23",
+   "countryId": "004",
+   "lat": 34,
+   "lng": 69.6,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-23",
+     "name": "Arab News",
+     "url": "https://www.arabnews.pk/pakistan/pakistan-vows-further-strikes-against-militants-sees-no-prospect-of-talks-with-kabul-3010852"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Statement",
+   "country": "Afghanistan",
+   "place": "Eastern Afghanistan",
+   "title": "Pakistan says it will keep striking in Afghanistan",
+   "summary": "The defence minister sees no chance of talks with Kabul for now.",
+   "aggressor": "Pakistan",
+   "target": "Militants in Afghanistan, according to Pakistan",
+   "fromId": "586",
+   "fromLat": 33.68,
+   "fromLng": 73.05,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "Pakistan’s defence minister"
   },
   {
    "id": "2026-12-23-moscow-region-drones",
@@ -570,7 +853,7 @@
      "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
     }
    ],
-   "updatedAt": "2026-12-25T18:52:42Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Finland",
    "place": "Pihtipudas",
@@ -580,7 +863,11 @@
    "aggressor": "Russia, highly likely according to Finland’s president",
    "target": "Finnish airspace",
    "casualtyNote": "No injuries, according to Al Jazeera and The Moscow Times.",
-   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Finnish authorities say Russian air traffic controllers warned them that an object was approaching. The Kremlin says it will wait for an investigation before commenting."
+   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Finnish authorities say Russian air traffic controllers warned them that an object was approaching. The Kremlin says it will wait for an investigation before commenting.",
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "threat": "direct"
   },
   {
    "id": "2026-12-23-eu-renewables",
@@ -619,7 +906,7 @@
      "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
     }
    ],
-   "updatedAt": "2026-12-25T20:10:00Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Ships",
    "country": "Taiwan",
    "place": "Waters east of Taiwan",
@@ -631,7 +918,8 @@
    "fromId": "156",
    "fromLat": 26.1,
    "fromLng": 119.3,
-   "addedAt": "2026-12-25T20:10:00Z"
+   "addedAt": "2026-12-25T20:10:00Z",
+   "threat": "direct"
   },
   {
    "id": "2026-12-23-belgorod-bryansk",
@@ -662,6 +950,32 @@
    "unclear": "The source does not split the figure by region or name the weapons used."
   },
   {
+   "id": "2026-12-23-basra-tankers",
+   "cat": "war",
+   "date": "2026-12-23",
+   "countryId": "368",
+   "lat": 29.6,
+   "lng": 48.75,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-25",
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-25-2026/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:53:20Z",
+   "type": "Ships",
+   "country": "Iraq",
+   "place": "Iraqi waters south of Basra",
+   "title": "Three tankers hit off Basra",
+   "summary": "Three tankers were struck in Iraqi waters, a day after at least four were hit off Iraq and the United Arab Emirates. Iraq says tanker attacks have caused more than $700 million in damage.",
+   "aggressor": "Not established",
+   "target": "Oil tankers",
+   "unclear": "Who was behind the attacks. The position on the map is approximate.",
+   "addedAt": "2026-12-25T20:53:20Z"
+  },
+  {
    "id": "2026-12-22-texas-tornado",
    "cat": "disaster",
    "date": "2026-12-22",
@@ -685,6 +999,92 @@
    "title": "Deadly tornado in Texas before Christmas",
    "summary": "An EF3 tornado travelled 28 km through east Texas. The same storm brought blizzards and thousands of delayed flights.",
    "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-12-22-southern-africa-drought",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "716",
+   "lat": -18.9,
+   "lng": 29.8,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "WMO",
+     "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    },
+    {
+     "date": "2026-11-27",
+     "name": "WFP and FAO",
+     "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Drought",
+   "country": "Zimbabwe",
+   "place": "Southern Africa",
+   "title": "Drought threatens harvests in southern Africa",
+   "summary": "Little rain and high heat are expected until March. Up to 3 million people in Zimbabwe and 2.6 million in Malawi may lack food.",
+   "aggressor": "El Niño",
+   "target": "Zimbabwe, Malawi, Mozambique, Zambia and Eswatini",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "WMO, WFP and FAO"
+  },
+  {
+   "id": "2026-12-22-southeast-asia-drought",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "360",
+   "lat": -2.5,
+   "lng": 113,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "WMO",
+     "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Drought",
+   "country": "Indonesia",
+   "place": "Southeast Asia",
+   "title": "Drought may get worse in Southeast Asia",
+   "summary": "Less rain than normal is expected in Southeast Asia and the south-west Pacific until March.",
+   "aggressor": "El Niño",
+   "unclear": "The point on the map is approximate.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "World Meteorological Organization"
+  },
+  {
+   "id": "2026-12-22-paraguay-river",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "600",
+   "lat": -25.28,
+   "lng": -57.66,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "WMO",
+     "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Flood",
+   "country": "Paraguay",
+   "place": "Paraguay River, Asunción",
+   "title": "River in Paraguay may pass its record from 1983",
+   "summary": "The water is rising, and more rain than normal is expected in the region until March.",
+   "aggressor": "El Niño",
+   "target": "People along the river",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "World Meteorological Organization"
   },
   {
    "id": "2026-12-22-kursk-drone",
@@ -713,6 +1113,33 @@
    "target": "Russia",
    "casualtyNote": "From regional authorities.",
    "unclear": "The source does not say whose drone it was. The dot is approximate."
+  },
+  {
+   "id": "2026-12-22-kanlaon-volcano",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "608",
+   "lat": 10.41,
+   "lng": 123.13,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-24",
+     "name": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/24/kanlaon-volcano-on-alert-level-3"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Volcano",
+   "country": "Philippines",
+   "place": "Kanlaon, Negros",
+   "title": "Volcano may erupt in the Philippines",
+   "summary": "The alert was raised to level 3 after a swarm of earthquakes. People within 6 km are told to leave.",
+   "aggressor": "Rising volcanic activity",
+   "target": "People near the volcano",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "Phivolcs, the volcano authority"
   },
   {
    "id": "2026-12-22-hormuz-tankers",
@@ -760,7 +1187,7 @@
      "url": "https://militarnyi.com/en/news/finland-prevented-damage-to-undersea-cables-by-shadow-fleet-tanker/"
     }
    ],
-   "updatedAt": "2026-12-25T19:53:00Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Sabotage",
    "country": "Finland",
    "place": "Gulf of Finland",
@@ -769,7 +1196,121 @@
    "aggressor": "Not established",
    "target": "Undersea cables",
    "unclear": "The plan has not been confirmed. The crew's intentions and the seafarer's motives are unknown, and the ship has not been named.",
-   "addedAt": "2026-12-25T19:53:00Z"
+   "addedAt": "2026-12-25T19:53:00Z",
+   "threat": "direct"
+  },
+  {
+   "id": "2026-12-22-east-africa-floods",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "404",
+   "lat": 0.5,
+   "lng": 38,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "WMO",
+     "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Flood",
+   "country": "Kenya",
+   "place": "East Africa",
+   "title": "More floods possible in East Africa",
+   "summary": "More rain than normal is expected in parts of the region, on top of recent floods.",
+   "aggressor": "El Niño",
+   "unclear": "The source does not name the exact areas.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "World Meteorological Organization"
+  },
+  {
+   "id": "2026-12-22-dry-corridor",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "320",
+   "lat": 14.9,
+   "lng": -89.6,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "WMO",
+     "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    },
+    {
+     "date": "2026-11-27",
+     "name": "WFP and FAO",
+     "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Drought",
+   "country": "Guatemala",
+   "place": "Central America’s Dry Corridor",
+   "title": "Drought gets worse in Central America",
+   "summary": "Guatemala, El Salvador and Nicaragua are hit. Up to 3.2 million people in Guatemala may lack food.",
+   "aggressor": "El Niño",
+   "target": "Farmers and poor families",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "WMO, WFP and FAO"
+  },
+  {
+   "id": "2026-12-22-australia-fire-danger",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "036",
+   "lat": -34.2,
+   "lng": 138,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "The New Daily",
+     "url": "https://www.thenewdaily.com.au/news/2026/12/22/fires-flare-in-heatwave"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Fire and heat",
+   "country": "Australia",
+   "place": "South Australia, Victoria and Tasmania",
+   "title": "Catastrophic fire danger in Australia",
+   "summary": "Power was cut to about 11,000 customers to avoid new fires. Tasmania banned all open fire.",
+   "aggressor": "Heatwave and strong wind",
+   "target": "People in the south",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "Fire services and the Bureau of Meteorology"
+  },
+  {
+   "id": "2026-12-22-amazon-drought",
+   "cat": "threat",
+   "date": "2026-12-22",
+   "countryId": "076",
+   "lat": -4,
+   "lng": -62,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "WMO",
+     "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Drought",
+   "country": "Brazil",
+   "place": "The Amazon",
+   "title": "Less rain expected in the Amazon",
+   "summary": "Northern South America and the southern Caribbean may also be dry until March.",
+   "aggressor": "El Niño",
+   "unclear": "The point on the map is approximate.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "World Meteorological Organization"
   },
   {
    "id": "2026-12-21-jazan-port",
@@ -925,7 +1466,7 @@
      "url": "https://thedefensepost.com/2026/12/19/romania-says-it-foiled-russian-sabotage-plots-against-nato-air-base/"
     }
    ],
-   "updatedAt": "2026-12-25T17:08:52Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Sabotage",
    "country": "Romania",
    "place": "Mihail Kogălniceanu air base",
@@ -933,7 +1474,11 @@
    "summary": "The defence ministry says it prevented several attempts against a NATO air base, defence plants and energy sites. The date shown is when it was reported.",
    "aggressor": "Russia, according to Romania’s defence ministry",
    "target": "Military and energy sites",
-   "unclear": "The source does not say whether anyone was arrested, and has no Russian response."
+   "unclear": "The source does not say whether anyone was arrested, and has no Russian response.",
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "threat": "direct"
   },
   {
    "id": "2026-12-19-romania-drone-shootdown",
@@ -955,7 +1500,7 @@
      "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
     }
    ],
-   "updatedAt": "2026-12-25T18:52:42Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Romania",
    "place": "Black Sea, off Romania",
@@ -965,7 +1510,8 @@
    "target": "Romanian airspace",
    "casualtyNote": "The sources mention no casualties.",
    "unclear": "The sources do not say where the drone came from. The account comes from Romania's defence ministry. The dot is approximate.",
-   "addedAt": "2026-12-25T18:52:42Z"
+   "addedAt": "2026-12-25T18:52:42Z",
+   "threat": "direct"
   },
   {
    "id": "2026-12-19-ilsky-refinery",
@@ -995,6 +1541,36 @@
    "unclear": "The source does not include a Russian response."
   },
   {
+   "id": "2026-12-19-houthi-saudi-ports",
+   "cat": "threat",
+   "date": "2026-12-19",
+   "countryId": "682",
+   "lat": 21.48,
+   "lng": 39.17,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-19",
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Statement",
+   "country": "Saudi Arabia",
+   "place": "Jeddah and the Red Sea ports",
+   "title": "Houthis threaten all Saudi ports on the Red Sea",
+   "summary": "They tell workers to leave and ships to stay away, after an operation against the Yemeni port of Ras Isa.",
+   "aggressor": "The Houthis in Yemen",
+   "target": "Saudi Arabia",
+   "fromId": "887",
+   "fromLat": 15.35,
+   "fromLng": 44.2,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "The Houthis’ military spokesman"
+  },
+  {
    "id": "2026-12-18-sulina",
    "cat": "incident",
    "date": "2026-12-18",
@@ -1019,7 +1595,7 @@
      "url": "https://www.romania-insider.com/society/romanian-f-16s-shoot-down-drone-black-sea-three"
     }
    ],
-   "updatedAt": "2026-12-25T18:52:42Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Ships",
    "country": "Romania",
    "place": "Sulina, Black Sea",
@@ -1029,7 +1605,40 @@
    "aggressor": "Russia, according to Romania’s president",
    "target": "Civilian shipping",
    "casualtyNote": "The crews of Oris Sofi and Queen B II were later reported safe, according to ABC News. It was unclear whether any of the 16 on GMA Sultan were injured or missing.",
-   "unclear": "Russia denies any involvement. Romania Insider reported on 21 December that the captain of Oris Sofi was missing, while ABC News reported that the whole crew had been accounted for."
+   "unclear": "Russia denies any involvement. Romania Insider reported on 21 December that the captain of Oris Sofi was missing, while ABC News reported that the whole crew had been accounted for.",
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "threat": "direct"
+  },
+  {
+   "id": "2026-12-18-japan-megaquake",
+   "cat": "threat",
+   "date": "2026-12-18",
+   "countryId": "392",
+   "lat": 42.4,
+   "lng": 144.6,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-19",
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Earthquake",
+   "country": "Japan",
+   "place": "Off Hokkaido",
+   "title": "Japan warns of a possible megaquake",
+   "summary": "A magnitude 7.2 earthquake off Hokkaido led to an advisory for 182 municipalities. It lasts about a week.",
+   "aggressor": "Earthquake activity",
+   "target": "Hokkaido and six other prefectures",
+   "casualtyNote": "No reports of injuries at first.",
+   "unclear": "An advisory means a slightly higher risk, not that a large earthquake is expected.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "Japan’s authorities"
   },
   {
    "id": "2026-12-18-congo-ebola",
@@ -1052,14 +1661,16 @@
      "url": "https://www.wsls.com/news/world/2026/12/21/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/"
     }
    ],
-   "updatedAt": "2026-12-25T20:10:00Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Outbreak",
    "country": "DR Congo",
    "place": "Ituri and North Kivu",
    "title": "Ebola outbreak passes 13,500 cases",
    "summary": "More than 6,800 people have died since May. Transmission has stopped in four provinces and continues where there is fighting.",
    "casualtyNote": "Total since May, rounded, as of 18 December.",
-   "addedAt": "2026-12-25T20:10:00Z"
+   "addedAt": "2026-12-25T20:10:00Z",
+   "threat": "general",
+   "warnedBy": "WHO"
   },
   {
    "id": "2026-12-17-orlen-cyberattack",
@@ -1076,7 +1687,7 @@
      "url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack"
     }
    ],
-   "updatedAt": "2026-12-25T17:08:52Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Cyber",
    "country": "Poland",
    "place": "Orlen",
@@ -1084,7 +1695,8 @@
    "summary": "Poland’s Orlen temporarily shut down some IT systems after an attack. The date shown is when it was reported.",
    "aggressor": "Not established",
    "target": "Energy company",
-   "unclear": "Orlen says the attack probably came “from the east”. No group has been named."
+   "unclear": "Orlen says the attack probably came “from the east”. No group has been named.",
+   "threat": "direct"
   },
   {
    "id": "2026-12-17-denmark-hybrid-warning",
@@ -1101,7 +1713,7 @@
      "url": "https://www.thelocal.dk/20261217/danish-intelligence-warns-russias-hybrid-attacks-set-to-intensify"
     }
    ],
-   "updatedAt": "2026-12-25T17:08:52Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Warning",
    "country": "Denmark",
    "place": "Copenhagen",
@@ -1112,7 +1724,8 @@
    "unclear": "This is an intelligence assessment, not an event.",
    "fromId": "643",
    "fromLat": 55.75,
-   "fromLng": 37.62
+   "fromLng": 37.62,
+   "threat": "direct"
   },
   {
    "id": "2026-12-17-belgium-snap-election",
@@ -1161,6 +1774,34 @@
    "unclear": "More exchanges were expected before the end of the year."
   },
   {
+   "id": "2026-12-16-peru-el-nino",
+   "cat": "threat",
+   "date": "2026-12-16",
+   "countryId": "604",
+   "lat": -9.2,
+   "lng": -78.3,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-16",
+     "name": "Particle",
+     "url": "https://particle.news/story/extraordinary-el-nio-costero-raises-flood-and-drought-risks-for-peru"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Flood and drought",
+   "country": "Peru",
+   "place": "Lima and the north coast",
+   "title": "Peru prepares for both floods and drought",
+   "summary": "About 600,000 people in Lima live where the flood risk is very high. Other areas lack water.",
+   "aggressor": "El Niño along the coast",
+   "target": "Lima, the north coast and dry areas inland",
+   "unclear": "The date is approximate.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "Peru’s weather service and disaster agency"
+  },
+  {
    "id": "2026-12-16-north-korea-missile",
    "cat": "incident",
    "date": "2026-12-16",
@@ -1175,7 +1816,7 @@
      "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/"
     }
    ],
-   "updatedAt": "2026-12-25T20:10:00Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Missile test",
    "country": "North Korea",
    "place": "North-west coast",
@@ -1183,7 +1824,8 @@
    "summary": "At least one short-range missile flew towards the sea to the west.",
    "aggressor": "North Korea, according to South Korea’s military",
    "casualtyNote": "No casualties mentioned.",
-   "addedAt": "2026-12-25T20:10:00Z"
+   "addedAt": "2026-12-25T20:10:00Z",
+   "threat": "direct"
   },
   {
    "id": "2026-12-15-shamonda-france",
@@ -1222,7 +1864,7 @@
      "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/"
     }
    ],
-   "updatedAt": "2026-12-25T20:10:00Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Statement",
    "country": "South Korea",
    "place": "Seoul",
@@ -1233,7 +1875,8 @@
    "fromId": "408",
    "fromLat": 39.03,
    "fromLng": 125.75,
-   "addedAt": "2026-12-25T20:10:00Z"
+   "addedAt": "2026-12-25T20:10:00Z",
+   "threat": "direct"
   },
   {
    "id": "2026-12-15-mpox",
@@ -1250,12 +1893,14 @@
      "url": "https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-12-15"
     }
    ],
-   "updatedAt": "2026-12-25T17:08:52Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Outbreak",
    "country": "Germany",
    "place": "EU, shown at Germany",
    "title": "Mpox: 184 clade I cases in EU in November",
-   "summary": "15 countries reported cases, with most in Germany (76). Numbers have fallen since September. ECDC rates the risk to the general population as low."
+   "summary": "15 countries reported cases, with most in Germany (76). Numbers have fallen since September. ECDC rates the risk to the general population as low.",
+   "threat": "general",
+   "warnedBy": "ECDC"
   },
   {
    "id": "2026-12-15-moshchny-island",
@@ -1272,7 +1917,7 @@
      "url": "https://www.rferl.org/a/russia-moshchny-island-military-base-soviet-rebuild/33920219.html"
     }
    ],
-   "updatedAt": "2026-12-25T17:08:52Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Build-up",
    "country": "Finland",
    "place": "Gulf of Finland",
@@ -1283,7 +1928,8 @@
    "unclear": "The construction is visible, the purpose is not known. A Finnish expert says it may be meant to protect oil terminals and St Petersburg from drones.",
    "fromId": "643",
    "fromLat": 60,
-   "fromLng": 27.85
+   "fromLng": 27.85,
+   "threat": "direct"
   },
   {
    "id": "2026-12-15-moldova",
@@ -1300,7 +1946,7 @@
      "url": "https://en.lb.ua/news/2026/12/15/54700_drone_breaches_moldovas_airspace.html"
     }
    ],
-   "updatedAt": "2026-12-25T15:44:17Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Moldova",
    "place": "Rîbnița, Transnistria",
@@ -1310,7 +1956,8 @@
    "aggressor": "Not established",
    "target": "Moldovan airspace",
    "casualtyNote": "The source mentions no casualties.",
-   "unclear": "The defence ministry confirms the overflight but does not say whose drone it was."
+   "unclear": "The defence ministry confirms the overflight but does not say whose drone it was.",
+   "threat": "direct"
   },
   {
    "id": "2026-12-15-haiti-soldiers",
@@ -1400,7 +2047,7 @@
      "url": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
     }
    ],
-   "updatedAt": "2026-12-25T17:08:52Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Ships",
    "country": "Turkey",
    "place": "Black Sea, off Sinop",
@@ -1408,7 +2055,8 @@
    "summary": "A Panama-flagged ship caught fire off Sinop. All 21 crew were safe. It later ran aground off Trabzon.",
    "aggressor": "Not established",
    "target": "Civilian shipping",
-   "unclear": "Nobody has been established as responsible."
+   "unclear": "Nobody has been established as responsible.",
+   "threat": "direct"
   },
   {
    "id": "2026-12-14-nyala",
@@ -1453,7 +2101,7 @@
      "url": "https://brusselssignal.eu/2026/12/eu-sanctions-iranian-cyber-unit-and-irgc-commanders-over-sabotage-of-french-supermarkets-and-hydro-plants/"
     }
    ],
-   "updatedAt": "2026-12-25T17:08:52Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Cyber",
    "country": "France",
    "place": "France",
@@ -1461,7 +2109,11 @@
    "summary": "The sanctions follow October attacks that pushed fridge temperatures up in about 700 French shops and hit small hydropower plants.",
    "aggressor": "Iran’s Revolutionary Guard, according to French intelligence and the EU",
    "target": "Shops and power plants",
-   "unclear": "Iran calls the accusations baseless."
+   "unclear": "Iran calls the accusations baseless.",
+   "fromId": "364",
+   "fromLat": 35.69,
+   "fromLng": 51.39,
+   "threat": "direct"
   },
   {
    "id": "2026-12-12-colombia-abrego",
@@ -1620,6 +2272,37 @@
    "addedAt": "2026-12-25T20:10:00Z"
   },
   {
+   "id": "2026-12-05-china-philippines",
+   "cat": "threat",
+   "date": "2026-12-05",
+   "countryId": "608",
+   "lat": 19.6,
+   "lng": 121.3,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-05",
+     "name": "The China-Global South Project",
+     "url": "https://chinaglobalsouth.com/2026/12/05/china-philippines-coast-guard-water-cannon-research-ship/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Ships",
+   "country": "Philippines",
+   "place": "North of Luzon",
+   "title": "Chinese coast guard uses water cannon on Philippine ship",
+   "summary": "The Philippines says a Chinese ship crossed its path at least 11 times. China says it acted lawfully.",
+   "aggressor": "China",
+   "target": "Philippine coast guard",
+   "casualtyNote": "No one was hurt.",
+   "fromId": "156",
+   "fromLat": 22.5,
+   "fromLng": 114.1,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "The Philippine coast guard"
+  },
+  {
    "id": "2026-12-04-reko-diq",
    "cat": "incident",
    "date": "2026-12-04",
@@ -1677,6 +2360,36 @@
    "addedAt": "2026-12-25T20:10:00Z"
   },
   {
+   "id": "2026-12-03-kremlin-poland",
+   "cat": "threat",
+   "date": "2026-12-03",
+   "countryId": "616",
+   "lat": 52.23,
+   "lng": 21.01,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-04",
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Statement",
+   "country": "Poland",
+   "place": "Warsaw",
+   "title": "Kremlin threatens answer if Poland shoots down missiles",
+   "summary": "It would answer in kind if Poland hits Russian missiles over Ukraine.",
+   "aggressor": "Russia",
+   "target": "Poland",
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "The Kremlin’s spokesman"
+  },
+  {
    "id": "2026-12-02-west-papua",
    "cat": "incident",
    "date": "2026-12-02",
@@ -1701,6 +2414,92 @@
    "addedAt": "2026-12-25T20:10:00Z"
   },
   {
+   "id": "2026-12-02-iran-gulf-oil",
+   "cat": "threat",
+   "date": "2026-12-02",
+   "countryId": "784",
+   "lat": 25,
+   "lng": 54,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Statement",
+   "country": "United Arab Emirates",
+   "place": "The Gulf",
+   "title": "Iran threatens to stop oil exports from the Gulf",
+   "summary": "The speaker of parliament says no one will export oil if Iran cannot, as long as the US blocks its ports.",
+   "aggressor": "Iran",
+   "target": "Oil exporters in the Gulf",
+   "unclear": "The point on the map is approximate.",
+   "fromId": "364",
+   "fromLat": 35.69,
+   "fromLng": 51.39,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "Iran’s speaker of parliament"
+  },
+  {
+   "id": "2026-12-02-europe-christmas-terror",
+   "cat": "threat",
+   "date": "2026-12-02",
+   "countryId": "276",
+   "lat": 50.1,
+   "lng": 8.68,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-02",
+     "name": "TTG Media",
+     "url": "https://www.ttgmedia.com/travel-industry-news/foreign-office-warns-brits-they-could-be-targets-christmas-market-terror"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Terror",
+   "country": "Germany",
+   "place": "Christmas markets in Europe",
+   "title": "Britain warns of terror risk at Christmas markets",
+   "summary": "The travel advice covers more than 40 places in Europe. For Germany, attempts are called very likely.",
+   "target": "Markets and large crowds",
+   "unclear": "No specific plan or group is named.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "The British Foreign Office"
+  },
+  {
+   "id": "2026-12-01-us-bird-flu",
+   "cat": "threat",
+   "date": "2026-12-01",
+   "countryId": "840",
+   "lat": 45.9,
+   "lng": -120.5,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-02",
+     "name": "Avian Flu Diary, quoting ECDC",
+     "url": "https://afludiary.blogspot.com/2026/12/ecdc-update-risk-assessment-avian.html"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Disease",
+   "country": "United States",
+   "place": "Washington and Oregon",
+   "title": "Bird flu infects farm workers in the US",
+   "summary": "Five people were infected in October and November, and one died. The risk for the public is rated low.",
+   "aggressor": "The H5N1 virus",
+   "target": "People who work with cattle and poultry",
+   "casualtyNote": "From ECDC.",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "ECDC and the US CDC"
+  },
+  {
    "id": "2026-11-29-spain-election",
    "cat": "politics",
    "date": "2026-11-29",
@@ -1722,6 +2521,60 @@
    "title": "PP largest party in Spain’s election",
    "summary": "Provisional count: PP 132 seats, PSOE 116, Vox 52. A majority takes 176. Pedro Sánchez resigned as party leader and stays on as acting prime minister.",
    "unclear": "The source predates the final count. PP needs support from others to govern."
+  },
+  {
+   "id": "2026-11-27-sudan-famine",
+   "cat": "threat",
+   "date": "2026-11-27",
+   "countryId": "729",
+   "lat": 12.9,
+   "lng": 27.5,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-11-27",
+     "name": "WFP and FAO",
+     "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Hunger",
+   "country": "Sudan",
+   "place": "North Darfur and South Kordofan",
+   "title": "Risk of famine in 13 areas of Sudan",
+   "summary": "The risk applies until the end of January 2027 if things get worse. Two camps already have malnutrition above the famine limit.",
+   "aggressor": "War",
+   "target": "Civilians",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "WFP and FAO"
+  },
+  {
+   "id": "2026-11-27-hunger-hotspots",
+   "cat": "threat",
+   "date": "2026-11-27",
+   "countryId": "887",
+   "lat": 15.4,
+   "lng": 44.2,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-11-27",
+     "name": "WFP and FAO",
+     "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Hunger",
+   "country": "Yemen",
+   "place": "Yemen",
+   "title": "Yemen among the places with the worst hunger",
+   "summary": "The UN also ranks South Sudan, Somalia and parts of Nigeria as places of highest concern, along with Sudan.",
+   "aggressor": "War and lack of money for aid",
+   "target": "Civilians",
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "general",
+   "warnedBy": "WFP and FAO"
   },
   {
    "id": "2026-11-25-giza-fire",
@@ -1769,6 +2622,37 @@
    "title": "UN court finds Myanmar guilty of genocide",
    "summary": "The International Court of Justice ruled on the treatment of the Rohingya. It is the first such ruling against a state.",
    "addedAt": "2026-12-25T20:10:00Z"
+  },
+  {
+   "id": "2026-11-18-ethiopia-eritrea",
+   "cat": "threat",
+   "date": "2026-11-18",
+   "countryId": "232",
+   "lat": 14.73,
+   "lng": 37.9,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-11-18",
+     "name": "Reuters via TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/africa/2026-11-18-ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say/"
+    }
+   ],
+   "updatedAt": "2026-12-25T20:59:07Z",
+   "type": "Build-up",
+   "country": "Eritrea",
+   "place": "The border near Badme",
+   "title": "Ethiopia and Eritrea gather troops at the border",
+   "summary": "Conflict monitors report clashes and fear a new war between the two countries.",
+   "aggressor": "Both sides accuse each other",
+   "target": "Ethiopia and Eritrea",
+   "unclear": "Reuters could not confirm the clashes.",
+   "fromId": "231",
+   "fromLat": 9.03,
+   "fromLng": 38.74,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "ACLED and Crisis Group, not a government"
   },
   {
    "id": "2026-11-16-kerch-bridge",
@@ -1885,7 +2769,7 @@
      "url": "https://en.wikipedia.org/wiki/2026_European_bomb_threat_wave"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Hoax threats",
    "country": "Ireland",
    "place": "16 countries, shown at Dublin",
@@ -1893,7 +2777,8 @@
    "summary": "At least 27 flights were targeted on 5 and 6 November. No explosives were found on them.",
    "aggressor": "Not established",
    "target": "Flights and newsrooms",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-11-03-us-midterms",
@@ -2165,7 +3050,7 @@
      "url": "https://brusselssignal.eu/2026/12/eu-sanctions-iranian-cyber-unit-and-irgc-commanders-over-sabotage-of-french-supermarkets-and-hydro-plants/"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Cyber",
    "country": "France",
    "place": "France",
@@ -2174,7 +3059,11 @@
    "aggressor": "Iran’s Revolutionary Guard, according to French intelligence",
    "target": "Supermarkets",
    "unclear": "Iran denies it.",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "fromId": "364",
+   "fromLat": 35.69,
+   "fromLng": 51.39,
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-10-08-kramatorsk-buses",
@@ -2480,7 +3369,7 @@
      "url": "https://militarnyi.com/en/news/italian-fighter-jets-shoot-down-unidentified-drone-in-lithuania-2/"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Lithuania",
    "place": "Lithuania",
@@ -2489,7 +3378,8 @@
    "aggressor": "Not established",
    "target": "Lithuanian airspace",
    "unclear": "The exact place is not given. The dot is approximate.",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-09-13-sweden-election",
@@ -2657,7 +3547,7 @@
      "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Moldova",
    "place": "Moldova and Romania",
@@ -2666,7 +3556,11 @@
    "aggressor": "Russia, according to the reports",
    "target": "Moldovan and Romanian airspace",
    "unclear": "The exact crash site is not given. The dot is approximate.",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-08-29-niger-coup",
@@ -2936,7 +3830,7 @@
      "url": "https://www.stripes.com/theaters/europe/2026-08-14/nato-fighter-jet-shoots-down-drone-latvia-22550042.html"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Latvia",
    "place": "Rugāji",
@@ -2945,7 +3839,8 @@
    "aggressor": "Not established",
    "target": "Latvian airspace",
    "unclear": "NATO could not say whether the drone was Russian or Ukrainian.",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-08-14-belgium-wildfire",
@@ -3116,7 +4011,7 @@
      "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Bulgaria",
    "place": "Near the Romanian border",
@@ -3125,7 +4020,11 @@
    "aggressor": "Ukraine, probably, according to Bulgaria",
    "target": "Bulgarian airspace",
    "unclear": "Ukraine denied targeting Bulgaria.",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "fromId": "804",
+   "fromLat": 46.48,
+   "fromLng": 30.73,
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-08-04-leipzig-drone",
@@ -3142,7 +4041,7 @@
      "url": "https://www.aljazeera.com/news/2026/9/1/germany-accuses-russia-of-drone-attack-on-leipzig-airport"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Sabotage",
    "country": "Germany",
    "place": "Leipzig/Halle Airport",
@@ -3151,7 +4050,11 @@
    "aggressor": "Russia, according to the German government",
    "target": "Airport",
    "unclear": "Russia rejects the accusation. Putin suggested the evidence was fabricated.",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-07-30-poland-crater",
@@ -3168,7 +4071,7 @@
      "url": "https://notesfrompoland.com/2026/07/30/unidentified-object-crashes-in-poland-after-russian-attack-on-ukraine/"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Poland",
    "place": "Lublin province",
@@ -3177,7 +4080,11 @@
    "aggressor": "Russia, probably, according to Poland’s prime minister",
    "target": "Polish airspace",
    "unclear": "Investigators still had to confirm the missile type and who launched it.",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-07-30-ceuta-crossing",
@@ -3301,7 +4208,7 @@
      "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
     }
    ],
-   "updatedAt": "2026-12-25T17:32:47Z",
+   "updatedAt": "2026-12-25T20:59:07Z",
    "type": "Airspace",
    "country": "Romania",
    "place": "Buzău",
@@ -3309,7 +4216,11 @@
    "summary": "It was reported as the first drone shot down in Romanian airspace. Prosecutors said it was a Russian Shahed-type drone.",
    "aggressor": "Russia, according to Romanian prosecutors",
    "target": "Romanian airspace",
-   "addedAt": "2026-12-25T17:32:47Z"
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "addedAt": "2026-12-25T17:32:47Z",
+   "threat": "direct"
   },
   {
    "id": "2026-07-18-guyana-ferry",
