@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-28T10:18:00Z",
+ "lastRun": "2026-12-28T16:57:00Z",
  "items": [
   {
    "id": "2026-12-28-zhytomyr-transport",
@@ -192,36 +192,132 @@
    "addedAt": "2026-12-28T10:18:00Z"
   },
   {
+   "id": "2026-12-28-khasab-tankers",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "512",
+   "lat": 26.4,
+   "lng": 56.25,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774"
+    }
+   ],
+   "updatedAt": "2026-12-28T16:57:00Z",
+   "type": "Ships",
+   "country": "Oman",
+   "place": "Strait of Hormuz, north of Khasab",
+   "title": "Iran says two tankers exploded in the Strait of Hormuz",
+   "summary": "The navy of Iran’s Revolutionary Guards says two oil tankers exploded north of Khasab in Oman.",
+   "aggressor": "Not established",
+   "target": "Two oil tankers",
+   "casualtyNote": "The source gives no casualty figures.",
+   "unclear": "What caused the explosions, and which ships they were. The date is the day it was reported, and the position on the map is approximate.",
+   "addedAt": "2026-12-28T16:57:00Z"
+  },
+  {
    "id": "2026-12-28-havana-us-strike",
    "cat": "war",
    "date": "2026-12-28",
    "countryId": "192",
-   "lat": 23.13,
-   "lng": -82.34,
+   "lat": 23.1425,
+   "lng": -82.3409,
+   "injured": 1,
    "certainty": "Confirmed",
    "sources": [
     {
      "date": "2026-12-28",
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
     },
     {
      "date": "2026-12-28",
-     "name": "Yahoo News",
-     "url": "https://www.yahoo.com/news/us/articles/trump-launches-strikes-cuba-just-094507656.html"
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/cuba-us-military-strikes"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "TASS",
+     "url": "https://tass.com/world/2242223"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "EFE via Ey Boricua",
+     "url": "https://eyboricua.com/ataque-la-habana-danos-viviendas-casablanca-28-diciembre-2026"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
     }
    ],
-   "updatedAt": "2026-12-28T10:18:00Z",
+   "updatedAt": "2026-12-28T16:57:00Z",
    "type": "Attack",
    "country": "Cuba",
-   "place": "Port of Havana",
-   "title": "US strikes military targets in Havana",
-   "summary": "President Trump says the US destroyed a military facility and naval shipyard in the port of Havana. He says the aim was to eliminate a Cuban drone and missile programme.",
+   "place": "Casablanca shipyard, Port of Havana",
+   "title": "US bombs shipyard and military site in Havana",
+   "summary": "US F-35 jets hit the Casablanca shipyard area in Havana’s harbour at about 3 am on Monday. President Trump says 32 bombs destroyed a site for drones and missiles. Cuba denies having offensive weapons.",
    "aggressor": "United States",
    "target": "Military facility and naval shipyard, according to the US",
-   "casualtyNote": "The sources give no casualty figures.",
-   "unclear": "Whether anyone was hurt, and how much was destroyed. CBS reports that four warehouse units were hit. Cuba condemns the strike as a violation of international law.",
+   "casualtyNote": "One person injured, according to Cuba’s president. Windows were broken in nearby homes, according to the news agency EFE.",
+   "unclear": "How much was destroyed. US officials told CBS that four storage buildings were hit. The exact impact points have not been published, so the position on the map is approximate.",
    "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-cuba-breaks-ties",
+   "cat": "politics",
+   "date": "2026-12-28",
+   "countryId": "192",
+   "lat": 23.1459,
+   "lng": -82.3877,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169081"
+    }
+   ],
+   "updatedAt": "2026-12-28T16:57:00Z",
+   "type": "Diplomacy",
+   "country": "Cuba",
+   "place": "Havana",
+   "title": "Cuba cuts diplomatic ties with the US",
+   "summary": "Cuba has ordered US diplomats to leave and stopped receiving flights with deported Cubans after the strike on Havana. It has asked the UN Security Council to meet.",
+   "unclear": "When the diplomats must leave. The UN secretary-general calls the US attack a violation of international law. The dot is placed at the US Embassy.",
+   "addedAt": "2026-12-28T16:57:00Z"
+  },
+  {
+   "id": "2026-12-28-cuba-airspace",
+   "cat": "incident",
+   "date": "2026-12-28",
+   "countryId": "192",
+   "lat": 22.9892,
+   "lng": -82.4091,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Reuters via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/skies-over-cuba-empty-us-120851747.html"
+    }
+   ],
+   "updatedAt": "2026-12-28T16:57:00Z",
+   "type": "Airspace",
+   "country": "Cuba",
+   "place": "Havana airport",
+   "title": "Airlines avoid Cuba after US strike",
+   "summary": "The US banned its airlines from the airspace around Havana, and the EU’s air safety agency advised airlines not to fly over Cuba. American Airlines cancelled its Cuba flights on Monday.",
+   "unclear": "How long it will last. The first US ban was set to end on Monday evening.",
+   "addedAt": "2026-12-28T16:57:00Z"
   },
   {
    "id": "2026-12-27-queensland-cyclone-warning",
@@ -272,34 +368,34 @@
    "sources": [
     {
      "date": "2026-12-28",
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+     "name": "Transcript, The Singju Post",
+     "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
     },
     {
      "date": "2026-12-28",
-     "name": "Yahoo News",
-     "url": "https://www.yahoo.com/news/us/articles/trump-launches-strikes-cuba-just-094507656.html"
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/cuba-us-military-strikes"
     },
     {
-     "date": "2026-12-27",
-     "name": "AFP via Malay Mail",
-     "url": "https://www.malaymail.com/news/world/2026/12/27/us-moves-dozens-of-military-aircraft-near-cuba-amid-speculation-over-possible-operation/248591"
+     "date": "2026-12-28",
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
     },
     {
-     "date": "2026-12-25",
-     "name": "Al Arabiya",
-     "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-"
+     "date": "2026-12-28",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
     }
    ],
-   "updatedAt": "2026-12-28T10:18:00Z",
+   "updatedAt": "2026-12-28T16:57:00Z",
    "type": "Statement",
    "country": "Cuba",
    "place": "Havana",
-   "title": "US threatens Cuba with a larger attack if it retaliates",
-   "summary": "After the strike on Havana on Monday, President Trump said any offensive move by Cuba would bring a “much more powerful and severe attack”. Cuba’s president had warned on Sunday that the country would respond to US military action.",
+   "title": "Trump on Cuba after strike: “We’re not finished”",
+   "summary": "President Trump says “phase 1 is not the end” and that the US will act again if short talks with Cuba do not satisfy it. He has also threatened a much more powerful attack if Cuba retaliates.",
    "aggressor": "United States",
    "target": "Cuba",
-   "unclear": "Whether Cuba will retaliate. CNN reports that the US told Cuban officials no more strikes are planned unless Cuba does so.",
+   "unclear": "Whether there will be more strikes. US officials told CBS that none were planned. Cuba’s president says his country will defend itself against any aggression.",
    "fromId": "840",
    "fromLat": 38.9,
    "fromLng": -77.04,
@@ -844,6 +940,38 @@
    "casualtyNote": "From the head of the regional military administration. An earlier Ukrinform report says one person was injured in a warehouse fire in the city; it is not clear if this is the same man.",
    "unclear": "What was hit where the man was killed. The article has no Russian statement. The position on the map is approximate.",
    "addedAt": "2026-12-27T09:51:40Z"
+  },
+  {
+   "id": "2026-12-27-gaza-deir-al-balah",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "275",
+   "lat": 31.42,
+   "lng": 34.37,
+   "killed": 4,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774"
+    },
+    {
+     "date": "2026-12-27",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/eighteen-killed-saudi-strike-yemen"
+    }
+   ],
+   "updatedAt": "2026-12-28T16:57:00Z",
+   "type": "Attack",
+   "country": "Palestine",
+   "place": "Gaza, including east of Deir al-Balah",
+   "title": "Israeli fire reported to kill four in Gaza",
+   "summary": "Israeli strikes and gunfire killed four people, one of them an 11-year-old girl east of Deir al-Balah, according to Gaza’s Civil Defence.",
+   "aggressor": "Israel",
+   "casualtyNote": "From the Civil Defence, which operates under Hamas authority.",
+   "unclear": "What Israel was aiming at. The articles have no Israeli comment on these deaths. The dot is placed at Deir al-Balah.",
+   "addedAt": "2026-12-28T16:57:00Z"
   },
   {
    "id": "2026-12-27-erbil-camp-drone",

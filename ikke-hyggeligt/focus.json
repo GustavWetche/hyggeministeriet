@@ -1,0 +1,51 @@
+{
+ "title": "US strikes Cuba",
+ "countryId": "192",
+ "since": "2026-12-24",
+ "until": "2027-01-04",
+ "updated": "2026-12-28T16:57:00Z",
+ "globe": [-28, 24],
+ "summary": "US F-35 jets bombed a naval shipyard and military site in the port of Havana early on Monday 28 December. The US says it destroyed a drone and missile programme. Cuba denies having offensive weapons and has cut diplomatic ties.",
+ "facts": [
+  ["Bombs", "32, according to President Trump"],
+  ["What was hit", "Four storage buildings, US officials told CBS. Cuba says it was a site run by a military company."],
+  ["Hurt", "One person injured, according to Cuba’s president"],
+  ["Next", "Trump: “We’re not finished.” Two US officials told CBS that no more strikes were planned."],
+  ["Not known", "How much was destroyed, and whether Cuba will respond. The sources used here report no bombs outside the harbour area."]
+ ],
+ "views": [["Havana", [1, 2, 3]], ["Whole region", [1, 5, 6]]],
+ "places": [
+  {"n": 1, "kind": "hit", "title": "Casablanca shipyard: where the bombs fell", "text": "The strike hit the naval shipyard area on the east side of the harbour, in a densely populated part of Regla. A small fire was put out. Reporters saw broken windows and debris at nearby homes, and police closed off the area. The exact impact points have not been published, so the circle is approximate.", "lat": 23.1425, "lng": -82.3409, "radius": 450,
+   "sources": [{"name": "TASS, quoting Cuba’s government", "url": "https://tass.com/world/2242223", "date": "2026-12-28"}, {"name": "EFE via Ey Boricua", "url": "https://eyboricua.com/ataque-la-habana-danos-viviendas-casablanca-28-diciembre-2026", "date": "2026-12-28"}, {"name": "CBS News", "url": "https://cbsnews.com/news/cuba-us-military-strikes", "date": "2026-12-28"}]},
+  {"n": 2, "kind": "near", "title": "Old Havana: explosions heard", "text": "People across the harbour heard at least two powerful explosions. No hits are reported here.", "lat": 23.1375, "lng": -82.3515,
+   "sources": [{"name": "UN News", "url": "https://news.un.org/en/story/2026/12/1169081", "date": "2026-12-28"}]},
+  {"n": 3, "kind": "other", "title": "US Embassy: Americans told to shelter", "text": "The embassy told US citizens in Cuba to shelter in place. Cuba has ordered US diplomats to leave, and called a rally at the square in front of the embassy for 3 pm on Monday.", "lat": 23.1459, "lng": -82.3877,
+   "sources": [{"name": "CBS News", "url": "https://cbsnews.com/news/cuba-us-military-strikes", "date": "2026-12-28"}, {"name": "Axios", "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response", "date": "2026-12-28"}, {"name": "Cambio", "url": "https://cambiocolombia.com/internacional/articulo/2026/12/ataque-estados-unidos-cuba-lo-que-se-sabe-lo-que-no-y-lo-que-viene", "date": "2026-12-28"}]},
+  {"n": 4, "kind": "other", "title": "Havana airport: flights cancelled", "text": "The US banned its airlines from the airspace around Havana, and the EU’s air safety agency advised against flying over Cuba. American Airlines cancelled its Cuba flights on Monday.", "lat": 22.9892, "lng": -82.4091,
+   "sources": [{"name": "Reuters via Yahoo News", "url": "https://www.yahoo.com/news/us/articles/skies-over-cuba-empty-us-120851747.html", "date": "2026-12-28"}]},
+  {"n": 5, "kind": "other", "title": "Guantánamo Bay: US base reinforced", "text": "The top US general says more defensive forces have been sent to the US base in eastern Cuba.", "lat": 19.906, "lng": -75.097,
+   "sources": [{"name": "Transcript of Trump’s press conference, The Singju Post", "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/", "date": "2026-12-28"}]},
+  {"n": 6, "kind": "other", "title": "Mar-a-Lago, Florida: where Trump followed the strike", "text": "Trump was here with his secretaries of state and defence, and held a press conference here afterwards.", "lat": 26.677, "lng": -80.037,
+   "sources": [{"name": "CBS News", "url": "https://cbsnews.com/news/cuba-us-military-strikes", "date": "2026-12-28"}]}
+ ],
+ "timeline": [
+  ["Thu 24 Dec", "Trump says he will decide on military action against Cuba within a couple of weeks."],
+  ["Sat 26 Dec", "Flight data shows at least 22 US tanker planes moved to Florida in about a day."],
+  ["Mon, about 3 am", "Bombs hit the Casablanca shipyard. The US gives the time as 1:57 am US Eastern time, and Cuba says about 3:10 am local time."],
+  ["Mon, soon after", "Trump announces the strike and threatens a “much more powerful and severe attack” if Cuba retaliates."],
+  ["Mon, about 7 am", "Cuba’s president calls the strike limited but completely unjustified, and says one person is injured."],
+  ["Mon, later", "Cuba cuts diplomatic ties, orders US diplomats to leave and stops receiving deportation flights. It asks the UN Security Council to meet."],
+  ["Mon, later", "The UN secretary-general calls the attack a violation of international law. Russia, China, Mexico, Brazil and France also criticise it. Colombia’s president praises it."],
+  ["Mon, later", "Trump says talks with Cuba are under way, but also: “We’re not finished.”"]
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know", "date": "2026-12-28"},
+  {"name": "CBS News", "url": "https://cbsnews.com/news/cuba-us-military-strikes", "date": "2026-12-28"},
+  {"name": "Axios", "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response", "date": "2026-12-28"},
+  {"name": "UN News", "url": "https://news.un.org/en/story/2026/12/1169081", "date": "2026-12-28"},
+  {"name": "Cambio", "url": "https://cambiocolombia.com/internacional/articulo/2026/12/ataque-estados-unidos-cuba-lo-que-se-sabe-lo-que-no-y-lo-que-viene", "date": "2026-12-28"},
+  {"name": "Minuto30", "url": "https://www.minuto30.com/ee-uu-bombardea-astillero-naval-la-habana-cuba-herido/2466639/", "date": "2026-12-28"},
+  {"name": "Transcript, The Singju Post", "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/", "date": "2026-12-28"},
+  {"name": "AFP via Malay Mail", "url": "https://www.malaymail.com/news/world/2026/12/27/us-moves-dozens-of-military-aircraft-near-cuba-amid-speculation-over-possible-operation/248591", "date": "2026-12-27"}
+ ]
+}
