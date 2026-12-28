@@ -1,6 +1,312 @@
 {
- "lastRun": "2026-12-27T10:02:00Z",
+ "lastRun": "2026-12-28T10:18:00Z",
  "items": [
+  {
+   "id": "2026-12-28-zhytomyr-transport",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 50.25,
+   "lng": 28.66,
+   "killed": 1,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "AP via KRMG",
+     "url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Zhytomyr region",
+   "title": "One killed in attack on transport site in Zhytomyr region",
+   "summary": "A Russian attack on transport infrastructure killed one person, the regional administration says.",
+   "aggressor": "Russia",
+   "target": "Transport infrastructure",
+   "casualtyNote": "From the regional administration.",
+   "unclear": "Where in the region it happened, and what was hit. The article has no Russian statement about this attack. The dot is placed at the city of Zhytomyr.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-zaporizhzhia-house",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 47.84,
+   "lng": 35.14,
+   "killed": 3,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "AP via KRMG",
+     "url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/russian-jet-drones-strike-kyiv-s-obolonskyi-district-50671322.html"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Zaporizhzhia",
+   "title": "Three killed as house is hit in Zaporizhzhia",
+   "summary": "A Russian strike destroyed a house overnight, the regional administration says. The UN says attacks on the city have increased sharply over the past six months.",
+   "aggressor": "Russia",
+   "target": "A house",
+   "casualtyNote": "From the regional administration.",
+   "unclear": "The article has no Russian statement about this strike.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-smolensk-plant",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "643",
+   "lat": 54.78,
+   "lng": 32.05,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "AP via KRMG",
+     "url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Smolensk region",
+   "title": "Drones damage industrial plant in Smolensk region",
+   "summary": "The regional governor says a drone attack damaged an industrial site. Monitoring channels and the outlet Astra say it was the Smolensk Aviation Plant.",
+   "aggressor": "Ukraine",
+   "target": "Industrial plant",
+   "casualtyNote": "No deaths or injuries were reported.",
+   "unclear": "Which plant was hit has not been officially confirmed. The articles have no Ukrainian statement. The dot is placed at the city of Smolensk.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-rostov-drones",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "643",
+   "lat": 47.23,
+   "lng": 39.72,
+   "injured": 6,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "AP via KRMG",
+     "url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Rostov-on-Don",
+   "title": "Six injured in drone attack on Rostov-on-Don",
+   "summary": "An apartment building and administrative buildings caught fire overnight, the regional governor says. Homes and cars were damaged in nearby Aksai.",
+   "aggressor": "Ukraine",
+   "casualtyNote": "From the regional governor. Five were taken to hospital.",
+   "unclear": "What the drones were aimed at. The articles have no Ukrainian statement. Russia says it shot down 198 drones overnight.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-nevinnomyssk-drones",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "643",
+   "lat": 44.63,
+   "lng": 41.94,
+   "injured": 3,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Nevinnomyssk, Stavropol region",
+   "title": "Three injured in drone attack on Nevinnomyssk",
+   "summary": "The roof of an apartment building caught fire and homes were damaged, the regional governor says. The industrial area of the Azot chemical plant was also hit.",
+   "aggressor": "Ukraine",
+   "target": "Azot chemical plant",
+   "casualtyNote": "Minor injuries, according to the regional governor.",
+   "unclear": "How badly the plant was damaged. The articles have no Ukrainian statement.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-kyiv-197-drones",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 50.5,
+   "lng": 30.5,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/russian-jet-drones-strike-kyiv-s-obolonskyi-district-50671322.html"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "AP via KRMG",
+     "url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kyiv",
+   "title": "197 drones launched at Ukraine, new power cuts in Kyiv",
+   "summary": "Drones hit garages in Kyiv’s Obolonskyi district overnight, and the energy company DTEK reports power cuts in the capital and nearby areas. Ukraine’s air force says it stopped 165 of 197 drones across the country.",
+   "aggressor": "Russia",
+   "target": "Garages and the power supply",
+   "casualtyNote": "The sources give no casualty figures for Kyiv. Deaths in Zaporizhzhia and Zhytomyr are recorded separately.",
+   "unclear": "How many people are without power. The articles have no Russian statement about these strikes.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-havana-us-strike",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "192",
+   "lat": 23.13,
+   "lng": -82.34,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/trump-launches-strikes-cuba-just-094507656.html"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Cuba",
+   "place": "Port of Havana",
+   "title": "US strikes military targets in Havana",
+   "summary": "President Trump says the US destroyed a military facility and naval shipyard in the port of Havana. He says the aim was to eliminate a Cuban drone and missile programme.",
+   "aggressor": "United States",
+   "target": "Military facility and naval shipyard, according to the US",
+   "casualtyNote": "The sources give no casualty figures.",
+   "unclear": "Whether anyone was hurt, and how much was destroyed. CBS reports that four warehouse units were hit. Cuba condemns the strike as a violation of international law.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-27-queensland-cyclone-warning",
+   "cat": "threat",
+   "date": "2026-12-28",
+   "countryId": "036",
+   "lat": -15.47,
+   "lng": 145.25,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "The Brief",
+     "url": "https://www.thebrief.news/en/standard/article/53187/tropical-low-reaches-queensland-coast-without-becoming-a-cyclone"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "The New Daily",
+     "url": "https://www.thenewdaily.com.au/weather-2/2026/12/28/rain-queensland-cyclone"
+    },
+    {
+     "date": "2026-12-27",
+     "name": "ABC News (Australia)",
+     "url": "https://abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Cyclone",
+   "country": "Australia",
+   "place": "Cape Melville to Cape Tribulation, Queensland",
+   "title": "Tropical low reaches Queensland without becoming a cyclone",
+   "summary": "The low crossed the coast about 50 km north of Cape Flattery around midday on Monday, weaker than forecast. Heavy rain and flash floods were still possible in the area.",
+   "aggressor": "Tropical low",
+   "target": "People on the coast, including Cooktown and Wujal Wujal",
+   "unclear": "How much flooding the rain will cause. The source does not say whether the cyclone warning has been lifted. The dot is placed at Cooktown.",
+   "addedAt": "2026-12-27T02:54:00Z",
+   "threat": "general",
+   "warnedBy": "Australia’s Bureau of Meteorology"
+  },
+  {
+   "id": "2026-12-24-us-cuba",
+   "cat": "threat",
+   "date": "2026-12-28",
+   "countryId": "192",
+   "lat": 23.11,
+   "lng": -82.37,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/trump-launches-strikes-cuba-just-094507656.html"
+    },
+    {
+     "date": "2026-12-27",
+     "name": "AFP via Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/12/27/us-moves-dozens-of-military-aircraft-near-cuba-amid-speculation-over-possible-operation/248591"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Statement",
+   "country": "Cuba",
+   "place": "Havana",
+   "title": "US threatens Cuba with a larger attack if it retaliates",
+   "summary": "After the strike on Havana on Monday, President Trump said any offensive move by Cuba would bring a “much more powerful and severe attack”. Cuba’s president had warned on Sunday that the country would respond to US military action.",
+   "aggressor": "United States",
+   "target": "Cuba",
+   "unclear": "Whether Cuba will retaliate. CNN reports that the US told Cuban officials no more strikes are planned unless Cuba does so.",
+   "fromId": "840",
+   "fromLat": 38.9,
+   "fromLng": -77.04,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "The US president"
+  },
   {
    "id": "2026-12-27-zaporizhzhia-night",
    "cat": "war",
@@ -28,6 +334,40 @@
    "casualtyNote": "Two men and two women, according to UNN. The article does not name an official as the source.",
    "unclear": "What weapons were used. The article has no Russian statement.",
    "addedAt": "2026-12-27T05:53:30Z"
+  },
+  {
+   "id": "2026-12-27-taiz-mafraq-market",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "887",
+   "lat": 13.53,
+   "lng": 44.08,
+   "killed": 18,
+   "injured": 21,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/houthis-say-18-killed-in-taiz-strike-yemen-govt-denies-blame"
+    },
+    {
+     "date": "2026-12-27",
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/least-18-killed-saudi-strike-yemen-houthi-run-tv-reports"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Yemen",
+   "place": "Mafraq market, Taiz province",
+   "title": "Strike on market in Yemen kills 18, Houthis say",
+   "summary": "A market southeast of the city of Taiz was hit on Sunday. The Houthis blame a Saudi airstrike, while Yemen’s government forces say a Houthi missile fell on the market.",
+   "aggressor": "Not established. The Houthis and Yemen’s government blame each other’s side.",
+   "target": "A market",
+   "casualtyNote": "Preliminary figures from Houthi-run Al Masirah TV. The government side gives no toll.",
+   "unclear": "Who hit the market. Saudi Arabia had not commented on the claim. The position on the map is approximate.",
+   "addedAt": "2026-12-28T10:18:00Z"
   },
   {
    "id": "2026-12-27-southern-syria-outpost",
@@ -67,6 +407,11 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2026-12-28",
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    },
+    {
      "date": "2026-12-26",
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
@@ -77,42 +422,136 @@
      "url": "https://www.irishtimes.com/world/europe/2026/12/27/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion/"
     }
    ],
-   "updatedAt": "2026-12-27T10:02:00Z",
+   "updatedAt": "2026-12-28T10:18:00Z",
    "type": "Election",
    "country": "Serbia",
    "place": "Belgrade",
-   "title": "Serbia holds early presidential election",
-   "summary": "Voters choose between three candidates after President Vučić resigned in September. His party, SNS, is boycotting the vote. Radomir Saicic, backed by the Student List, is widely expected to win.",
-   "unclear": "The result. Polling stations close at 8 pm local time, and the first results are expected after 9 pm. If nobody gets more than half of the votes, there will be a second round, probably on 10 January.",
+   "title": "Student List candidate wins Serbia’s presidential election",
+   "summary": "Radomir Saicic, a chemistry professor backed by the Student List, won with about 85% of the vote, according to preliminary results. Former president Vučić’s party, SNS, did not take part.",
+   "unclear": "The final result. The election commission’s figures cover 98.5% of polling stations. The observer group CRTA puts turnout at about 33%.",
    "addedAt": "2026-12-27T01:54:00Z"
   },
   {
-   "id": "2026-12-27-queensland-cyclone-warning",
-   "cat": "threat",
+   "id": "2026-12-27-quneitra-water-station",
+   "cat": "war",
    "date": "2026-12-27",
-   "countryId": "036",
-   "lat": -15.47,
-   "lng": 145.25,
-   "certainty": "Confirmed",
+   "countryId": "760",
+   "lat": 33,
+   "lng": 35.88,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Syria",
+   "place": "Al-Asbah, Quneitra province",
+   "title": "Israeli shelling stops water station in southern Syria",
+   "summary": "Artillery damaged a pumping station that supplies about 15,000 people, Syria’s energy ministry says. Three communities also lost power.",
+   "aggressor": "Israel",
+   "target": "Water pumping station",
+   "casualtyNote": "The source gives no casualty figures.",
+   "unclear": "Whether the station was the target. Syria says Israeli gunfire stopped the repair crews. The article has no Israeli comment on the station. The position on the map is approximate.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-27-mykolaiv-drones",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "804",
+   "lat": 46.97,
+   "lng": 32,
+   "killed": 1,
+   "certainty": "Likely",
    "sources": [
     {
      "date": "2026-12-27",
-     "name": "ABC News (Australia)",
-     "url": "https://abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+     "name": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/russian-jet-drones-strike-kyiv-s-obolonskyi-district-50671322.html"
     }
    ],
-   "updatedAt": "2026-12-27T02:54:00Z",
-   "type": "Cyclone",
-   "country": "Australia",
-   "place": "Cape Melville to Cape Tribulation, Queensland",
-   "title": "Cyclone warning for far north Queensland",
-   "summary": "A tropical low is expected to become a cyclone, named Owen, on Sunday afternoon and reach land on Monday morning. Gusts of up to 120 km/h and heavy rain with flash floods are forecast.",
-   "aggressor": "Tropical low",
-   "target": "People on the coast, including Cooktown and Wujal Wujal",
-   "unclear": "How strong it will be at landfall. It could reach category two, but the bureau says category three is unlikely. The dot is placed at Cooktown.",
-   "addedAt": "2026-12-27T02:54:00Z",
-   "threat": "general",
-   "warnedBy": "Australia’s Bureau of Meteorology"
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Mykolaiv",
+   "title": "Pregnant woman killed in drone attack on Mykolaiv",
+   "summary": "Drones killed an 18-year-old pregnant woman on Sunday. A strike on infrastructure in the region also cut power in the neighbouring Kherson region.",
+   "aggressor": "Russia",
+   "target": "Infrastructure and residential areas",
+   "casualtyNote": "From the regional governor.",
+   "unclear": "The exact time and how many were injured. The articles have no Russian statement.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-27-moldova-drones",
+   "cat": "incident",
+   "date": "2026-12-27",
+   "countryId": "498",
+   "lat": 47.2,
+   "lng": 28.6,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Airspace",
+   "country": "Moldova",
+   "place": "Moldova",
+   "title": "Drones enter Moldovan airspace and one crashes",
+   "summary": "Moldova’s military reports four airspace violations by drones. One of them crashed in a field near a village.",
+   "aggressor": "Not established",
+   "target": "Moldovan airspace",
+   "casualtyNote": "The source gives no casualty figures.",
+   "unclear": "Whose drones they were. Russia says Moldova has given no proof that they are Russian. The source does not name the crash site, so the dot is placed in the middle of the country. The date is the day it was reported.",
+   "addedAt": "2026-12-28T10:18:00Z",
+   "threat": "direct"
+  },
+  {
+   "id": "2026-12-27-kyiv-troieshchyna-drones",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "804",
+   "lat": 50.51,
+   "lng": 30.6,
+   "killed": 1,
+   "injured": 8,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/russian-jet-drones-strike-kyiv-s-obolonskyi-district-50671322.html"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Troieshchyna, Kyiv",
+   "title": "One killed as drones hit apartment buildings in Kyiv",
+   "summary": "Drones hit homes and a service station on both sides of the river on Sunday. One person was killed and eight injured, one of them a 13-year-old.",
+   "aggressor": "Russia",
+   "target": "Apartment buildings and a service station",
+   "casualtyNote": "From Kyiv’s mayor.",
+   "unclear": "The articles have no Russian statement.",
+   "addedAt": "2026-12-28T10:18:00Z"
   },
   {
    "id": "2026-12-27-kryvyi-rih-229-drones",
@@ -174,6 +613,40 @@
    "addedAt": "2026-12-27T05:53:30Z"
   },
   {
+   "id": "2026-12-27-kremenchuk-apartment",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "804",
+   "lat": 49.07,
+   "lng": 33.42,
+   "killed": 1,
+   "injured": 29,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/russian-jet-drones-strike-kyiv-s-obolonskyi-district-50671322.html"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kremenchuk",
+   "title": "Drone attack on Kremenchuk kills one and injures 29",
+   "summary": "A drone attack on the city in central Ukraine badly damaged at least one apartment block on Sunday.",
+   "aggressor": "Russia",
+   "target": "Apartment block",
+   "casualtyNote": "From the regional governor. An earlier report said 26 injured.",
+   "unclear": "The exact time. The articles have no Russian statement.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
    "id": "2026-12-27-krasnodar-novorossiysk-drones",
    "cat": "war",
    "date": "2026-12-27",
@@ -199,6 +672,34 @@
    "casualtyNote": "Figure from the regional governor, reported by the Russian news outlet Astra.",
    "unclear": "Where in the region the two people were injured, and what the drones were aimed at. The article has no Ukrainian statement.",
    "addedAt": "2026-12-27T06:53:30Z"
+  },
+  {
+   "id": "2026-12-27-kovel-attack",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "804",
+   "lat": 51.21,
+   "lng": 24.71,
+   "killed": 1,
+   "injured": 1,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kovel, Volyn region",
+   "title": "One killed in attack on Kovel near Poland",
+   "summary": "One person was killed and one injured in a Russian attack on the city in north-western Ukraine, the regional governor says.",
+   "aggressor": "Russia",
+   "casualtyNote": "From the regional governor.",
+   "unclear": "What was hit, and the exact time. The article has no Russian statement.",
+   "addedAt": "2026-12-28T10:18:00Z"
   },
   {
    "id": "2026-12-27-kharkiv-region-drones",
@@ -290,6 +791,33 @@
    "addedAt": "2026-12-27T09:51:40Z"
   },
   {
+   "id": "2026-12-27-jeddah-houthi-attack",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "682",
+   "lat": 21.49,
+   "lng": 39.19,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/houthis-say-18-killed-in-taiz-strike-yemen-govt-denies-blame"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Saudi Arabia",
+   "place": "Jeddah",
+   "title": "Houthi attack on power site in Jeddah",
+   "summary": "The Saudi-led coalition says a Houthi attack targeted an electrical transformer in Jeddah, and promises a firm response. The Houthis say they hit the city’s port and a power plant.",
+   "aggressor": "The Houthis",
+   "target": "Power supply and port",
+   "casualtyNote": "The source gives no casualty figures.",
+   "unclear": "What was hit and how badly. The Houthis also claim attacks in Riyadh and Jizan the same day.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
    "id": "2026-12-27-ivano-frankivsk-drones",
    "cat": "war",
    "date": "2026-12-27",
@@ -316,6 +844,33 @@
    "casualtyNote": "From the head of the regional military administration. An earlier Ukrinform report says one person was injured in a warehouse fire in the city; it is not clear if this is the same man.",
    "unclear": "What was hit where the man was killed. The article has no Russian statement. The position on the map is approximate.",
    "addedAt": "2026-12-27T09:51:40Z"
+  },
+  {
+   "id": "2026-12-27-erbil-camp-drone",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "368",
+   "lat": 36.19,
+   "lng": 44.01,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/eighteen-killed-saudi-strike-yemen"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Iraq",
+   "place": "Near Erbil",
+   "title": "Drone hits Iranian Kurdish opposition camp in Iraq",
+   "summary": "A drone carrying explosives hit a camp near Erbil that belongs to an Iranian Kurdish opposition group.",
+   "aggressor": "Not established",
+   "target": "Camp of an Iranian Kurdish opposition group",
+   "casualtyNote": "The source gives no casualty figures.",
+   "unclear": "Who sent the drone, and whether anyone was hurt. The date is the day it was reported, and the position on the map is approximate.",
+   "addedAt": "2026-12-28T10:18:00Z"
   },
   {
    "id": "2026-12-27-cherkasy-drones",
@@ -376,24 +931,35 @@
    "countryId": "422",
    "lat": 33.87,
    "lng": 36.12,
+   "injured": 2,
    "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+    },
+    {
+     "date": "2026-12-27",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/eighteen-killed-saudi-strike-yemen"
+    },
     {
      "date": "2026-12-27",
      "name": "Asharq Al-Awsat",
      "url": "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"
     }
    ],
-   "updatedAt": "2026-12-27T09:51:40Z",
+   "updatedAt": "2026-12-28T10:18:00Z",
    "type": "Attack",
    "country": "Lebanon",
    "place": "Nabi Sheet, Bekaa Valley",
    "title": "Israel strikes eastern Lebanon after evacuation warning",
-   "summary": "Israeli aircraft hit a building in Nabi Sheet on Sunday, the day after Hezbollah’s military chief was killed near Beirut. It was Israel’s first evacuation warning in the area in months.",
+   "summary": "Israeli aircraft hit two buildings in Nabi Sheet on Sunday, the day after Hezbollah’s military chief was killed near Beirut. More than 17 airstrikes also hit the Shaara Heights in eastern Lebanon.",
    "aggressor": "Israel",
    "target": "Hezbollah infrastructure, according to Israel",
-   "casualtyNote": "The source gives no casualty figures.",
-   "unclear": "Whether anyone was hurt. Lebanon’s president calls the strike a dangerous escalation. The position on the map is approximate.",
+   "casualtyNote": "Two civil defence workers were wounded during a rescue near Nabi Sheet, according to Lebanon’s civil defence. No death toll is given.",
+   "unclear": "Whether anyone was killed. Lebanon’s army says civilian homes were hit, and the president calls the strikes a dangerous escalation. The position on the map is approximate.",
    "addedAt": "2026-12-27T09:51:40Z"
   },
   {
@@ -763,6 +1329,34 @@
    "addedAt": "2026-12-26T14:53:03Z"
   },
   {
+   "id": "2026-12-26-otukpo-attack",
+   "cat": "incident",
+   "date": "2026-12-26",
+   "countryId": "566",
+   "lat": 7.19,
+   "lng": 8.13,
+   "killed": 4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "Leadership via allAfrica",
+     "url": "https://allafrica.com/stories/202612280066.html"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Nigeria",
+   "place": "Ipom, Otukpo, Benue State",
+   "title": "Village attack in central Nigeria kills at least four",
+   "summary": "Gunmen attacked a village in Benue State around midnight on Saturday. Police say four people died, while the local government chairman says eight.",
+   "aggressor": "Suspected armed herders, according to local reports. Police are investigating.",
+   "target": "Villagers",
+   "casualtyNote": "The police figure. The local government chairman says seven men and one woman were killed. Several people were injured.",
+   "unclear": "The death toll and who was behind the attack. The position on the map is approximate.",
+   "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
    "id": "2026-12-26-luhansk-truck-drone",
    "cat": "war",
    "date": "2026-12-26",
@@ -1057,8 +1651,13 @@
    "lat": 31.52,
    "lng": 34.44,
    "killed": 1,
-   "certainty": "Claimed by one side",
+   "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "Reuters via The Irish Times",
+     "url": "https://www.irishtimes.com/world/2026/12/27/israeli-strikes-in-gaza-kill-nine-including-child-and-hamas-says-official-killed/"
+    },
     {
      "date": "2026-12-26",
      "name": "AP via K-DAWN",
@@ -1075,16 +1674,16 @@
      "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/"
     }
    ],
-   "updatedAt": "2026-12-26T21:53:24Z",
+   "updatedAt": "2026-12-28T10:18:00Z",
    "type": "Attack",
    "country": "Palestine",
    "place": "Al-Rimal, Gaza City",
-   "title": "Israel says it struck senior Hamas commander in Gaza City",
-   "summary": "Israel says it targeted a senior Hamas commander who led the group’s work in the West Bank. Israel’s Channel 12 reports that he was killed in the al-Rimal neighbourhood.",
+   "title": "Hamas confirms death of West Bank leader after Israeli strike",
+   "summary": "Israel said it targeted a senior Hamas commander who led the group’s work in the West Bank. Hamas says Shakib al-Awiwi, a member of its West Bank leadership, was killed.",
    "aggressor": "Israel",
    "target": "A senior Hamas commander, according to Israel",
    "casualtyNote": "AP reports one person killed in the evening strike. The same death is part of the total for the whole day in Gaza.",
-   "unclear": "Whether the person killed was the commander. The sources read have no comment from Hamas.",
+   "unclear": "The sources do not say directly that he died in this strike in al-Rimal.",
    "addedAt": "2026-12-26T20:53:30Z"
   },
   {
@@ -1430,57 +2029,6 @@
    "addedAt": "2026-12-26T12:53:18Z",
    "threat": "direct",
    "warnedBy": "Kataib Hezbollah"
-  },
-  {
-   "id": "2026-12-24-us-cuba",
-   "cat": "threat",
-   "date": "2026-12-26",
-   "countryId": "192",
-   "lat": 23.11,
-   "lng": -82.37,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-27",
-     "name": "AFP via Malay Mail",
-     "url": "https://www.malaymail.com/news/world/2026/12/27/us-moves-dozens-of-military-aircraft-near-cuba-amid-speculation-over-possible-operation/248591"
-    },
-    {
-     "date": "2026-12-27",
-     "name": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
-    },
-    {
-     "date": "2026-12-25",
-     "name": "Al Arabiya",
-     "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-"
-    },
-    {
-     "date": "2026-12-26",
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-26-2026"
-    },
-    {
-     "date": "2026-12-26",
-     "name": "Reuters and Anadolu via Dawn",
-     "url": "https://dawn.com/news/2053899/us-warship-spotted-off-cuba-flights-to-nearby-south-florida-rerouted-citing-special-operations"
-    }
-   ],
-   "updatedAt": "2026-12-27T06:53:30Z",
-   "type": "Build-up",
-   "country": "Cuba",
-   "place": "Havana",
-   "title": "US moves military aircraft near Cuba as Trump weighs action",
-   "summary": "At least 22 US tanker planes were moved to Florida in about a day, according to flight data reviewed by AFP on Saturday. President Trump said on 24 December that he would decide in the next couple of weeks on military action, and Cuba’s president warns of “hell on Earth” if the island is attacked.",
-   "aggressor": "United States",
-   "target": "Cuba",
-   "unclear": "The US military declines to say why the aircraft were moved. A US Navy ship has also been seen off Cuba’s coast, and the sources do not say why it was there. No decision to attack has been announced.",
-   "fromId": "840",
-   "fromLat": 38.9,
-   "fromLng": -77.04,
-   "addedAt": "2026-12-25T20:59:07Z",
-   "threat": "direct",
-   "warnedBy": "The US president"
   },
   {
    "id": "2026-12-18-congo-ebola",
@@ -2166,9 +2714,14 @@
    "countryId": "218",
    "lat": 0.92,
    "lng": -79.73,
-   "killed": 17,
+   "killed": 18,
    "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-27",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169077"
+    },
     {
      "date": "2026-12-26",
      "name": "Al Jazeera",
@@ -2180,14 +2733,14 @@
      "url": "https://riotimesonline.com/ecuador-el-nino-rain-toll-101-sngr-december-2026"
     }
    ],
-   "updatedAt": "2026-12-27T10:02:00Z",
+   "updatedAt": "2026-12-28T10:18:00Z",
    "type": "Landslide",
    "country": "Ecuador",
    "place": "Esmeraldas and Atacames",
-   "title": "Landslides kill at least 17 in Ecuador",
-   "summary": "Heavy rain linked to El Niño caused floods and landslides on the north-west coast from Thursday into Friday. Soldiers have been sent to help, and several roads are blocked.",
-   "casualtyNote": "At least 17 dead, according to Infrastructure Minister Roberto Luque. Ecuador’s risk agency lists 18 deaths for 25 December. It counts 108 deaths and 90 injured in the whole country since the El Niño rains began in late August.",
-   "unclear": "How many people are injured or missing. The source does not say on which of the two days people died.",
+   "title": "Floods and landslides kill at least 18 in Ecuador",
+   "summary": "Heavy rain linked to El Niño caused floods and landslides on the north-west coast over Christmas. An oil spill from the Esmeraldas refinery has also polluted two rivers.",
+   "casualtyNote": "At least 18 dead in Esmeraldas province, according to UN News. The authorities count 108 deaths and 90 injured in the whole country since the rains began in late August.",
+   "unclear": "How many people are injured or missing in Esmeraldas.",
    "addedAt": "2026-12-26T13:54:00Z"
   },
   {
@@ -4047,6 +4600,39 @@
    "casualtyNote": "From the mayor of Quinchía.",
    "unclear": "Who the gunmen were and why they attacked. The position on the map is approximate.",
    "addedAt": "2026-12-26T03:53:16Z"
+  },
+  {
+   "id": "2026-12-20-nipepe-church-attack",
+   "cat": "war",
+   "date": "2026-12-20",
+   "countryId": "508",
+   "lat": -14,
+   "lng": 37.9,
+   "killed": 34,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Club of Mozambique / AIM",
+     "url": "https://clubofmozambique.com/news/at-least-34-people-have-reportedly-been-found-beheaded-and-another-16-remain-missing-following-an-armed-raid-on-a-church-in-manlia-nipepe-district-in-the-northern-province-of-niassa/"
+    },
+    {
+     "date": "2026-12-27",
+     "name": "Latin Times",
+     "url": "https://www.latintimes.com/mozambique-chapel-raid-death-toll-dispute-603493"
+    }
+   ],
+   "updatedAt": "2026-12-28T10:18:00Z",
+   "type": "Attack",
+   "country": "Mozambique",
+   "place": "Manlia, Nipepe district, Niassa",
+   "title": "Attack on church in Mozambique reported to kill 34",
+   "summary": "Armed men raided a church in the north of the country and took about 50 people, according to the bishop of Pemba. At least 34 people were later reported found dead, and 16 are missing.",
+   "aggressor": "Insurgents, according to police. No group has been named.",
+   "target": "Worshippers at a church",
+   "casualtyNote": "The figure of 34 comes from the newspaper O País, quoted by the news agency AIM. An archbishop says 32. Police have confirmed the attack but not the death toll.",
+   "unclear": "The exact death toll, who was behind the attack and what happened to the missing. The position on the map is approximate.",
+   "addedAt": "2026-12-28T10:18:00Z"
   },
   {
    "id": "2026-12-20-myanmar-karenni",
