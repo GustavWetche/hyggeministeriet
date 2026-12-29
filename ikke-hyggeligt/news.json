@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-28T16:57:00Z",
+ "lastRun": "2026-12-29T05:46:00Z",
  "items": [
   {
    "id": "2026-12-28-zhytomyr-transport",
@@ -63,14 +63,81 @@
    "addedAt": "2026-12-28T10:18:00Z"
   },
   {
+   "id": "2026-12-28-vinnytsia-apartment",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 49.23,
+   "lng": 28.47,
+   "injured": 3,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Radio Svoboda (RFE/RL)",
+     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Vinnytsia area",
+   "title": "Three injured as drone hits apartment building near Vinnytsia",
+   "summary": "A Russian drone hit an apartment building in west-central Ukraine. A 15-year-old girl is among the three people taken to hospital.",
+   "aggressor": "Russia, according to the regional administration",
+   "target": "Apartment building",
+   "casualtyNote": "From the regional military administration.",
+   "unclear": "The exact place. The dot is placed at the city of Vinnytsia. The article has no Russian statement.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
+   "id": "2026-12-28-somalia-remittance-ban",
+   "cat": "politics",
+   "date": "2026-12-28",
+   "countryId": "706",
+   "lat": 2.04,
+   "lng": 45.34,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-28-2026/"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "allAfrica",
+     "url": "https://allafrica.com/stories/202612280118.html"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Sanctions",
+   "country": "Somalia",
+   "place": "Mogadishu",
+   "title": "Trump says he will ban money transfers to Somalia",
+   "summary": "The US president says he will sign an order that stops people in the US from sending money to Somalia. Money sent home from abroad is worth about 2 billion dollars a year, roughly a quarter of the economy.",
+   "unclear": "When the order will be signed. The 2 billion dollars covers transfers in total, not only from the US. The date is the day it was reported.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
    "id": "2026-12-28-smolensk-plant",
    "cat": "war",
    "date": "2026-12-28",
    "countryId": "643",
    "lat": 54.78,
    "lng": 32.05,
-   "certainty": "Likely",
+   "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Radio Svoboda (RFE/RL)",
+     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+    },
     {
      "date": "2026-12-28",
      "name": "Meduza",
@@ -82,17 +149,77 @@
      "url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
     }
    ],
-   "updatedAt": "2026-12-28T10:18:00Z",
+   "updatedAt": "2026-12-29T05:46:00Z",
    "type": "Attack",
    "country": "Russia",
    "place": "Smolensk region",
-   "title": "Drones damage industrial plant in Smolensk region",
-   "summary": "The regional governor says a drone attack damaged an industrial site. Monitoring channels and the outlet Astra say it was the Smolensk Aviation Plant.",
+   "title": "Ukraine confirms strike on aircraft plant in Smolensk",
+   "summary": "Ukraine’s General Staff says it hit the Smolensk Aviation Plant, which it says makes parts for cruise missiles. The regional governor says a drone attack damaged an industrial site.",
    "aggressor": "Ukraine",
-   "target": "Industrial plant",
+   "target": "Smolensk Aviation Plant, according to Ukraine",
    "casualtyNote": "No deaths or injuries were reported.",
-   "unclear": "Which plant was hit has not been officially confirmed. The articles have no Ukrainian statement. The dot is placed at the city of Smolensk.",
+   "unclear": "How much was damaged. The governor has not named the plant. The dot is placed at the city of Smolensk.",
    "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-shostka-shelter",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 51.86,
+   "lng": 33.47,
+   "killed": 3,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Telegraf",
+     "url": "https://war.telegraf.com.ua/ukr/war-in-ukraine/5961231-udar-bilya-ukrittya-u-shosttsi-zabrav-zhittya-3-lyudey-khronologiya-viyni-den-1770"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Radio Svoboda (RFE/RL)",
+     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Shostka, Sumy region",
+   "title": "Three killed as drones hit near shelter in Shostka",
+   "summary": "Russian drones hit civilian infrastructure in two places in the north-eastern city, one of them at the entrance to a shelter. A woman and two men who had come to work were killed.",
+   "aggressor": "Russia, according to the regional administration",
+   "target": "Civilian infrastructure",
+   "casualtyNote": "From the regional military administration, which first reported two dead. Others were injured, but no number is given.",
+   "unclear": "How many were injured. The articles have no Russian statement about this strike.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
+   "id": "2026-12-28-sanaa-palace-claim",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "887",
+   "lat": 15.35,
+   "lng": 44.2,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Airstrike",
+   "country": "Yemen",
+   "place": "Republican Palace, Sanaa",
+   "title": "Houthis say palace in Sanaa was bombed, coalition denies it",
+   "summary": "The Houthis say the Saudi-led coalition struck the Republican Palace in the capital. The coalition’s spokesman calls the claim misleading.",
+   "aggressor": "Saudi-led coalition, according to the Houthis",
+   "target": "Republican Palace",
+   "casualtyNote": "No casualties were reported.",
+   "unclear": "Whether there was a strike.",
+   "addedAt": "2026-12-29T05:46:00Z"
   },
   {
    "id": "2026-12-28-rostov-drones",
@@ -155,6 +282,32 @@
    "addedAt": "2026-12-28T10:18:00Z"
   },
   {
+   "id": "2026-12-28-leverkusen-building-collapse",
+   "cat": "incident",
+   "date": "2026-12-28",
+   "countryId": "276",
+   "lat": 51.045,
+   "lng": 7.03,
+   "killed": 2,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Collapse",
+   "country": "Germany",
+   "place": "Alkenrath, Leverkusen",
+   "title": "Apartment building collapse in Germany kills at least two",
+   "summary": "A four-storey building collapsed at 3:33 am on Monday. Three people were pulled out alive and taken to hospital, and several are missing.",
+   "casualtyNote": "At least two dead. The news agency DPA reported 10 missing. Three rescued people were taken to hospital, but the source does not describe their injuries.",
+   "unclear": "The cause. The state interior minister says there appears to have been an explosion, and reports differ on whether a technical fault has been ruled out.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
    "id": "2026-12-28-kyiv-197-drones",
    "cat": "war",
    "date": "2026-12-28",
@@ -192,31 +345,95 @@
    "addedAt": "2026-12-28T10:18:00Z"
   },
   {
+   "id": "2026-12-28-kumzar-tanker",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "512",
+   "lat": 26.34,
+   "lng": 56.58,
+   "injured": 1,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-as-yemen-strike-kills-18-1.500797774"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Ships",
+   "country": "Oman",
+   "place": "Strait of Hormuz, east of Kumzar",
+   "title": "Sailor injured as tanker is hit off Oman",
+   "summary": "An unknown projectile hit a tanker about 9 nautical miles east of Kumzar. The ship kept sailing under its own power.",
+   "aggressor": "Not established",
+   "target": "Tanker",
+   "casualtyNote": "One crew member injured, according to the British maritime agency UKMTO.",
+   "unclear": "Who fired. UKMTO reports that another tanker was hit north of Khasab the same day.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
    "id": "2026-12-28-khasab-tankers",
    "cat": "war",
    "date": "2026-12-28",
    "countryId": "512",
    "lat": 26.4,
    "lng": 56.25,
-   "certainty": "Claimed by one side",
+   "certainty": "Likely",
    "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    },
     {
      "date": "2026-12-28",
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774"
     }
    ],
-   "updatedAt": "2026-12-28T16:57:00Z",
+   "updatedAt": "2026-12-29T05:46:00Z",
    "type": "Ships",
    "country": "Oman",
    "place": "Strait of Hormuz, north of Khasab",
-   "title": "Iran says two tankers exploded in the Strait of Hormuz",
-   "summary": "The navy of Iran’s Revolutionary Guards says two oil tankers exploded north of Khasab in Oman.",
+   "title": "Tanker hit north of Khasab, Iran says two exploded",
+   "summary": "The British maritime agency UKMTO says a tanker was hit by unknown projectiles about 7 nautical miles north of Khasab on Monday. Iran’s Revolutionary Guards say two oil tankers exploded in the area.",
    "aggressor": "Not established",
-   "target": "Two oil tankers",
+   "target": "Oil tankers",
    "casualtyNote": "The source gives no casualty figures.",
-   "unclear": "What caused the explosions, and which ships they were. The date is the day it was reported, and the position on the map is approximate.",
+   "unclear": "Who or what hit the ship, and whether UKMTO and Iran are describing the same ships. The position on the map is approximate.",
    "addedAt": "2026-12-28T16:57:00Z"
+  },
+  {
+   "id": "2026-12-28-hormuz-sea-drone",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "364",
+   "lat": 26.6,
+   "lng": 56.4,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Sea drone",
+   "country": "Iran",
+   "place": "Strait of Hormuz",
+   "title": "US says it destroyed Iranian sea drone",
+   "summary": "The US military says it destroyed an unmanned Iranian boat that it suspected of trying to lay mines. It says the Revolutionary Guards launched it from Iran’s central coast.",
+   "aggressor": "United States",
+   "target": "Iranian sea drone",
+   "unclear": "The exact place, so the position on the map is approximate. The article has no Iranian comment on this.",
+   "addedAt": "2026-12-29T05:46:00Z"
   },
   {
    "id": "2026-12-28-havana-us-strike",
@@ -320,6 +537,89 @@
    "addedAt": "2026-12-28T16:57:00Z"
   },
   {
+   "id": "2026-12-28-beirut-dahiyeh-explosions",
+   "cat": "incident",
+   "date": "2026-12-28",
+   "countryId": "422",
+   "lat": 33.85,
+   "lng": 35.51,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-28-2026"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-as-yemen-strike-kills-18-1.500797774"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Explosions",
+   "country": "Lebanon",
+   "place": "Southern suburbs of Beirut",
+   "title": "Three explosions in southern Beirut, cause disputed",
+   "summary": "Two Lebanese security sources told Reuters that Israel had struck the area overnight. Israel denies it, and a Hezbollah politician says a fire in a shoe factory caused the blasts.",
+   "aggressor": "Not established",
+   "casualtyNote": "A Hezbollah member of parliament says nobody was injured.",
+   "unclear": "What caused the explosions.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
+   "id": "2026-12-28-barvinkove-cars",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 48.91,
+   "lng": 37.02,
+   "killed": 4,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Radio Svoboda (RFE/RL)",
+     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Barvinkove, Kharkiv region",
+   "title": "Four killed in cars in Barvinkove",
+   "summary": "A Russian strike at about 10:30 am hit two cars and killed three men and a woman. Homes and an apartment building were damaged.",
+   "aggressor": "Russia, according to Ukrainian prosecutors",
+   "target": "Two cars",
+   "casualtyNote": "From the Kharkiv regional prosecutors.",
+   "unclear": "The article has no Russian statement about this strike.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
+   "id": "2026-12-28-bangkok-senators-suspended",
+   "cat": "politics",
+   "date": "2026-12-28",
+   "countryId": "764",
+   "lat": 13.75,
+   "lng": 100.5,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Court",
+   "country": "Thailand",
+   "place": "Bangkok",
+   "title": "Thailand’s Supreme Court suspends 25 senators",
+   "summary": "The Election Commission accuses 77 people, including the 25 senators, of buying and rigging votes in the 2024 Senate election. The senators cannot vote or attend sessions until there is a verdict.",
+   "unclear": "The accusations have not been tried. Investigators have alleged links to the ruling Bhumjaithai Party. Prime Minister Anutin Charnvirakul denies any involvement.",
+   "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
    "id": "2026-12-27-queensland-cyclone-warning",
    "cat": "threat",
    "date": "2026-12-28",
@@ -358,6 +658,119 @@
    "warnedBy": "Australia’s Bureau of Meteorology"
   },
   {
+   "id": "2026-12-27-benapole-hasina-arrest-warning",
+   "cat": "politics",
+   "date": "2026-12-28",
+   "countryId": "050",
+   "lat": 23.04,
+   "lng": 88.9,
+   "injured": 17,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "The Tribune (India)",
+     "url": "https://www.tribuneindia.com/liveblog/hasinareturn/sheikh-hasinas-return-to-bangladesh-live-updates-arrives-in-kolkata-heads-to-border"
+    },
+    {
+     "date": "2026-12-27",
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Border",
+   "country": "Bangladesh",
+   "place": "Benapole border crossing, Jessore district",
+   "title": "Hasina says Bangladesh refused to let her in",
+   "summary": "Former prime minister Sheikh Hasina says the gates were locked when she tried to cross from India on Monday, and that she will try again. Bangladesh’s chief prosecutor had said she would be arrested. She was sentenced to death in absentia last year.",
+   "casualtyNote": "17 people were injured in clashes near Benapole overnight, according to The Tribune.",
+   "unclear": "When she will try again. The article has no official Bangladeshi statement about the locked gates. Hasina rejects the charges against her.",
+   "addedAt": "2026-12-27T08:53:30Z"
+  },
+  {
+   "id": "2026-12-26-ukraine-new-year-attack-warning",
+   "cat": "threat",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 49,
+   "lng": 31.4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Radio Svoboda (RFE/RL)",
+     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+    },
+    {
+     "date": "2026-12-26",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Warning",
+   "country": "Ukraine",
+   "place": "Ukraine",
+   "title": "Zelensky warns of massive Russian attack before New Year",
+   "summary": "Ukraine’s president says Russia is preparing a new strike with about 70 missiles against energy, water and transport. Ukraine’s air force warns that it could come within 48 hours. The next two-day truce is planned from New Year’s Eve.",
+   "aggressor": "Russia, according to Ukraine’s president",
+   "target": "Ukraine",
+   "unclear": "This is an intelligence assessment, not an event. The sources do not say what the intelligence is based on.",
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "addedAt": "2026-12-27T03:53:30Z",
+   "threat": "direct",
+   "warnedBy": "Ukraine’s president and air force"
+  },
+  {
+   "id": "2026-12-25-us-iran-warning",
+   "cat": "threat",
+   "date": "2026-12-28",
+   "countryId": "364",
+   "lat": 35.69,
+   "lng": 51.39,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-as-yemen-strike-kills-18-1.500797774"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Statement",
+   "country": "Iran",
+   "place": "Tehran",
+   "title": "Trump warns Iran again",
+   "summary": "President Trump claims “total control” of the Strait of Hormuz and says Iran is in its “final period”. Iran says it will not negotiate unless the US lifts its sanctions and blockade.",
+   "aggressor": "United States",
+   "target": "Iran",
+   "unclear": "Whether there will be talks. Iran says it received a US message about direct talks about three weeks ago.",
+   "fromId": "840",
+   "fromLat": 38.9,
+   "fromLng": -77.04,
+   "addedAt": "2026-12-25T21:53:47Z",
+   "threat": "direct",
+   "warnedBy": "The US president"
+  },
+  {
    "id": "2026-12-24-us-cuba",
    "cat": "threat",
    "date": "2026-12-28",
@@ -366,6 +779,16 @@
    "lng": -82.37,
    "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/cuba-says-wont-be-intimidated-talks-us-after-strike"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026"
+    },
     {
      "date": "2026-12-28",
      "name": "Transcript, The Singju Post",
@@ -387,15 +810,15 @@
      "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
     }
    ],
-   "updatedAt": "2026-12-28T16:57:00Z",
+   "updatedAt": "2026-12-29T05:46:00Z",
    "type": "Statement",
    "country": "Cuba",
    "place": "Havana",
    "title": "Trump on Cuba after strike: “We’re not finished”",
-   "summary": "President Trump says “phase 1 is not the end” and that the US will act again if short talks with Cuba do not satisfy it. He has also threatened a much more powerful attack if Cuba retaliates.",
+   "summary": "President Trump says “phase 1 is not the end” and that the US “may go all the way”. He threatens a much more powerful attack if Cuba retaliates. Cuba denies that there are any talks with the US.",
    "aggressor": "United States",
    "target": "Cuba",
-   "unclear": "Whether there will be more strikes. US officials told CBS that none were planned. Cuba’s president says his country will defend itself against any aggression.",
+   "unclear": "Whether there will be more strikes. Trump told the Wall Street Journal that none were planned, but that this could change. Cuba’s president says his country will never attack the US but will defend itself.",
    "fromId": "840",
    "fromLat": 38.9,
    "fromLng": -77.04,
@@ -715,10 +1138,15 @@
    "countryId": "804",
    "lat": 49.07,
    "lng": 33.42,
-   "killed": 1,
+   "killed": 3,
    "injured": 29,
    "certainty": "Likely",
    "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Radio Svoboda (RFE/RL)",
+     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
+    },
     {
      "date": "2026-12-27",
      "name": "The Spokesman-Review",
@@ -730,15 +1158,15 @@
      "url": "https://english.nv.ua/nation/russian-jet-drones-strike-kyiv-s-obolonskyi-district-50671322.html"
     }
    ],
-   "updatedAt": "2026-12-28T10:18:00Z",
+   "updatedAt": "2026-12-29T05:46:00Z",
    "type": "Attack",
    "country": "Ukraine",
    "place": "Kremenchuk",
-   "title": "Drone attack on Kremenchuk kills one and injures 29",
-   "summary": "A drone attack on the city in central Ukraine badly damaged at least one apartment block on Sunday.",
+   "title": "Drone attack on Kremenchuk kills three and injures 29",
+   "summary": "A drone destroyed the two top floors of a five-storey apartment block in central Ukraine on Sunday. One person died in hospital and one was found under the rubble afterwards.",
    "aggressor": "Russia",
    "target": "Apartment block",
-   "casualtyNote": "From the regional governor. An earlier report said 26 injured.",
+   "casualtyNote": "Deaths from the regional governor on Monday. The number of injured is from Sunday.",
    "unclear": "The exact time. The articles have no Russian statement.",
    "addedAt": "2026-12-28T10:18:00Z"
   },
@@ -954,7 +1382,7 @@
     {
      "date": "2026-12-28",
      "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774"
+     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-as-yemen-strike-kills-18-1.500797774"
     },
     {
      "date": "2026-12-27",
@@ -962,16 +1390,49 @@
      "url": "https://www.newarab.com/news/eighteen-killed-saudi-strike-yemen"
     }
    ],
-   "updatedAt": "2026-12-28T16:57:00Z",
+   "updatedAt": "2026-12-29T05:46:00Z",
    "type": "Attack",
    "country": "Palestine",
    "place": "Gaza, including east of Deir al-Balah",
    "title": "Israeli fire reported to kill four in Gaza",
    "summary": "Israeli strikes and gunfire killed four people, one of them an 11-year-old girl east of Deir al-Balah, according to Gaza’s Civil Defence.",
    "aggressor": "Israel",
-   "casualtyNote": "From the Civil Defence, which operates under Hamas authority.",
+   "casualtyNote": "From the Civil Defence, which operates under Hamas authority. Gaza’s health ministry, also under Hamas, said on Monday that the total since the war began has reached 75,000.",
    "unclear": "What Israel was aiming at. The articles have no Israeli comment on these deaths. The dot is placed at Deir al-Balah.",
    "addedAt": "2026-12-28T16:57:00Z"
+  },
+  {
+   "id": "2026-12-27-french-camp-temple-shooting",
+   "cat": "incident",
+   "date": "2026-12-27",
+   "countryId": "840",
+   "lat": 37.88,
+   "lng": -121.28,
+   "killed": 1,
+   "injured": 5,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "CBS News Sacramento",
+     "url": "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california"
+    }
+   ],
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Shooting",
+   "country": "United States",
+   "place": "French Camp, California",
+   "title": "One killed and five injured in shooting at Sikh temple in California",
+   "summary": "Six men were shot at the temple just after 5 pm on Sunday, and one of them has died. The sheriff’s office says nothing points to an anti-religious motive.",
+   "aggressor": "Not established",
+   "casualtyNote": "From the San Joaquin County Sheriff’s Office. Earlier reports said six injured and nobody dead.",
+   "unclear": "Who did it and why. A person who was detained has been released. Investigators are looking at a dispute at the same place earlier that day.",
+   "addedAt": "2026-12-29T05:46:00Z"
   },
   {
    "id": "2026-12-27-erbil-camp-drone",
@@ -1029,28 +1490,32 @@
    "addedAt": "2026-12-27T10:02:00Z"
   },
   {
-   "id": "2026-12-27-benapole-hasina-arrest-warning",
-   "cat": "politics",
+   "id": "2026-12-27-bukkuyum-village-attack",
+   "cat": "war",
    "date": "2026-12-27",
-   "countryId": "050",
-   "lat": 23.04,
-   "lng": 88.9,
-   "certainty": "Confirmed",
+   "countryId": "566",
+   "lat": 12.13,
+   "lng": 5.47,
+   "killed": 18,
+   "certainty": "Likely",
    "sources": [
     {
-     "date": "2026-12-27",
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+     "date": "2026-12-28",
+     "name": "CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say/"
     }
    ],
-   "updatedAt": "2026-12-27T08:53:30Z",
-   "type": "Government",
-   "country": "Bangladesh",
-   "place": "Benapole border crossing, Jessore district",
-   "title": "Bangladesh says Hasina will be arrested if she returns",
-   "summary": "The chief prosecutor says former prime minister Sheikh Hasina will be arrested immediately and sent to Dhaka if she enters the country. Her party says she will try to cross from India on Monday. She was sentenced to death in absentia last year.",
-   "unclear": "Whether she will try to cross. Hasina rejects the charges against her and says she is determined to return.",
-   "addedAt": "2026-12-27T08:53:30Z"
+   "updatedAt": "2026-12-29T05:46:00Z",
+   "type": "Attack",
+   "country": "Nigeria",
+   "place": "Tungar Sakke, Bukkuyum area, Zamfara",
+   "title": "Gunmen kill at least 18 in village in north-west Nigeria",
+   "summary": "Gunmen attacked the village for about five hours on Sunday and burned houses, until soldiers arrived. They had first been driven back from a nearby community.",
+   "aggressor": "Unidentified gunmen, according to residents",
+   "target": "Civilians",
+   "casualtyNote": "At least 18 dead, according to a local lawmaker and residents. Several were injured, most of them women.",
+   "unclear": "Who the gunmen were. Police, the army and state officials had not commented. The position on the map is approximate.",
+   "addedAt": "2026-12-29T05:46:00Z"
   },
   {
    "id": "2026-12-27-bekaa-nabi-sheet-strike",
@@ -1167,9 +1632,15 @@
    "countryId": "120",
    "lat": 3.86,
    "lng": 11.5,
-   "killed": 9,
+   "killed": 21,
+   "injured": 31,
    "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "allAfrica",
+     "url": "https://allafrica.com/stories/202612280118.html"
+    },
     {
      "date": "2026-12-27",
      "name": "Gulf News / AFP",
@@ -1186,13 +1657,13 @@
      "url": "https://www.kbc.co.ke/people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert/"
     }
    ],
-   "updatedAt": "2026-12-27T09:53:30Z",
+   "updatedAt": "2026-12-29T05:46:00Z",
    "type": "Crush",
    "country": "Cameroon",
    "place": "Ngoa-Ekellé military stadium, Yaoundé",
-   "title": "Crowd crush before concert kills at least nine in Cameroon",
-   "summary": "Thousands of people were trying to enter a stadium in the capital on Saturday evening for a concert when a crush began at the entrance. State television says nine young women died.",
-   "casualtyNote": "Nine bodies, according to a doctor at Yaoundé Central Hospital quoted by state broadcaster CRTV. RFI counts at least eight dead and several injured, from a defence ministry source. The government has confirmed the crush but not the number of deaths.",
+   "title": "Crowd crush before concert kills at least 21 in Cameroon",
+   "summary": "Thousands of people were trying to enter a stadium in the capital on Saturday evening for a concert when a crush began at the entrance. More people came than the 15,000 expected, according to reports.",
+   "casualtyNote": "At least 21 dead and 31 injured, according to allAfrica’s press review on 28 December. State television first reported nine dead.",
    "unclear": "The final death toll and what caused the crush. Some fans say the gates opened late and the stadium was too small.",
    "addedAt": "2026-12-27T09:53:30Z"
   },
@@ -1224,37 +1695,6 @@
    "casualtyNote": "Ukrainian Railways says no railway workers or passengers were hurt.",
    "unclear": "Which substations and bridges were hit. The dot is placed in the middle of Ukraine and does not show a location.",
    "addedAt": "2026-12-27T02:54:00Z"
-  },
-  {
-   "id": "2026-12-26-ukraine-new-year-attack-warning",
-   "cat": "threat",
-   "date": "2026-12-26",
-   "countryId": "804",
-   "lat": 49,
-   "lng": 31.4,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-26",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
-    }
-   ],
-   "updatedAt": "2026-12-27T03:53:30Z",
-   "type": "Warning",
-   "country": "Ukraine",
-   "place": "Ukraine",
-   "title": "Zelensky warns of massive Russian attack before New Year",
-   "summary": "Ukraine’s president says intelligence shows that Russia is preparing new strikes, and that a massive one could come a few days before New Year. The next two-day truce is planned for New Year’s Eve.",
-   "aggressor": "Russia, according to Ukraine’s president",
-   "target": "Ukraine",
-   "unclear": "This is an intelligence assessment, not an event. The source does not say what the intelligence is based on. Russia’s defence ministry says only that its military operation continues after the Christmas truce.",
-   "fromId": "643",
-   "fromLat": 55.75,
-   "fromLng": 37.62,
-   "addedAt": "2026-12-27T03:53:30Z",
-   "threat": "direct",
-   "warnedBy": "Ukraine’s president"
   },
   {
    "id": "2026-12-26-ternopil-vinnytsia-drones",
@@ -2316,36 +2756,6 @@
    "casualtyNote": "From the army’s spokesperson: four crew members, seven security officers and four civilians. Two local officials also told AFP that 15 were killed.",
    "unclear": "The cause. Local officials call it an accident and say the helicopter was not shot down. The army says it will investigate. Reports differ on whether it exploded in the air or crashed on take-off, and on the exact place. The position on the map is approximate.",
    "addedAt": "2026-12-26T14:53:03Z"
-  },
-  {
-   "id": "2026-12-25-us-iran-warning",
-   "cat": "threat",
-   "date": "2026-12-25",
-   "countryId": "364",
-   "lat": 35.69,
-   "lng": 51.39,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-25",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-    }
-   ],
-   "updatedAt": "2026-12-25T21:53:47Z",
-   "type": "Statement",
-   "country": "Iran",
-   "place": "Tehran",
-   "title": "Trump warns Iran again",
-   "summary": "He says Iran’s leaders “won’t be around very long” if they do not comply. A Guards commander promises a “crushing and swift response” to any attack.",
-   "aggressor": "United States",
-   "target": "Iran",
-   "fromId": "840",
-   "fromLat": 38.9,
-   "fromLng": -77.04,
-   "addedAt": "2026-12-25T21:53:47Z",
-   "threat": "direct",
-   "warnedBy": "The US president"
   },
   {
    "id": "2026-12-25-tavriiske-car",
@@ -3807,8 +4217,13 @@
    "lng": 25.85,
    "killed": 0,
    "injured": 0,
-   "certainty": "Likely",
+   "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says"
+    },
     {
      "date": "2026-12-25",
      "name": "Euronews",
@@ -3835,17 +4250,17 @@
      "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
     }
    ],
-   "updatedAt": "2026-12-25T20:59:07Z",
+   "updatedAt": "2026-12-29T05:46:00Z",
    "type": "Airspace",
    "country": "Finland",
    "place": "Pihtipudas",
-   "title": "Finnish fighter jet shot down an unmanned object",
-   "summary": "The object crossed Finland’s eastern border and was shot down near Pihtipudas after about 35 minutes. President Stubb says it was highly likely a Russian KH-101 cruise missile carrying explosives, and Finland has summoned Russia's ambassador.",
+   "title": "Finland shot down Russian missile, Putin blames malfunction",
+   "summary": "A Russian KH-101 cruise missile crossed Finland’s eastern border and was shot down after about 35 minutes. Finland’s president says Putin told him on Monday that a technical malfunction was to blame.",
    "role": "Third country, not a party to the war",
-   "aggressor": "Russia, highly likely according to Finland’s president",
+   "aggressor": "Russia, according to Finland. Putin calls it a technical malfunction, Finland’s president says",
    "target": "Finnish airspace",
    "casualtyNote": "No injuries, according to Al Jazeera and The Moscow Times.",
-   "unclear": "The investigation is ongoing. Stubb sees no reason so far to believe it was aimed at Finland. Finnish authorities say Russian air traffic controllers warned them that an object was approaching. The Kremlin says it will wait for an investigation before commenting.",
+   "unclear": "Where the missile was meant to go. Finland is still investigating. Putin’s explanation is known from the Finnish president’s office, and the article has no separate Kremlin statement.",
    "fromId": "643",
    "fromLat": 55.75,
    "fromLng": 37.62,
