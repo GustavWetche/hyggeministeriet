@@ -1,32 +1,490 @@
 {
- "lastRun": "2026-12-29T05:46:00Z",
+ "lastRun": "2026-12-30T05:47:00Z",
  "items": [
+  {
+   "id": "2026-12-30-sevastopol-drones",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "804",
+   "lat": 44.6,
+   "lng": 33.52,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "AFP via Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Sevastopol, Crimea (occupied by Russia)",
+   "title": "Drone attack reported on Sevastopol",
+   "summary": "The Moscow-installed governor says air defences stopped 15 Ukrainian drones. A house caught fire near Streletska Bay and debris hit the roof of a building.",
+   "aggressor": "Ukraine, according to the Moscow-installed governor",
+   "casualtyNote": "The article gives no casualty figures.",
+   "unclear": "What the drones were aimed at. The article has no Ukrainian statement about the attack.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-30-kyiv-ballistic-missiles",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "804",
+   "lat": 50.45,
+   "lng": 30.6,
+   "killed": 1,
+   "injured": 4,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "The Kyiv Independent via Bytes Europe",
+     "url": "https://www.byteseu.com/2615408/"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "AFP via Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kyiv and surrounding area",
+   "title": "Missiles hit Kyiv hours before New Year truce",
+   "summary": "Russia attacked the capital with ballistic missiles from about 12:15 am on Wednesday and hit a social services building. One person was killed and one injured just outside the city.",
+   "aggressor": "Russia, according to Ukrainian authorities",
+   "target": "The capital, including a social services building",
+   "casualtyNote": "Three injured in Kyiv, and one killed and one injured outside the city, according to local authorities. The figures are early and may change.",
+   "unclear": "Sources differ on whether the death was in Brovary or Boryspil. The articles have no Russian statement about this attack. The truce is due to start at 11:01 pm local time on Wednesday.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-30-kryvyi-rih-miners",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "804",
+   "lat": 47.91,
+   "lng": 33.39,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "AFP via Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "The Kyiv Independent via Bytes Europe",
+     "url": "https://www.byteseu.com/2615408/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kryvyi Rih",
+   "title": "223 miners trapped underground after strike cuts power",
+   "summary": "A Russian strike on the energy system left the whole city without electricity and 223 miners stuck underground. Rescue workers have begun bringing them up.",
+   "aggressor": "Russia, according to the city’s military administration",
+   "target": "The power supply",
+   "casualtyNote": "No injuries among the miners are reported.",
+   "unclear": "How many miners are still underground. The articles have no Russian statement about this strike.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-30-kharkiv-blackout",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "804",
+   "lat": 49.99,
+   "lng": 36.23,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "AFP via Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "The Kyiv Independent via Bytes Europe",
+     "url": "https://www.byteseu.com/2615408/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Blackout",
+   "country": "Ukraine",
+   "place": "Kharkiv and other regions",
+   "title": "Kharkiv and other parts of Ukraine lose all power",
+   "summary": "Kharkiv’s city council says the city and the region around it have no electricity after strikes on nearby infrastructure. A failure in the national grid at 2:55 am also cut power in many other areas, including the Kirovohrad and Odesa regions.",
+   "aggressor": "Russia, according to Kharkiv’s city council",
+   "target": "The power supply",
+   "casualtyNote": "The articles give no casualty figures for the blackout.",
+   "unclear": "How many people are affected and when power will return. The source does not say what caused the grid failure.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-30-jazan-tanker",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "682",
+   "lat": 17.1,
+   "lng": 42.4,
+   "killed": 0,
+   "injured": 0,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Ships",
+   "country": "Saudi Arabia",
+   "place": "Jazan refinery",
+   "title": "Tanker hit at Saudi refinery port",
+   "summary": "An unknown projectile hit a tanker at the Jazan refinery early on Wednesday, according to the British maritime agency UKMTO. Saudi Arabia had warned people in the province of possible danger.",
+   "aggressor": "Not established",
+   "target": "A tanker",
+   "casualtyNote": "The crew is safe, according to UKMTO.",
+   "unclear": "Who fired. The Houthis had warned ships to stay away from Saudi ports hours earlier. The position on the map is approximate.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-30-hormuz-tanker",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "364",
+   "lat": 26.5,
+   "lng": 56.5,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Ships",
+   "country": "Iran",
+   "place": "Strait of Hormuz",
+   "title": "More tankers reported hit in the Strait of Hormuz",
+   "summary": "A tanker was hit by an unknown projectile, according to a UKMTO alert reported by Gulf News. Iran’s navy says an oil tanker hit a naval mine and caught fire in the eastern part of the strait.",
+   "aggressor": "Not established",
+   "target": "Tankers",
+   "casualtyNote": "The crew of the ship hit by a projectile is safe, according to UKMTO. No figures are given for the other ship.",
+   "unclear": "Whether these are two different ships. Al Jazeera places a UKMTO report of a tanker hit the same night at Jazan in Saudi Arabia, so the location is uncertain. The position on the map is approximate.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-zaporizhzhia-morning",
+   "cat": "war",
+   "date": "2026-12-29",
+   "countryId": "804",
+   "lat": 47.84,
+   "lng": 35.14,
+   "killed": 3,
+   "injured": 10,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Zaporizhzhia",
+   "title": "Three more killed in Zaporizhzhia",
+   "summary": "A woman died in the rubble of a house and two men were killed at a business in an attack with drones and rockets on Tuesday morning. Another strike destroyed two floors of a dormitory.",
+   "aggressor": "Russia, according to Ukrainian police",
+   "target": "A house, a business and a dormitory",
+   "casualtyNote": "Police report three dead and eight injured. The regional administration reports two more injured at the dormitory.",
+   "unclear": "One person may have been trapped in the dormitory. The article has no Russian statement about these strikes.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-un-cuba-meeting",
+   "cat": "politics",
+   "date": "2026-12-29",
+   "countryId": "840",
+   "lat": 40.749,
+   "lng": -73.968,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Diplomacy",
+   "country": "United States",
+   "place": "UN headquarters, New York",
+   "title": "UN Security Council holds emergency meeting on Cuba",
+   "summary": "China, Russia and Cuba asked for the meeting after the US strike on Havana. The UN secretary-general calls the attack a violation of international law, and France and Britain do not support it.",
+   "unclear": "Whether the Council will adopt anything. Democrats in the US House plan a vote next week to stop military action against Cuba.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-taiz-coalition-strikes",
+   "cat": "war",
+   "date": "2026-12-29",
+   "countryId": "887",
+   "lat": 13.52,
+   "lng": 43.98,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Airstrike",
+   "country": "Yemen",
+   "place": "Near Taiz and other Houthi-held areas",
+   "title": "Saudi-led coalition says it bombed Houthi weapons workshops",
+   "summary": "The coalition says Saudi jets destroyed workshops for missile and drone parts and factories making chemical materials. It also reports airstrikes on Houthi positions around the city of Taiz.",
+   "aggressor": "The Saudi-led coalition",
+   "target": "Houthi weapons production and positions, according to the coalition",
+   "casualtyNote": "The articles give no casualty figures.",
+   "unclear": "Where the workshops were. The dot is placed at Taiz.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-spain-feijoo",
+   "cat": "politics",
+   "date": "2026-12-29",
+   "countryId": "724",
+   "lat": 40.42,
+   "lng": -3.7,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Government",
+   "country": "Spain",
+   "place": "Madrid",
+   "title": "Spain’s king asks Feijóo to form a government",
+   "summary": "Conservative leader Alberto Núñez Feijóo’s party PP won 132 of 350 seats in November and needs votes from Vox, which has 52. Vox’s leader says it will support him in the vote.",
+   "unclear": "When parliament will vote, and whether Vox will join the government. PP hopes for a vote in the week of 11 January.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-saudi-energy-houthi-claims",
+   "cat": "war",
+   "date": "2026-12-29",
+   "countryId": "682",
+   "lat": 17.49,
+   "lng": 44.13,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Saudi Arabia",
+   "place": "Najran, Jazan, Yanbu and Abha",
+   "title": "Houthis claim attacks on Saudi energy sites and airport",
+   "summary": "The Houthis say they hit energy storage sites in Najran and Jazan, an oil pumping station near Yanbu and Abha airport. They call it revenge for attacks on oil facilities in Yemen.",
+   "aggressor": "The Houthis, by their own account",
+   "target": "Energy sites and an airport",
+   "casualtyNote": "The article gives no casualty figures.",
+   "unclear": "Whether any site was hit. Saudi authorities had not confirmed the claims. The date is when they were made, and the dot is placed at Najran.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-prisoner-exchange-agreed",
+   "cat": "good",
+   "date": "2026-12-29",
+   "countryId": "112",
+   "lat": 53.9,
+   "lng": 27.57,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-on-news-years-eve"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Prisoners",
+   "country": "Belarus",
+   "place": "Belarus",
+   "title": "1,400 prisoners of war to go home for New Year",
+   "summary": "Russia and Ukraine are due to exchange 1,400 prisoners on 30 and 31 December. It is the last part of a swap of about 3,400 people, the largest in nearly five years of war.",
+   "unclear": "The exchange is announced but not yet confirmed as carried out. Russia’s chief negotiator announced the dates, and President Trump says the prisoners will be released in Belarus. The dot is placed at Minsk because the exact place is not given.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-north-korea-crypto-theft",
+   "cat": "incident",
+   "date": "2026-12-29",
+   "countryId": "410",
+   "lat": 37.57,
+   "lng": 126.98,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Cyber",
+   "country": "South Korea",
+   "place": "Seoul",
+   "title": "North Korea stole record sum in cryptocurrency, Seoul says",
+   "summary": "South Korea’s intelligence service says North Korea took about 7 billion dollars in virtual assets from foreign companies this year, the most ever recorded. It expects the hacking to continue.",
+   "aggressor": "North Korea, according to South Korea’s intelligence service",
+   "target": "Cryptocurrency companies outside South Korea",
+   "unclear": "This is an intelligence assessment that covers the whole year. The date is when it was reported, and the dot is placed in Seoul, where it comes from. The FBI also blames North Korea for a theft from the exchange Binance in October. The article has no North Korean reply.",
+   "fromId": "408",
+   "fromLat": 39.03,
+   "fromLng": 125.75,
+   "addedAt": "2026-12-30T05:47:00Z",
+   "threat": "direct"
+  },
+  {
+   "id": "2026-12-29-kyiv-169-drones",
+   "cat": "war",
+   "date": "2026-12-29",
+   "countryId": "804",
+   "lat": 50.45,
+   "lng": 30.52,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kyiv and other regions",
+   "title": "169 drones launched at Ukraine, most of them jet-powered",
+   "summary": "Ukraine’s air force says it stopped 130 of 169 drones overnight, and that 23 places were hit. Explosions were heard in Kyiv.",
+   "aggressor": "Russia, according to Ukraine’s air force",
+   "casualtyNote": "The article gives no total for the overnight attack. Deaths in Zaporizhzhia are recorded separately.",
+   "unclear": "The figures are from 7:30 am, while the attack was still going on. The article has no Russian statement about it.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-26-ukraine-new-year-attack-warning",
+   "cat": "threat",
+   "date": "2026-12-29",
+   "countryId": "804",
+   "lat": 49,
+   "lng": 31.4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "The Kyiv Independent via Bytes Europe",
+     "url": "https://www.byteseu.com/2615408/"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "AFP via Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Radio Svoboda (RFE/RL)",
+     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+    },
+    {
+     "date": "2026-12-26",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Warning",
+   "country": "Ukraine",
+   "place": "Ukraine",
+   "title": "Zelensky’s warning of a pre-New Year attack is followed by strikes",
+   "summary": "Ukraine’s president had warned of a strike with about 70 missiles on energy, water and transport. Missiles and drones hit Kyiv and other cities early on Wednesday, and he said the hours until the truce could be “very difficult”.",
+   "aggressor": "Russia, according to Ukraine’s president",
+   "target": "Ukraine",
+   "unclear": "Whether this was the attack he warned about, or if more will follow. The warning was an intelligence assessment, not an event. The two-day truce is due to start at 11:01 pm local time on 30 December.",
+   "fromId": "643",
+   "fromLat": 55.75,
+   "fromLng": 37.62,
+   "addedAt": "2026-12-27T03:53:30Z",
+   "threat": "direct",
+   "warnedBy": "Ukraine’s president and air force"
+  },
   {
    "id": "2026-12-28-zhytomyr-transport",
    "cat": "war",
    "date": "2026-12-28",
    "countryId": "804",
-   "lat": 50.25,
-   "lng": 28.66,
+   "lat": 50.95,
+   "lng": 28.64,
    "killed": 1,
+   "injured": 1,
    "certainty": "Likely",
    "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
+    },
     {
      "date": "2026-12-28",
      "name": "AP via KRMG",
      "url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
     }
    ],
-   "updatedAt": "2026-12-28T10:18:00Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Attack",
    "country": "Ukraine",
-   "place": "Zhytomyr region",
-   "title": "One killed in attack on transport site in Zhytomyr region",
-   "summary": "A Russian attack on transport infrastructure killed one person, the regional administration says.",
+   "place": "Korosten, Zhytomyr region",
+   "title": "Railway worker killed in attack in Korosten",
+   "summary": "A Russian attack killed a worker on a railway firefighting train and injured a colleague.",
    "aggressor": "Russia",
-   "target": "Transport infrastructure",
-   "casualtyNote": "From the regional administration.",
-   "unclear": "Where in the region it happened, and what was hit. The article has no Russian statement about this attack. The dot is placed at the city of Zhytomyr.",
+   "target": "Railway",
+   "casualtyNote": "From the regional administration and the broadcaster Suspilne.",
+   "unclear": "The articles have no Russian statement about this attack.",
    "addedAt": "2026-12-28T10:18:00Z"
   },
   {
@@ -89,6 +547,60 @@
    "casualtyNote": "From the regional military administration.",
    "unclear": "The exact place. The dot is placed at the city of Vinnytsia. The article has no Russian statement.",
    "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
+   "id": "2026-12-28-us-east-storm",
+   "cat": "disaster",
+   "date": "2026-12-28",
+   "countryId": "840",
+   "lat": 37.5,
+   "lng": -78.5,
+   "killed": 3,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Storm",
+   "country": "United States",
+   "place": "Virginia and the East Coast",
+   "title": "Storm kills three on US East Coast",
+   "summary": "Falling trees killed two people in Virginia and one near New York on Monday. More than 700,000 homes and businesses lost power, and heavy snow trapped drivers for hours.",
+   "casualtyNote": "At least three dead.",
+   "unclear": "The dot is placed in the middle of Virginia because the exact place is not given.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-28-synelnykove-motorcycle",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 48.32,
+   "lng": 35.52,
+   "killed": 2,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Synelnykove district, Dnipropetrovsk region",
+   "title": "Two killed as drone hits motorcycle",
+   "summary": "A Russian drone hit a motorcycle in the Synelnykove district in central-eastern Ukraine and killed two people.",
+   "aggressor": "Russia, according to Ukrainian authorities",
+   "target": "A motorcycle",
+   "casualtyNote": "From a count by the broadcaster Suspilne.",
+   "unclear": "Where in the district it happened. The article counts deaths in the 24 hours up to Monday evening. It has no Russian statement about this strike.",
+   "addedAt": "2026-12-30T05:47:00Z"
   },
   {
    "id": "2026-12-28-somalia-remittance-ban",
@@ -169,8 +681,14 @@
    "lat": 51.86,
    "lng": 33.47,
    "killed": 3,
+   "injured": 8,
    "certainty": "Likely",
    "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
+    },
     {
      "date": "2026-12-29",
      "name": "Telegraf",
@@ -182,7 +700,7 @@
      "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
     }
    ],
-   "updatedAt": "2026-12-29T05:46:00Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Attack",
    "country": "Ukraine",
    "place": "Shostka, Sumy region",
@@ -190,8 +708,8 @@
    "summary": "Russian drones hit civilian infrastructure in two places in the north-eastern city, one of them at the entrance to a shelter. A woman and two men who had come to work were killed.",
    "aggressor": "Russia, according to the regional administration",
    "target": "Civilian infrastructure",
-   "casualtyNote": "From the regional military administration, which first reported two dead. Others were injured, but no number is given.",
-   "unclear": "How many were injured. The articles have no Russian statement about this strike.",
+   "casualtyNote": "Three dead according to the regional military administration. The police report eight injured in the Shostka area.",
+   "unclear": "The rescue site was hit again during the clean-up, according to Ukrainian sources. The articles have no Russian statement about these strikes.",
    "addedAt": "2026-12-29T05:46:00Z"
   },
   {
@@ -282,6 +800,39 @@
    "addedAt": "2026-12-28T10:18:00Z"
   },
   {
+   "id": "2026-12-28-mokha-strike",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "887",
+   "lat": 13.32,
+   "lng": 43.25,
+   "killed": 28,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "AP via KSAT",
+     "url": "https://www.ksat.com/news/world/2026/12/29/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Airstrike",
+   "country": "Yemen",
+   "place": "Mokha",
+   "title": "Strike on Yemeni port city kills 28, Houthis say",
+   "summary": "A strike hit a district of Mokha on Monday evening and also damaged a hospital building. The Houthis, who took the city in September, blame Saudi Arabia.",
+   "aggressor": "Saudi Arabia, according to the Houthis",
+   "target": "A district of the city",
+   "casualtyNote": "At least 28 dead according to the Houthi-run health ministry. An earlier report said at least 15, including children and rescue workers. AP could not verify the figures.",
+   "unclear": "What the target was. Saudi Arabia had not answered AP’s questions.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
    "id": "2026-12-28-leverkusen-building-collapse",
    "cat": "incident",
    "date": "2026-12-28",
@@ -292,19 +843,24 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2026-12-30",
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2"
+    },
+    {
      "date": "2026-12-29",
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
     }
    ],
-   "updatedAt": "2026-12-29T05:46:00Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Collapse",
    "country": "Germany",
    "place": "Alkenrath, Leverkusen",
    "title": "Apartment building collapse in Germany kills at least two",
-   "summary": "A four-storey building collapsed at 3:33 am on Monday. Three people were pulled out alive and taken to hospital, and several are missing.",
-   "casualtyNote": "At least two dead. The news agency DPA reported 10 missing. Three rescued people were taken to hospital, but the source does not describe their injuries.",
-   "unclear": "The cause. The state interior minister says there appears to have been an explosion, and reports differ on whether a technical fault has been ruled out.",
+   "summary": "A four-storey building exploded and collapsed early on Monday, and six people were still missing on Tuesday. Police suspect that a resident may have caused the explosion.",
+   "casualtyNote": "At least two dead and six missing. Three people were rescued and taken to hospital, and one man is seriously injured.",
+   "unclear": "How the explosion happened. Police had not yet questioned the seriously injured man.",
    "addedAt": "2026-12-29T05:46:00Z"
   },
   {
@@ -388,6 +944,11 @@
    "sources": [
     {
      "date": "2026-12-29",
+     "name": "AP via KSAT",
+     "url": "https://www.ksat.com/news/world/2026/12/29/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/"
+    },
+    {
+     "date": "2026-12-29",
      "name": "Gulf News",
      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
     },
@@ -397,17 +958,45 @@
      "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774"
     }
    ],
-   "updatedAt": "2026-12-29T05:46:00Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Ships",
    "country": "Oman",
    "place": "Strait of Hormuz, north of Khasab",
-   "title": "Tanker hit north of Khasab, Iran says two exploded",
-   "summary": "The British maritime agency UKMTO says a tanker was hit by unknown projectiles about 7 nautical miles north of Khasab on Monday. Iran’s Revolutionary Guards say two oil tankers exploded in the area.",
+   "title": "Tanker hit north of Khasab, Iran says three hit mines",
+   "summary": "The British maritime agency UKMTO says a tanker was hit by unknown projectiles about 7 nautical miles north of Khasab on Monday. Iran’s Revolutionary Guards say three oil tankers hit naval mines, one of them north of Khasab and two west of the strait.",
    "aggressor": "Not established",
    "target": "Oil tankers",
    "casualtyNote": "The source gives no casualty figures.",
    "unclear": "Who or what hit the ship, and whether UKMTO and Iran are describing the same ships. The position on the map is approximate.",
    "addedAt": "2026-12-28T16:57:00Z"
+  },
+  {
+   "id": "2026-12-28-izium-attack",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "804",
+   "lat": 49.21,
+   "lng": 37.26,
+   "killed": 1,
+   "injured": 2,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Izium, Kharkiv region",
+   "title": "One killed and two injured in Izium",
+   "summary": "A Russian attack on the city in eastern Ukraine killed one person and injured two, prosecutors say.",
+   "aggressor": "Russia, according to Ukrainian prosecutors",
+   "casualtyNote": "From Ukrainian prosecutors.",
+   "unclear": "What was hit. The article counts deaths in the 24 hours up to Monday evening. It has no Russian statement about this attack.",
+   "addedAt": "2026-12-30T05:47:00Z"
   },
   {
    "id": "2026-12-28-hormuz-sea-drone",
@@ -482,6 +1071,65 @@
    "casualtyNote": "One person injured, according to Cuba’s president. Windows were broken in nearby homes, according to the news agency EFE.",
    "unclear": "How much was destroyed. US officials told CBS that four storage buildings were hit. The exact impact points have not been published, so the position on the map is approximate.",
    "addedAt": "2026-12-28T10:18:00Z"
+  },
+  {
+   "id": "2026-12-28-gopalganj-unrest",
+   "cat": "politics",
+   "date": "2026-12-28",
+   "countryId": "050",
+   "lat": 23.01,
+   "lng": 89.83,
+   "killed": 17,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Reuters via The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648016/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-held"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Unrest",
+   "country": "Bangladesh",
+   "place": "Gopalganj and other districts",
+   "title": "At least 17 killed in unrest over Hasina in Bangladesh",
+   "summary": "Violence spread to about a quarter of the country’s districts around former prime minister Sheikh Hasina’s attempt to return. Protesters tore down part of her party’s headquarters in Dhaka and set it on fire.",
+   "aggressor": "Not established",
+   "casualtyNote": "At least nine dead and nearly 100 injured near Gopalganj, according to hospital authorities. Police report eight more dead in other districts.",
+   "unclear": "Who killed the victims. Party supporters, political rivals and security forces clashed. More than 200 people were arrested in Dhaka, and Hasina’s party calls the arrests political persecution.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-28-gaza-beit-lahiya-girl",
+   "cat": "war",
+   "date": "2026-12-28",
+   "countryId": "275",
+   "lat": 31.55,
+   "lng": 34.5,
+   "killed": 1,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "AP via KSAT",
+     "url": "https://www.ksat.com/news/world/2026/12/29/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Palestine",
+   "place": "Beit Lahiya, Gaza",
+   "title": "10-year-old girl shot dead in northern Gaza",
+   "summary": "A 10-year-old girl died of gunshot wounds on Monday, health officials say. The Palestinian news agency WAFA reports that Israeli forces shot her.",
+   "aggressor": "Israel, according to WAFA",
+   "casualtyNote": "From health officials in Gaza. Gaza’s health ministry, which is under Hamas, says 1,851 Palestinians have been killed since the ceasefire in October 2025.",
+   "unclear": "The Israeli military says it is not aware of the death.",
+   "addedAt": "2026-12-30T05:47:00Z"
   },
   {
    "id": "2026-12-28-cuba-breaks-ties",
@@ -574,25 +1222,30 @@
    "countryId": "804",
    "lat": 48.91,
    "lng": 37.02,
-   "killed": 4,
+   "killed": 2,
    "certainty": "Likely",
    "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
+    },
     {
      "date": "2026-12-28",
      "name": "Radio Svoboda (RFE/RL)",
      "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
     }
    ],
-   "updatedAt": "2026-12-29T05:46:00Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Attack",
    "country": "Ukraine",
    "place": "Barvinkove, Kharkiv region",
-   "title": "Four killed in cars in Barvinkove",
-   "summary": "A Russian strike at about 10:30 am hit two cars and killed three men and a woman. Homes and an apartment building were damaged.",
+   "title": "People killed as cars are hit in Barvinkove",
+   "summary": "A Russian strike at about 10:30 am hit two cars and damaged homes and an apartment building. Prosecutors first reported four dead, but police and the regional governor later counted two.",
    "aggressor": "Russia, according to Ukrainian prosecutors",
    "target": "Two cars",
-   "casualtyNote": "From the Kharkiv regional prosecutors.",
-   "unclear": "The article has no Russian statement about this strike.",
+   "casualtyNote": "Two dead according to police and the regional governor on Tuesday morning. Kharkiv regional prosecutors had reported four on Monday.",
+   "unclear": "Why the death tolls differ. The articles have no Russian statement about this strike.",
    "addedAt": "2026-12-29T05:46:00Z"
   },
   {
@@ -668,6 +1321,11 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2026-12-29",
+     "name": "Reuters via The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648016/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-held"
+    },
+    {
      "date": "2026-12-28",
      "name": "The Tribune (India)",
      "url": "https://www.tribuneindia.com/liveblog/hasinareturn/sheikh-hasinas-return-to-bangladesh-live-updates-arrives-in-kolkata-heads-to-border"
@@ -678,56 +1336,15 @@
      "url": "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
     }
    ],
-   "updatedAt": "2026-12-29T05:46:00Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Border",
    "country": "Bangladesh",
    "place": "Benapole border crossing, Jessore district",
-   "title": "Hasina says Bangladesh refused to let her in",
-   "summary": "Former prime minister Sheikh Hasina says the gates were locked when she tried to cross from India on Monday, and that she will try again. Bangladesh’s chief prosecutor had said she would be arrested. She was sentenced to death in absentia last year.",
-   "casualtyNote": "17 people were injured in clashes near Benapole overnight, according to The Tribune.",
-   "unclear": "When she will try again. The article has no official Bangladeshi statement about the locked gates. Hasina rejects the charges against her.",
+   "title": "Hasina turned back at Bangladesh’s border",
+   "summary": "Former prime minister Sheikh Hasina tried to walk across the border from India on Monday but was refused entry, and Indian security forces led her back. She was sentenced to death in absentia last year and says she will try again.",
+   "casualtyNote": "17 people were injured in clashes near Benapole overnight, according to The Tribune. Deaths in the unrest across the country are recorded separately.",
+   "unclear": "When she will try again. Hasina rejects the charges against her.",
    "addedAt": "2026-12-27T08:53:30Z"
-  },
-  {
-   "id": "2026-12-26-ukraine-new-year-attack-warning",
-   "cat": "threat",
-   "date": "2026-12-28",
-   "countryId": "804",
-   "lat": 49,
-   "lng": 31.4,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-28",
-     "name": "Radio Svoboda (RFE/RL)",
-     "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318.html"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
-    },
-    {
-     "date": "2026-12-26",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
-    }
-   ],
-   "updatedAt": "2026-12-29T05:46:00Z",
-   "type": "Warning",
-   "country": "Ukraine",
-   "place": "Ukraine",
-   "title": "Zelensky warns of massive Russian attack before New Year",
-   "summary": "Ukraine’s president says Russia is preparing a new strike with about 70 missiles against energy, water and transport. Ukraine’s air force warns that it could come within 48 hours. The next two-day truce is planned from New Year’s Eve.",
-   "aggressor": "Russia, according to Ukraine’s president",
-   "target": "Ukraine",
-   "unclear": "This is an intelligence assessment, not an event. The sources do not say what the intelligence is based on.",
-   "fromId": "643",
-   "fromLat": 55.75,
-   "fromLng": 37.62,
-   "addedAt": "2026-12-27T03:53:30Z",
-   "threat": "direct",
-   "warnedBy": "Ukraine’s president and air force"
   },
   {
    "id": "2026-12-25-us-iran-warning",
@@ -1500,12 +2117,17 @@
    "certainty": "Likely",
    "sources": [
     {
+     "date": "2026-12-30",
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+    },
+    {
      "date": "2026-12-28",
      "name": "CP24",
      "url": "https://www.cp24.com/news/world/2026/12/28/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say/"
     }
    ],
-   "updatedAt": "2026-12-29T05:46:00Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Attack",
    "country": "Nigeria",
    "place": "Tungar Sakke, Bukkuyum area, Zamfara",
@@ -1513,7 +2135,7 @@
    "summary": "Gunmen attacked the village for about five hours on Sunday and burned houses, until soldiers arrived. They had first been driven back from a nearby community.",
    "aggressor": "Unidentified gunmen, according to residents",
    "target": "Civilians",
-   "casualtyNote": "At least 18 dead, according to a local lawmaker and residents. Several were injured, most of them women.",
+   "casualtyNote": "At least 18 dead, according to a local lawmaker and residents. A later report says survivors count 21 dead. Several were injured, most of them women.",
    "unclear": "Who the gunmen were. Police, the army and state officials had not commented. The position on the map is approximate.",
    "addedAt": "2026-12-29T05:46:00Z"
   },
@@ -1554,6 +2176,53 @@
    "casualtyNote": "Two civil defence workers were wounded during a rescue near Nabi Sheet, according to Lebanon’s civil defence. No death toll is given.",
    "unclear": "Whether anyone was killed. Lebanon’s army says civilian homes were hit, and the president calls the strikes a dangerous escalation. The position on the map is approximate.",
    "addedAt": "2026-12-27T09:51:40Z"
+  },
+  {
+   "id": "2026-12-18-congo-ebola",
+   "cat": "health",
+   "date": "2026-12-27",
+   "countryId": "180",
+   "lat": 1.57,
+   "lng": 30.25,
+   "killed": 7139,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Contagion Live",
+     "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
+    },
+    {
+     "date": "2026-12-26",
+     "name": "Reuters via WHBL",
+     "url": "https://whbl.com/2026/12/26/congo-ebola-death-toll-surpasses-7000-government-data-shows/"
+    },
+    {
+     "date": "2026-12-26",
+     "name": "AP via WSB-TV",
+     "url": "https://www.wsbtv.com/news/world/death-toll-congos/OHDCB3ABOM5VJGGNNJPA2XEMJI/"
+    },
+    {
+     "date": "2026-12-23",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169060"
+    },
+    {
+     "date": "2026-12-21",
+     "name": "AP via WSLS",
+     "url": "https://www.wsls.com/news/world/2026/12/21/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Outbreak",
+   "country": "DR Congo",
+   "place": "Ituri and North Kivu",
+   "title": "Ebola outbreak passes 14,000 cases",
+   "summary": "DR Congo has 14,141 confirmed cases and 7,139 deaths since May, according to US CDC figures from Sunday. There is no approved vaccine or treatment for this type of Ebola, but three vaccines are being tested in the country.",
+   "casualtyNote": "Confirmed deaths in DR Congo since May, from the US CDC on 27 December. DR Congo’s own figure the day before was 7,021.",
+   "addedAt": "2026-12-25T20:10:00Z",
+   "threat": "general",
+   "warnedBy": "WHO"
   },
   {
    "id": "2026-12-26-zaporizhzhia-apartment",
@@ -1695,6 +2364,34 @@
    "casualtyNote": "Ukrainian Railways says no railway workers or passengers were hurt.",
    "unclear": "Which substations and bridges were hit. The dot is placed in the middle of Ukraine and does not show a location.",
    "addedAt": "2026-12-27T02:54:00Z"
+  },
+  {
+   "id": "2026-12-26-tumbum-ali-attack",
+   "cat": "war",
+   "date": "2026-12-26",
+   "countryId": "120",
+   "lat": 12.85,
+   "lng": 14.35,
+   "killed": 12,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "The Guardian (Nigeria)",
+     "url": "https://guardian.ng/news/world/africa/cameroon-loses-12-soldiers-in-fresh-boko-haram-iswap-attack-near-nigerian-border/"
+    }
+   ],
+   "updatedAt": "2026-12-30T05:47:00Z",
+   "type": "Attack",
+   "country": "Cameroon",
+   "place": "Tumbum-Ali, Lake Chad area",
+   "title": "12 soldiers killed in ambush in Cameroon",
+   "summary": "Fighters ambushed soldiers near the border with Nigeria on Saturday, the defence ministry said on Tuesday. Seven soldiers were rescued.",
+   "aggressor": "Boko Haram and ISWAP, according to Cameroon’s defence ministry",
+   "target": "Soldiers",
+   "casualtyNote": "Twelve soldiers dead, according to the defence ministry. It also says about 50 attackers were killed, which has not been verified.",
+   "unclear": "Whether the two groups acted together. The position on the map is approximate.",
+   "addedAt": "2026-12-30T05:47:00Z"
   },
   {
    "id": "2026-12-26-ternopil-vinnytsia-drones",
@@ -2599,48 +3296,6 @@
    "warnedBy": "Kataib Hezbollah"
   },
   {
-   "id": "2026-12-18-congo-ebola",
-   "cat": "health",
-   "date": "2026-12-26",
-   "countryId": "180",
-   "lat": 1.57,
-   "lng": 30.25,
-   "killed": 7021,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-26",
-     "name": "Reuters via WHBL",
-     "url": "https://whbl.com/2026/12/26/congo-ebola-death-toll-surpasses-7000-government-data-shows/"
-    },
-    {
-     "date": "2026-12-26",
-     "name": "AP via WSB-TV",
-     "url": "https://www.wsbtv.com/news/world/death-toll-congos/OHDCB3ABOM5VJGGNNJPA2XEMJI/"
-    },
-    {
-     "date": "2026-12-23",
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169060"
-    },
-    {
-     "date": "2026-12-21",
-     "name": "AP via WSLS",
-     "url": "https://www.wsls.com/news/world/2026/12/21/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/"
-    }
-   ],
-   "updatedAt": "2026-12-26T10:53:30Z",
-   "type": "Outbreak",
-   "country": "DR Congo",
-   "place": "Ituri and North Kivu",
-   "title": "Ebola outbreak passes 7,000 deaths",
-   "summary": "Government figures from Saturday show 7,021 deaths and 13,946 confirmed cases since May. That is up from 6,635 deaths on 15 December. There is no approved vaccine or treatment for this type of Ebola.",
-   "casualtyNote": "Total since May, from DR Congo’s health ministry on 26 December.",
-   "addedAt": "2026-12-25T20:10:00Z",
-   "threat": "general",
-   "warnedBy": "WHO"
-  },
-  {
    "id": "2026-12-25-zaporizjzja",
    "cat": "war",
    "date": "2026-12-25",
@@ -2825,6 +3480,11 @@
    "certainty": "Likely",
    "sources": [
     {
+     "date": "2026-12-29",
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322886"
+    },
+    {
      "date": "2026-12-26",
      "name": "Daily News Egypt",
      "url": "https://africa.dailynewsegypt.com/africa-news-today-nigeria-sudan/"
@@ -2845,7 +3505,7 @@
      "url": "https://hiindia.com/four-killed-in-drone-strikes-in-east-sudan-as-army-says-repelled-attack-launched-from-ethiopian-soil/"
     }
    ],
-   "updatedAt": "2026-12-27T00:53:30Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Attack",
    "country": "Sudan",
    "place": "Gedaref and Gallabat",
@@ -2854,7 +3514,7 @@
    "aggressor": "RSF, according to the army and the US State Department",
    "target": "Sudan’s army",
    "casualtyNote": "Four dead according to a medical source at Gedaref Hospital, quoted by Xinhua. Other reports say three. Claims about fighters killed could not be checked.",
-   "unclear": "The RSF says its alliance took the Gallabat crossing. The army says it stopped the attack. Al Jazeera’s correspondent reported that the RSF held it briefly before the army took it back. The UN Security Council is due to meet about it on 28 December.",
+   "unclear": "The RSF says its alliance took the Gallabat crossing. The army says it stopped the attack. Al Jazeera’s correspondent reported that the RSF held it briefly before the army took it back. The UN Security Council met behind closed doors on 28 December. Diplomats told Sudan Tribune that Russia and China blocked a statement naming Ethiopia. The UN secretary-general calls for an immediate end to the fighting.",
    "addedAt": "2026-12-25T20:10:00Z"
   },
   {
@@ -5391,17 +6051,22 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2026-12-30",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
      "date": "2026-12-19",
      "name": "The Irish Times",
      "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
     }
    ],
-   "updatedAt": "2026-12-25T20:59:07Z",
+   "updatedAt": "2026-12-30T05:47:00Z",
    "type": "Statement",
    "country": "Saudi Arabia",
    "place": "Jeddah and the Red Sea ports",
    "title": "Houthis threaten all Saudi ports on the Red Sea",
-   "summary": "They tell workers to leave and ships to stay away, after an operation against the Yemeni port of Ras Isa.",
+   "summary": "The Houthis tell everyone to leave seven Saudi ports, including Jeddah, Yanbu and Jazan, and say ships that ignore the warning may be attacked. They first made the threat on 19 December and repeated it on 29 December.",
    "aggressor": "The Houthis in Yemen",
    "target": "Saudi Arabia",
    "fromId": "887",
@@ -5409,7 +6074,7 @@
    "fromLng": 44.2,
    "addedAt": "2026-12-25T20:59:07Z",
    "threat": "direct",
-   "warnedBy": "The Houthis’ military spokesman"
+   "warnedBy": "The Houthis’ military spokesman and their coordination centre"
   },
   {
    "id": "2026-12-18-west-africa-yellow-fever",
