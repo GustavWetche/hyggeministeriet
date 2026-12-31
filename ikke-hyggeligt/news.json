@@ -1,6 +1,153 @@
 {
- "lastRun": "2026-12-30T05:47:00Z",
+ "lastRun": "2026-12-31T05:52:00Z",
  "items": [
+  {
+   "id": "2026-12-31-diffa-mahamid-expulsion",
+   "cat": "politics",
+   "date": "2026-12-31",
+   "countryId": "562",
+   "lat": 13.32,
+   "lng": 12.61,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Expulsion",
+   "country": "Niger",
+   "place": "Diffa and Zinder regions",
+   "title": "Deadline for Mahamid Arabs to leave Niger",
+   "summary": "Niger has ordered the Mahamid Arab community to leave the country by 31 December. Up to 14,000 people have already fled to Nigeria and Chad, according to Human Rights Watch.",
+   "aggressor": "Niger’s government",
+   "target": "The Mahamid community",
+   "unclear": "What happens to those who stay. The government accuses the community of helping armed groups. Mahamid leaders have appealed, and an African Union rights body has asked Niger to stop.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-uae-copilot-trial",
+   "cat": "politics",
+   "date": "2026-12-30",
+   "countryId": "784",
+   "lat": 24.45,
+   "lng": 54.38,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-30-2026/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Court case",
+   "country": "United Arab Emirates",
+   "place": "Abu Dhabi",
+   "title": "Co-pilot to face terrorism trial over flight to Tel Aviv",
+   "summary": "The UAE’s attorney general has ordered a terrorism trial of a Flydubai co-pilot accused of trying to hijack a flight from Dubai to Tel Aviv on 30 September. Passengers stopped him, and the plane landed safely in Saudi Arabia.",
+   "unclear": "The charges have not been tested in court. The date is when the decision was reported.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-trump-putin-call",
+   "cat": "politics",
+   "date": "2026-12-30",
+   "countryId": "643",
+   "lat": 55.75,
+   "lng": 37.62,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Diplomacy",
+   "country": "Russia",
+   "place": "Moscow",
+   "title": "New peace talks possible in January after Trump and Putin speak",
+   "summary": "The Kremlin says a new round of US-coordinated talks on Ukraine could take place in Abu Dhabi as early as January. It says Russia’s aim is a full peace deal, not a ceasefire.",
+   "unclear": "Whether and when the talks will take place. The date is when the call was reported.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-tripoli-bus-strike",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "422",
+   "lat": 34.45,
+   "lng": 35.87,
+   "killed": 0,
+   "injured": 0,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Al Jazeera and Reuters via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/israeli-strike-tripoli-marks-first-204036128.html"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Airstrike",
+   "country": "Lebanon",
+   "place": "Beddawi, near Tripoli",
+   "title": "Israeli drone strike on bus in northern Lebanon",
+   "summary": "Israel says the bus carried weapons for Hezbollah from Syria. Hezbollah denies it, and Lebanon’s army found no weapons in a first search.",
+   "aggressor": "Israel, by its own account",
+   "target": "A bus",
+   "casualtyNote": "No injuries, according to Lebanon’s state news agency. The driver and his assistant got out unharmed.",
+   "unclear": "What the bus was carrying. The army was still examining it. It is reported as the first Israeli attack in northern Lebanon since the ceasefire in June.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-taiz-missiles",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "887",
+   "lat": 13.58,
+   "lng": 44.02,
+   "killed": 2,
+   "injured": 50,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Attack",
+   "country": "Yemen",
+   "place": "Taiz",
+   "title": "Missiles hit homes in Taiz, two killed and over 50 injured",
+   "summary": "Yemen’s government forces say the Houthis fired ballistic missiles at residential areas on Wednesday evening. The Houthis deny it.",
+   "aggressor": "The Houthis, according to Yemen’s government forces",
+   "target": "Residential areas",
+   "casualtyNote": "A health official told AP that two people were killed and more than 50 injured.",
+   "unclear": "Who fired. AP could not verify either side’s account.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
   {
    "id": "2026-12-30-sevastopol-drones",
    "cat": "war",
@@ -28,6 +175,135 @@
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
+   "id": "2026-12-30-riyadh-jeddah-houthi-claims",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "682",
+   "lat": 24.7,
+   "lng": 46.7,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "China Daily",
+     "url": "https://global.chinadaily.com.cn/a/202612/31/WS6b35b912e4b03ebf851a5655.html"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Attack",
+   "country": "Saudi Arabia",
+   "place": "Riyadh, Jeddah, Abha and Jazan",
+   "title": "Houthis claim attacks on power station, airport and two ports",
+   "summary": "The Houthis say they attacked a power station that supplies Riyadh, Abha airport and the ports of Jeddah and Jazan. The Saudi-led coalition says it shot down two drones and that a projectile was aimed at Jazan.",
+   "aggressor": "The Houthis, by their own account",
+   "target": "Power supply, an airport and ports",
+   "casualtyNote": "No casualties were reported, according to AP.",
+   "unclear": "Which sites were hit, apart from a tanker at Jazan. The dot is placed at Riyadh.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-north-korea-kim-us",
+   "cat": "politics",
+   "date": "2026-12-30",
+   "countryId": "408",
+   "lat": 39.03,
+   "lng": 125.75,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-30-2026/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Statement",
+   "country": "North Korea",
+   "place": "Pyongyang",
+   "title": "Kim says North Korea could get along with the US",
+   "summary": "Kim Jong Un says relations could improve if Washington respects North Korea’s status as a nuclear power. He also condemns the US attack on Cuba.",
+   "unclear": "Whether the US will respond. The date is when the statement was reported.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-new-year-truce",
+   "cat": "good",
+   "date": "2026-12-30",
+   "countryId": "804",
+   "lat": 48.5,
+   "lng": 36.5,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Truce",
+   "country": "Ukraine",
+   "place": "Ukraine and Russia",
+   "title": "New Year truce begins between Russia and Ukraine",
+   "summary": "A two-day truce arranged with US help began late on Wednesday and is due to last until the end of New Year’s Day. No immediate violations were reported.",
+   "unclear": "Whether it will hold. Both sides reported hundreds of small violations during the Christmas truce. A third truce is planned for Orthodox Christmas on 6 and 7 January.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-lgov-drones",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "643",
+   "lat": 51.66,
+   "lng": 35.26,
+   "killed": 18,
+   "injured": 40,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Yeni Safak",
+     "url": "https://en.yenisafak.com/world/ukrainian-strike-on-lgov-in-kursk-kills-15-governor-says-3727355"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Lgov, Kursk region",
+   "title": "18 reported killed in drone attack on Russian town",
+   "summary": "A drone attack hit a grocery store and a police station in Lgov hours before the New Year truce, the regional governor says. Nearly 35,000 customers lost power.",
+   "aggressor": "Ukraine, according to the regional governor",
+   "target": "A shop, a police station and an energy facility",
+   "casualtyNote": "The regional governor’s figures. He first reported 10 dead, then 15 and later 18. Two police officers are among the dead or injured.",
+   "unclear": "What the target was. Ukraine had not commented.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
    "id": "2026-12-30-kyiv-ballistic-missiles",
    "cat": "war",
    "date": "2026-12-30",
@@ -35,13 +311,18 @@
    "lat": 50.45,
    "lng": 30.6,
    "killed": 1,
-   "injured": 4,
+   "injured": 5,
    "certainty": "Likely",
    "sources": [
     {
      "date": "2026-12-30",
      "name": "The Kyiv Independent",
      "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
     },
     {
      "date": "2026-12-30",
@@ -54,16 +335,16 @@
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
     }
    ],
-   "updatedAt": "2026-12-30T05:47:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Attack",
    "country": "Ukraine",
    "place": "Kyiv and surrounding area",
    "title": "Missiles hit Kyiv hours before New Year truce",
-   "summary": "Russia attacked the capital with ballistic missiles from about 12:15 am on Wednesday and hit a social services building. One person was killed and one injured just outside the city.",
+   "summary": "Missiles hit a social services building in the capital from about 12:15 am, and one person was killed in Brovary outside the city. Ukraine’s air force says Russia fired 55 missiles and 350 drones at the country, and that most were stopped.",
    "aggressor": "Russia, according to Ukrainian authorities",
    "target": "The capital, including a social services building",
-   "casualtyNote": "Three injured in Kyiv, and one killed and one injured outside the city, according to local authorities. The figures are early and may change.",
-   "unclear": "Sources differ on whether the death was in Brovary or Boryspil. The articles have no Russian statement about this attack. The truce is due to start at 11:01 pm local time on Wednesday.",
+   "casualtyNote": "Four injured in Kyiv, and one killed and one injured in Brovary outside the city, according to the emergency service and local authorities.",
+   "unclear": "Reuters reports the death as being in Kyiv itself. The articles have no Russian statement about this attack.",
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
@@ -76,6 +357,11 @@
    "certainty": "Likely",
    "sources": [
     {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
      "date": "2026-12-30",
      "name": "AFP via Free Malaysia Today",
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
@@ -86,16 +372,16 @@
      "url": "https://www.byteseu.com/2615408/"
     }
    ],
-   "updatedAt": "2026-12-30T05:47:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Attack",
    "country": "Ukraine",
    "place": "Kryvyi Rih",
-   "title": "223 miners trapped underground after strike cuts power",
-   "summary": "A Russian strike on the energy system left the whole city without electricity and 223 miners stuck underground. Rescue workers have begun bringing them up.",
+   "title": "223 miners brought up after strike cut power",
+   "summary": "A Russian strike on the energy system left the whole city without electricity and 223 miners stuck underground. All of them have been brought up, the mayor says.",
    "aggressor": "Russia, according to the city’s military administration",
    "target": "The power supply",
    "casualtyNote": "No injuries among the miners are reported.",
-   "unclear": "How many miners are still underground. The articles have no Russian statement about this strike.",
+   "unclear": "The articles have no Russian statement about this strike.",
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
@@ -109,6 +395,21 @@
    "sources": [
     {
      "date": "2026-12-30",
+     "name": "Yeni Safak",
+     "url": "https://en.yenisafak.com/world/ukrainian-strike-on-lgov-in-kursk-kills-15-governor-says-3727355"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    },
+    {
+     "date": "2026-12-30",
      "name": "AFP via Free Malaysia Today",
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
     },
@@ -118,16 +419,16 @@
      "url": "https://www.byteseu.com/2615408/"
     }
    ],
-   "updatedAt": "2026-12-30T05:47:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Blackout",
    "country": "Ukraine",
    "place": "Kharkiv and other regions",
-   "title": "Kharkiv and other parts of Ukraine lose all power",
-   "summary": "Kharkiv’s city council says the city and the region around it have no electricity after strikes on nearby infrastructure. A failure in the national grid at 2:55 am also cut power in many other areas, including the Kirovohrad and Odesa regions.",
-   "aggressor": "Russia, according to Kharkiv’s city council",
+   "title": "Large power cuts in Kharkiv, Kyiv and other parts of Ukraine",
+   "summary": "Kharkiv and the region around it lost electricity, and seven of Kyiv’s ten districts lost power after Russian strikes. Ukraine’s president says more than 420,000 households were cut off.",
+   "aggressor": "Russia, according to Ukraine’s authorities and the energy company DTEK",
    "target": "The power supply",
    "casualtyNote": "The articles give no casualty figures for the blackout.",
-   "unclear": "How many people are affected and when power will return. The source does not say what caused the grid failure.",
+   "unclear": "How many people still lack power. The three nuclear plants still running had to lower their output.",
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
@@ -142,21 +443,31 @@
    "certainty": "Likely",
    "sources": [
     {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "China Daily",
+     "url": "https://global.chinadaily.com.cn/a/202612/31/WS6b35b912e4b03ebf851a5655.html"
+    },
+    {
      "date": "2026-12-30",
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
     }
    ],
-   "updatedAt": "2026-12-30T05:47:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Ships",
    "country": "Saudi Arabia",
    "place": "Jazan refinery",
    "title": "Tanker hit at Saudi refinery port",
-   "summary": "An unknown projectile hit a tanker at the Jazan refinery early on Wednesday, according to the British maritime agency UKMTO. Saudi Arabia had warned people in the province of possible danger.",
-   "aggressor": "Not established",
+   "summary": "An unknown projectile hit a tanker at the Jazan refinery early on Wednesday, according to the British maritime agency UKMTO. The Houthis say they attacked the port, and AP reports that the tanker caught fire.",
+   "aggressor": "The Houthis say they attacked the port",
    "target": "A tanker",
    "casualtyNote": "The crew is safe, according to UKMTO.",
-   "unclear": "Who fired. The Houthis had warned ships to stay away from Saudi ports hours earlier. The position on the map is approximate.",
+   "unclear": "UKMTO does not say who fired. The position on the map is approximate.",
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
@@ -169,22 +480,295 @@
    "certainty": "Likely",
    "sources": [
     {
+     "date": "2026-12-31",
+     "name": "China Daily",
+     "url": "https://global.chinadaily.com.cn/a/202612/31/WS6b35b912e4b03ebf851a5655.html"
+    },
+    {
      "date": "2026-12-30",
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
     }
    ],
-   "updatedAt": "2026-12-30T05:47:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Ships",
    "country": "Iran",
    "place": "Strait of Hormuz",
    "title": "More tankers reported hit in the Strait of Hormuz",
-   "summary": "A tanker was hit by an unknown projectile, according to a UKMTO alert reported by Gulf News. Iran’s navy says an oil tanker hit a naval mine and caught fire in the eastern part of the strait.",
+   "summary": "Iran’s Revolutionary Guards say two oil tankers caught fire after explosions early on Wednesday, one on each side of the strait. UKMTO also reported a tanker hit by an unknown projectile.",
    "aggressor": "Not established",
    "target": "Tankers",
    "casualtyNote": "The crew of the ship hit by a projectile is safe, according to UKMTO. No figures are given for the other ship.",
-   "unclear": "Whether these are two different ships. Al Jazeera places a UKMTO report of a tanker hit the same night at Jazan in Saudi Arabia, so the location is uncertain. The position on the map is approximate.",
+   "unclear": "What caused the explosions, and whether UKMTO and Iran mean the same ships. Iran says the tankers were smuggling oil on routes it has not approved. The position on the map is approximate.",
    "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-30-gaza-bureij",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "275",
+   "lat": 31.44,
+   "lng": 34.4,
+   "killed": 2,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Airstrike",
+   "country": "Palestine",
+   "place": "Bureij, Gaza",
+   "title": "Israeli airstrike kills two in central Gaza",
+   "summary": "An apartment in the Bureij camp was hit on Wednesday evening. Israel confirms the strike and says it targeted “military operatives”.",
+   "aggressor": "Israel, by its own account",
+   "target": "An apartment",
+   "casualtyNote": "Two dead and several injured, according to health officials.",
+   "unclear": "Who the people killed were.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-fujairah-vessel",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "784",
+   "lat": 25.13,
+   "lng": 56.45,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "China Daily",
+     "url": "https://global.chinadaily.com.cn/a/202612/31/WS6b35b912e4b03ebf851a5655.html"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Ships",
+   "country": "United Arab Emirates",
+   "place": "Off Fujairah",
+   "title": "Ship on fire off the Emirates after being hit",
+   "summary": "An unknown projectile hit a ship and started a fire on board, according to the British maritime agency UKMTO. An incident was reported about 5 nautical miles east of Fujairah.",
+   "aggressor": "Not established",
+   "target": "A ship",
+   "casualtyNote": "The articles give no casualty figures.",
+   "unclear": "Who fired. The position on the map is approximate.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-dhale-car-strike",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "887",
+   "lat": 13.7,
+   "lng": 44.73,
+   "killed": 10,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Airstrike",
+   "country": "Yemen",
+   "place": "Dhale province",
+   "title": "Strike on car in Yemen kills eight children and two women, Houthis say",
+   "summary": "A car was hit in Dhale province on Wednesday morning. The Houthi-run health ministry blames Saudi Arabia.",
+   "aggressor": "Saudi Arabia, according to the Houthis",
+   "target": "A car",
+   "casualtyNote": "Figures from the Houthi-run health ministry.",
+   "unclear": "Who carried out the strike. Saudi Arabia had not answered AP’s questions. The position on the map is approximate.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-cuba-opposition-detained",
+   "cat": "politics",
+   "date": "2026-12-30",
+   "countryId": "192",
+   "lat": 23.13,
+   "lng": -82.38,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AFP via The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Arrests",
+   "country": "Cuba",
+   "place": "Havana",
+   "title": "Opposition figures detained in Cuba after US strike",
+   "summary": "At least seven opposition figures have been detained since Monday’s strike, Cuban rights groups say. Amnesty International calls for their release.",
+   "aggressor": "Cuba’s authorities, according to Cuban rights groups",
+   "target": "Opposition figures",
+   "unclear": "Why they were detained. The article has no comment from Cuba’s government on the arrests.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-belgorod-car",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "643",
+   "lat": 50.6,
+   "lng": 36.58,
+   "killed": 2,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Attack",
+   "country": "Russia",
+   "place": "Belgorod region",
+   "title": "Two reported killed as drone hits car in Belgorod region",
+   "summary": "A Ukrainian drone hit a car in the Russian border region before the New Year truce, officials say.",
+   "aggressor": "Ukraine, according to Russian officials",
+   "target": "A car",
+   "casualtyNote": "Two dead according to officials quoted by Reuters. Another report mentions one casualty in the region.",
+   "unclear": "Where in the region it happened. The position on the map is approximate.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-30-antratsyt-attack",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "804",
+   "lat": 48.12,
+   "lng": 39.09,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Antratsyt, Russian-occupied Luhansk region",
+   "title": "Casualties reported in attack on occupied Antratsyt",
+   "summary": "The Moscow-installed governor says a Ukrainian attack on the town caused casualties, but gives no number.",
+   "aggressor": "Ukraine, according to the Moscow-installed governor",
+   "casualtyNote": "The article gives no figures.",
+   "unclear": "How many people were killed or injured, and what was hit.",
+   "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-29-prisoner-exchange-agreed",
+   "cat": "good",
+   "date": "2026-12-30",
+   "countryId": "112",
+   "lat": 53.9,
+   "lng": 27.57,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-on-news-years-eve"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Prisoners",
+   "country": "Belarus",
+   "place": "Belarus",
+   "title": "700 prisoners of war freed just before New Year truce",
+   "summary": "Russia and Ukraine each released 350 prisoners on Wednesday. The same number is expected again, as the last part of the largest swap of the war.",
+   "unclear": "Whether the second half has been carried out. A Ukrainian negotiator says 500 more from each side will be exchanged in early January. The dot is placed at Minsk because President Trump said the release would be in Belarus.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-24-us-cuba",
+   "cat": "threat",
+   "date": "2026-12-30",
+   "countryId": "192",
+   "lat": 23.11,
+   "lng": -82.37,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AFP via The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/cuba-says-wont-be-intimidated-talks-us-after-strike"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Transcript, The Singju Post",
+     "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/cuba-us-military-strikes"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Statement",
+   "country": "Cuba",
+   "place": "Havana",
+   "title": "Trump warns of more attacks on Cuba",
+   "summary": "President Trump warns of further attacks and says he expects communist rule in Cuba to end. Cuba’s president says his country will not “kneel” or surrender.",
+   "aggressor": "United States",
+   "target": "Cuba",
+   "unclear": "Whether there will be more strikes, and whether the two countries are talking. Trump says Secretary of State Rubio has had “extremely good talks”, while Cuba has denied any talks.",
+   "fromId": "840",
+   "fromLat": 38.9,
+   "fromLng": -77.04,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "The US president"
   },
   {
    "id": "2026-12-29-zaporizhzhia-morning",
@@ -323,30 +907,6 @@
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
-   "id": "2026-12-29-prisoner-exchange-agreed",
-   "cat": "good",
-   "date": "2026-12-29",
-   "countryId": "112",
-   "lat": 53.9,
-   "lng": 27.57,
-   "certainty": "Likely",
-   "sources": [
-    {
-     "date": "2026-12-29",
-     "name": "Cyprus Mail",
-     "url": "https://cyprus-mail.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-on-news-years-eve"
-    }
-   ],
-   "updatedAt": "2026-12-30T05:47:00Z",
-   "type": "Prisoners",
-   "country": "Belarus",
-   "place": "Belarus",
-   "title": "1,400 prisoners of war to go home for New Year",
-   "summary": "Russia and Ukraine are due to exchange 1,400 prisoners on 30 and 31 December. It is the last part of a swap of about 3,400 people, the largest in nearly five years of war.",
-   "unclear": "The exchange is announced but not yet confirmed as carried out. Russia’s chief negotiator announced the dates, and President Trump says the prisoners will be released in Belarus. The dot is placed at Minsk because the exact place is not given.",
-   "addedAt": "2026-12-30T05:47:00Z"
-  },
-  {
    "id": "2026-12-29-north-korea-crypto-theft",
    "cat": "incident",
    "date": "2026-12-29",
@@ -412,6 +972,11 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
      "date": "2026-12-30",
      "name": "The Kyiv Independent via Bytes Europe",
      "url": "https://www.byteseu.com/2615408/"
@@ -437,15 +1002,15 @@
      "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909"
     }
    ],
-   "updatedAt": "2026-12-30T05:47:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Warning",
    "country": "Ukraine",
    "place": "Ukraine",
    "title": "Zelensky’s warning of a pre-New Year attack is followed by strikes",
-   "summary": "Ukraine’s president had warned of a strike with about 70 missiles on energy, water and transport. Missiles and drones hit Kyiv and other cities early on Wednesday, and he said the hours until the truce could be “very difficult”.",
+   "summary": "Ukraine’s president had warned of a strike with about 70 missiles before New Year. Early on Wednesday, Russia fired 55 missiles and 350 drones, and the New Year truce began late that evening.",
    "aggressor": "Russia, according to Ukraine’s president",
    "target": "Ukraine",
-   "unclear": "Whether this was the attack he warned about, or if more will follow. The warning was an intelligence assessment, not an event. The two-day truce is due to start at 11:01 pm local time on 30 December.",
+   "unclear": "Whether this was the attack he warned about. The warning was an intelligence assessment, not an event. Ukraine’s military asks people to keep following air raid alerts during the truce.",
    "fromId": "643",
    "fromLat": 55.75,
    "fromLng": 37.62,
@@ -806,9 +1371,15 @@
    "countryId": "887",
    "lat": 13.32,
    "lng": 43.25,
-   "killed": 28,
+   "killed": 37,
+   "injured": 12,
    "certainty": "Claimed by one side",
    "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-30-2026/"
+    },
     {
      "date": "2026-12-29",
      "name": "AP via KSAT",
@@ -820,16 +1391,16 @@
      "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
     }
    ],
-   "updatedAt": "2026-12-30T05:47:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Airstrike",
    "country": "Yemen",
    "place": "Mokha",
-   "title": "Strike on Yemeni port city kills 28, Houthis say",
+   "title": "Strike on Yemeni port city kills 37, Houthis say",
    "summary": "A strike hit a district of Mokha on Monday evening and also damaged a hospital building. The Houthis, who took the city in September, blame Saudi Arabia.",
    "aggressor": "Saudi Arabia, according to the Houthis",
    "target": "A district of the city",
-   "casualtyNote": "At least 28 dead according to the Houthi-run health ministry. An earlier report said at least 15, including children and rescue workers. AP could not verify the figures.",
-   "unclear": "What the target was. Saudi Arabia had not answered AP’s questions.",
+   "casualtyNote": "At least 37 dead and 12 injured according to the Houthi-run health ministry, which first reported 28 dead. AP could not verify the earlier figures.",
+   "unclear": "What was hit and who the victims were. Yemen’s Saudi-backed government says the strike targeted armed Houthis.",
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
@@ -1170,18 +1741,23 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2026-12-31",
+     "name": "AFP via The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+    },
+    {
      "date": "2026-12-28",
      "name": "Reuters via Yahoo News",
      "url": "https://www.yahoo.com/news/us/articles/skies-over-cuba-empty-us-120851747.html"
     }
    ],
-   "updatedAt": "2026-12-28T16:57:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Airspace",
    "country": "Cuba",
    "place": "Havana airport",
-   "title": "Airlines avoid Cuba after US strike",
-   "summary": "The US banned its airlines from the airspace around Havana, and the EU’s air safety agency advised airlines not to fly over Cuba. American Airlines cancelled its Cuba flights on Monday.",
-   "unclear": "How long it will last. The first US ban was set to end on Monday evening.",
+   "title": "US airlines allowed back in most of Cuba’s airspace",
+   "summary": "The US closed the airspace around Havana to its airlines after Monday’s strike, and Europe’s air safety agency advised against flying over Cuba. The US reopened most of the airspace on Tuesday.",
+   "unclear": "Whether the European advice still applies. US limits in the south-east, around Guantanamo Bay, were to last until at least Wednesday evening.",
    "addedAt": "2026-12-28T16:57:00Z"
   },
   {
@@ -1384,62 +1960,6 @@
    "fromLat": 38.9,
    "fromLng": -77.04,
    "addedAt": "2026-12-25T21:53:47Z",
-   "threat": "direct",
-   "warnedBy": "The US president"
-  },
-  {
-   "id": "2026-12-24-us-cuba",
-   "cat": "threat",
-   "date": "2026-12-28",
-   "countryId": "192",
-   "lat": 23.11,
-   "lng": -82.37,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-28",
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/cuba-says-wont-be-intimidated-talks-us-after-strike"
-    },
-    {
-     "date": "2026-12-29",
-     "name": "The Standard (Hong Kong)",
-     "url": "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "Transcript, The Singju Post",
-     "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "CBS News",
-     "url": "https://cbsnews.com/news/cuba-us-military-strikes"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
-    }
-   ],
-   "updatedAt": "2026-12-29T05:46:00Z",
-   "type": "Statement",
-   "country": "Cuba",
-   "place": "Havana",
-   "title": "Trump on Cuba after strike: “We’re not finished”",
-   "summary": "President Trump says “phase 1 is not the end” and that the US “may go all the way”. He threatens a much more powerful attack if Cuba retaliates. Cuba denies that there are any talks with the US.",
-   "aggressor": "United States",
-   "target": "Cuba",
-   "unclear": "Whether there will be more strikes. Trump told the Wall Street Journal that none were planned, but that this could change. Cuba’s president says his country will never attack the US but will defend itself.",
-   "fromId": "840",
-   "fromLat": 38.9,
-   "fromLng": -77.04,
-   "addedAt": "2026-12-25T20:59:07Z",
    "threat": "direct",
    "warnedBy": "The US president"
   },
@@ -1985,6 +2505,34 @@
    "casualtyNote": "From the head of the regional military administration. An earlier Ukrinform report says one person was injured in a warehouse fire in the city; it is not clear if this is the same man.",
    "unclear": "What was hit where the man was killed. The article has no Russian statement. The position on the map is approximate.",
    "addedAt": "2026-12-27T09:51:40Z"
+  },
+  {
+   "id": "2026-12-27-iran-scientist-killing",
+   "cat": "war",
+   "date": "2026-12-27",
+   "countryId": "364",
+   "lat": 35.69,
+   "lng": 51.39,
+   "killed": 1,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via Bytes Europe",
+     "url": "https://www.byteseu.com/2617503/"
+    }
+   ],
+   "updatedAt": "2026-12-31T05:52:00Z",
+   "type": "Killing",
+   "country": "Iran",
+   "place": "Iran, exact place not given",
+   "title": "Iran says Israel killed one of its scientists",
+   "summary": "Iranian state TV says an Iranian scientist was killed by Israeli forces on Sunday. The burial is planned for Friday in Tabriz.",
+   "aggressor": "Israel, according to Iranian state TV",
+   "target": "A scientist",
+   "casualtyNote": "The figure comes from Iranian state TV.",
+   "unclear": "How and where it happened. The Israeli prime minister’s office did not comment. The dot is placed at Tehran because no place is given.",
+   "addedAt": "2026-12-31T05:52:00Z"
   },
   {
    "id": "2026-12-27-gaza-deir-al-balah",
@@ -2600,24 +3148,30 @@
    "countryId": "566",
    "lat": 7.19,
    "lng": 8.13,
-   "killed": 4,
-   "certainty": "Confirmed",
+   "killed": 10,
+   "injured": 6,
+   "certainty": "Likely",
    "sources": [
+    {
+     "date": "2026-12-28",
+     "name": "Xinhua",
+     "url": "https://english.news.cn/africa/20261229/49bd4808d790400e98f22bdb76012eee/c.html"
+    },
     {
      "date": "2026-12-27",
      "name": "Leadership via allAfrica",
      "url": "https://allafrica.com/stories/202612280066.html"
     }
    ],
-   "updatedAt": "2026-12-28T10:18:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Attack",
    "country": "Nigeria",
    "place": "Ipom, Otukpo, Benue State",
-   "title": "Village attack in central Nigeria kills at least four",
-   "summary": "Gunmen attacked a village in Benue State around midnight on Saturday. Police say four people died, while the local government chairman says eight.",
-   "aggressor": "Suspected armed herders, according to local reports. Police are investigating.",
+   "title": "Village attack in central Nigeria kills at least 10",
+   "summary": "Gunmen attacked a village in Benue State on Saturday night. Local media now report at least 10 dead, while police first said four.",
+   "aggressor": "Suspected armed herders, according to local reports. Not confirmed.",
    "target": "Villagers",
-   "casualtyNote": "The police figure. The local government chairman says seven men and one woman were killed. Several people were injured.",
+   "casualtyNote": "At least 10 dead and six injured, according to Xinhua and local media. Police first said four dead, and the local government chairman said eight.",
    "unclear": "The death toll and who was behind the attack. The position on the map is approximate.",
    "addedAt": "2026-12-28T10:18:00Z"
   },
@@ -2808,10 +3362,15 @@
    "countryId": "356",
    "lat": 34.6,
    "lng": 75,
-   "killed": 9,
+   "killed": 25,
    "injured": 4,
    "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-30",
+     "name": "Reuters via 93.3 The Drive",
+     "url": "https://www.933thedrive.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/"
+    },
     {
      "date": "2026-12-27",
      "name": "National Herald",
@@ -2828,14 +3387,14 @@
      "url": "https://www.indiatvnews.com/jammu-and-kashmir/jammu-and-kashmir-ladakh-avalanches-drass-gurez-weather-forecast-flight-operations-live-updates-2026-12-27-1062948"
     }
    ],
-   "updatedAt": "2026-12-27T10:02:00Z",
+   "updatedAt": "2026-12-31T05:52:00Z",
    "type": "Avalanche",
    "country": "India",
    "place": "Gurez, Drass and Banihal, Jammu and Kashmir and Ladakh",
-   "title": "Avalanches and falling rock kill at least nine in northern India",
-   "summary": "Avalanches killed three people in Gurez and two near Drass, and a boulder hit a vehicle near Banihal and killed four. Roads are closed, and flights to Srinagar have been cancelled.",
-   "casualtyNote": "Nine dead according to several Indian media. National Herald first reported ten. The four injured were in the vehicle near Banihal.",
-   "unclear": "How many are missing. One report says one girl, another says nine people. Some of the deaths may have happened late on Friday. The dot is placed near Gurez.",
+   "title": "Heavy snow and avalanches kill at least 25 in Indian Kashmir",
+   "summary": "Avalanches have killed at least 21 people in the past week, and a boulder that hit a car killed four. More than 1,000 stranded people were rescued near Sonamarg.",
+   "casualtyNote": "At least 25 dead according to local authorities on 30 December. The four injured are from an earlier report about the vehicle near Banihal.",
+   "unclear": "How many are missing. Rescue teams are still searching. The dot is placed near Gurez.",
    "addedAt": "2026-12-27T10:02:00Z"
   },
   {
