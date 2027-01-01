@@ -1,6 +1,328 @@
 {
- "lastRun": "2026-12-31T05:52:00Z",
+ "lastRun": "2027-01-01T05:47:00Z",
  "items": [
+  {
+   "id": "2027-01-01-kenya-refugee-food",
+   "cat": "threat",
+   "date": "2027-01-01",
+   "countryId": "404",
+   "lat": 3.72,
+   "lng": 34.86,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Hunger",
+   "country": "Kenya",
+   "place": "Dadaab, Kakuma and Kalobeyei refugee camps",
+   "title": "Food aid for 625,000 refugees in Kenya may run out",
+   "summary": "The World Food Programme says lack of money could disrupt food aid from March, and that stocks could run out by April. Rations were already cut in November.",
+   "aggressor": "Lack of money for aid",
+   "target": "Refugees in Kenya",
+   "unclear": "Whether donors will give more. The date is when the warning was reported. The dot is placed at Kakuma.",
+   "addedAt": "2027-01-01T05:47:00Z",
+   "threat": "general",
+   "warnedBy": "WFP"
+  },
+  {
+   "id": "2026-12-31-unifil-mandate-ends",
+   "cat": "politics",
+   "date": "2026-12-31",
+   "countryId": "422",
+   "lat": 33.12,
+   "lng": 35.14,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169098"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Peacekeeping",
+   "country": "Lebanon",
+   "place": "Southern Lebanon",
+   "title": "UN peacekeepers begin leaving Lebanon after almost 50 years",
+   "summary": "The mandate of the UN force UNIFIL ended on 31 December, and its 7,500 peacekeepers start to withdraw on New Year’s Day. The force has been there since 1978.",
+   "unclear": "What will replace the force. Some tasks continue until the end of 2027.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-riyadh-tower-missile",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "682",
+   "lat": 24.71,
+   "lng": 46.67,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Reuters / Anadolu via The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648266/yemens-houthis-threaten-riyadh-commercial-tower-as-saudi-arabia-intercepts-missile"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Missile",
+   "country": "Saudi Arabia",
+   "place": "Riyadh",
+   "title": "Missile shot down after Houthis threaten tower in Riyadh",
+   "summary": "The Houthis told people to leave a 54-storey tower in the Saudi capital early on Thursday. The Saudi-led coalition says it then shot down a ballistic missile fired towards the Riyadh region.",
+   "aggressor": "The Houthis, according to the Saudi-led coalition",
+   "target": "Al Majdoul Tower, according to the Houthis",
+   "casualtyNote": "There were no immediate reports of casualties.",
+   "unclear": "Whether the missile was aimed at the tower. An AFP journalist heard an explosion in the city.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-red-sea-mines",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "887",
+   "lat": 15.8,
+   "lng": 41.9,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Critical Threats / ISW",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-31-2026-6b36e8c3f09b3"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "AP via HNGnews",
+     "url": "https://www.hngnews.com/nation_world/ap-news-in-brief-at-11-04-p-m-est/article_a62354f5-c29b-5329-a1de-6dffc2da94d3.html"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Sea mines",
+   "country": "Yemen",
+   "place": "Southern Red Sea",
+   "title": "Coalition says it removed 26 drifting mines from Red Sea",
+   "summary": "The Saudi-led coalition accuses the Houthis of laying mines in the southern Red Sea. One mine washed ashore in Saudi Arabia and was blown up by a soldier.",
+   "aggressor": "The Houthis, according to the Saudi-led coalition",
+   "target": "Ships in the Red Sea",
+   "unclear": "The Houthis have not acknowledged laying the mines. The position on the map is approximate.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-noshki-post-attack",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "586",
+   "lat": 29.55,
+   "lng": 66.02,
+   "killed": 18,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/international/militants-target-pakistani-troops-in-flashpoint-southwest-province-and-leave-18-soldiers-dead-enn27010100324"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Attack",
+   "country": "Pakistan",
+   "place": "Noshki district, Balochistan",
+   "title": "18 soldiers killed in attack on post in Pakistan",
+   "summary": "Militants armed with drones attacked a security post near the Afghan border on Thursday. Pakistan’s military says 18 soldiers and 23 militants were killed in the area.",
+   "aggressor": "Not established",
+   "target": "A security post",
+   "casualtyNote": "Pakistan’s military gives the figures. The 23 militants it says it killed are not included in the number.",
+   "unclear": "Who was behind the attack. The article mentions no claim of responsibility. The position on the map is approximate.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-kharkiv-car-truce",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "804",
+   "lat": 49.99,
+   "lng": 36.23,
+   "killed": 1,
+   "injured": 2,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kharkiv",
+   "title": "Teenager killed as drone hits car during New Year truce",
+   "summary": "A drone hit a civilian car in Kharkiv on Thursday and killed a teenager, the mayor says. The teenager’s father and sibling were injured.",
+   "aggressor": "Russia, according to the mayor",
+   "target": "A civilian car",
+   "casualtyNote": "According to the mayor of Kharkiv.",
+   "unclear": "ABC News (Australia) says the person killed was the driver. The articles have no Russian statement about this attack.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-gedaref-hotel-strike",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "729",
+   "lat": 14.03,
+   "lng": 35.38,
+   "killed": 3,
+   "injured": 18,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169098"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Attack",
+   "country": "Sudan",
+   "place": "Gedaref",
+   "title": "Drone hits hotel in Sudan, Al Jazeera cameraman among three killed",
+   "summary": "A drone struck a hotel in the eastern city of Gedaref on Thursday. The UN human rights chief condemned the attack.",
+   "aggressor": "RSF, according to Sudanese military sources and the governor of Gedaref",
+   "target": "A hotel",
+   "casualtyNote": "The cameraman and two other civilians were killed and 18 people wounded, according to the Sudan Doctors Network. The UN says at least two others were killed.",
+   "unclear": "Whether the journalists were the target, as an army source suggests. Sudan says the drone was launched from Ethiopia. The article has no comment from the RSF or Ethiopia on this attack; Ethiopia has earlier denied letting its territory be used.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-gaza-halawa-mawasi",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "275",
+   "lat": 31.53,
+   "lng": 34.5,
+   "killed": 2,
+   "injured": 10,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Palestinian Information Center",
+     "url": "https://english.palinfo.com/news/2026/12/31/376466/"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Attack",
+   "country": "Palestine",
+   "place": "Jabalia and al-Mawasi, Gaza",
+   "title": "Woman and six-year-old child reported killed in Gaza",
+   "summary": "A woman was killed when tents for displaced people were hit near Jabalia, and a child was shot in al-Mawasi, according to Palestinian media.",
+   "aggressor": "Israel, according to the Palestinian Information Center",
+   "casualtyNote": "The figures come from the Palestinian Information Center. At least 10 were injured near Jabalia, and others were injured elsewhere in Gaza.",
+   "unclear": "The article has no Israeli statement about these attacks.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-eastern-turkey-bus-crash",
+   "cat": "incident",
+   "date": "2026-12-31",
+   "countryId": "792",
+   "lat": 39,
+   "lng": 40.5,
+   "killed": 23,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via HNGnews",
+     "url": "https://www.hngnews.com/nation_world/ap-news-in-brief-at-11-04-p-m-est/article_a62354f5-c29b-5329-a1de-6dffc2da94d3.html"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Accident",
+   "country": "Turkey",
+   "place": "Eastern Turkey",
+   "title": "Tour bus crash kills 23 in Turkey",
+   "summary": "A tour bus crashed in the east of the country, killing 23 people.",
+   "casualtyNote": "The figure was reported by AP.",
+   "unclear": "The cause, and how many were injured. The position on the map is approximate.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-eastern-congo-humanitarian-pause",
+   "cat": "good",
+   "date": "2026-12-31",
+   "countryId": "180",
+   "lat": -1.68,
+   "lng": 29.22,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Truce",
+   "country": "DR Congo",
+   "place": "North Kivu and South Kivu",
+   "title": "Month-long pause in fighting agreed in eastern DR Congo",
+   "summary": "The government and the rebel alliance FRN, which includes M23, agreed in Qatar to stop fighting for a month from Thursday evening. The pause is meant to let aid through and help contain Ebola.",
+   "unclear": "Whether it will hold. Earlier attempts to stop the fighting have not lasted. The pause does not cover Ituri, the province with the most Ebola cases.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-dnipropetrovsk-night",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "804",
+   "lat": 48.46,
+   "lng": 35.05,
+   "killed": 1,
+   "injured": 1,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Dnipropetrovsk region",
+   "title": "One killed overnight in Dnipropetrovsk region",
+   "summary": "One person was killed and a woman was taken to hospital overnight into Thursday, the regional governor says.",
+   "aggressor": "Russia, according to the regional governor",
+   "casualtyNote": "According to the regional governor.",
+   "unclear": "Where in the region it happened, and whether it was after the truce began late on Wednesday. The position on the map is approximate.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
   {
    "id": "2026-12-31-diffa-mahamid-expulsion",
    "cat": "politics",
@@ -26,6 +348,222 @@
    "target": "The Mahamid community",
    "unclear": "What happens to those who stay. The government accuses the community of helping armed groups. Mahamid leaders have appealed, and an African Union rights body has asked Niger to stop.",
    "addedAt": "2026-12-31T05:52:00Z"
+  },
+  {
+   "id": "2026-12-31-beirut-grenade",
+   "cat": "politics",
+   "date": "2026-12-31",
+   "countryId": "422",
+   "lat": 33.87,
+   "lng": 35.5,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via HNGnews",
+     "url": "https://www.hngnews.com/nation_world/ap-news-in-brief-at-11-04-p-m-est/article_a62354f5-c29b-5329-a1de-6dffc2da94d3.html"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Critical Threats / ISW",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-31-2026-6b36e8c3f09b3"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Protest",
+   "country": "Lebanon",
+   "place": "Beirut",
+   "title": "Soldiers injured by grenade during road blockades in Beirut",
+   "summary": "Hezbollah supporters blocked roads in the city on Thursday night, and a grenade was thrown at government forces, AP reports. Several troops were injured.",
+   "aggressor": "Hezbollah supporters, according to AP",
+   "target": "Government forces",
+   "casualtyNote": "AP says several troops were injured, without a number.",
+   "unclear": "Who threw the grenade.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-beijing-xi-taiwan",
+   "cat": "politics",
+   "date": "2026-12-31",
+   "countryId": "156",
+   "lat": 39.9,
+   "lng": 116.4,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870437"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Statement",
+   "country": "China",
+   "place": "Beijing",
+   "title": "Xi uses softer tone on Taiwan in New Year address",
+   "summary": "China’s president urged people in Taiwan to promote peaceful ties and “reunification”. Taiwan’s president says Taiwan is determined to keep peace through strength.",
+   "unclear": "Whether the softer tone means a change of policy. It came after President Trump referred to Taiwan as part of China.",
+   "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-29-prisoner-exchange-agreed",
+   "cat": "good",
+   "date": "2026-12-31",
+   "countryId": "112",
+   "lat": 53.9,
+   "lng": 27.57,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Reuters via DD India",
+     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-on-news-years-eve"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Prisoners",
+   "country": "Belarus",
+   "place": "Belarus",
+   "title": "1,400 prisoners of war freed around New Year",
+   "summary": "Russia and Ukraine each released 350 prisoners on Wednesday and another 350 on Thursday, with help from the US and the United Arab Emirates.",
+   "unclear": "A further swap is planned for about 7 January, with about 500 Ukrainians expected home. The dot is placed at Minsk because President Trump said the release would be in Belarus.",
+   "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-25-us-iran-warning",
+   "cat": "threat",
+   "date": "2026-12-31",
+   "countryId": "364",
+   "lat": 35.69,
+   "lng": 51.39,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "SBS News (South Korea)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919129"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Statement",
+   "country": "Iran",
+   "place": "Tehran",
+   "title": "Trump considers new strikes on Iran",
+   "summary": "President Trump has discussed new airstrikes with his advisers but says “nothing imminent” is planned. Iran warns of an “immediate and unlimited response” to any attack.",
+   "aggressor": "United States",
+   "target": "Iran",
+   "unclear": "Whether the US will attack. A US official told Axios that Trump has not decided. Qatar and Oman are trying to mediate.",
+   "fromId": "840",
+   "fromLat": 38.9,
+   "fromLng": -77.04,
+   "addedAt": "2026-12-25T21:53:47Z",
+   "threat": "direct",
+   "warnedBy": "The US president"
+  },
+  {
+   "id": "2026-12-24-us-cuba",
+   "cat": "threat",
+   "date": "2026-12-31",
+   "countryId": "192",
+   "lat": 23.11,
+   "lng": -82.37,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "AP via HNGnews",
+     "url": "https://www.hngnews.com/nation_world/ap-news-in-brief-at-11-04-p-m-est/article_a62354f5-c29b-5329-a1de-6dffc2da94d3.html"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "AFP via The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/cuba-us-military-strikes"
+    },
+    {
+     "date": "2026-12-28",
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Statement",
+   "country": "Cuba",
+   "place": "Havana",
+   "title": "Trump threatens Cuba with “overwhelming force”",
+   "summary": "President Trump says the US is “not finished” and will use overwhelming force if Cuba strikes back or refuses to negotiate. Cuba says a serious dialogue is possible if the US respects it and international law.",
+   "aggressor": "United States",
+   "target": "Cuba",
+   "unclear": "Whether there will be more strikes, and whether the two countries are really talking. Trump speaks of “very good talks”, while Cuba’s deputy foreign minister said on Wednesday that there was no negotiation.",
+   "fromId": "840",
+   "fromLat": 38.9,
+   "fromLng": -77.04,
+   "addedAt": "2026-12-25T20:59:07Z",
+   "threat": "direct",
+   "warnedBy": "The US president"
+  },
+  {
+   "id": "2026-12-30-us-chinese-vehicles-law",
+   "cat": "politics",
+   "date": "2026-12-30",
+   "countryId": "840",
+   "lat": 38.9,
+   "lng": -77.04,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Law",
+   "country": "United States",
+   "place": "Washington",
+   "title": "US law bans most Chinese cars",
+   "summary": "President Trump signed a law that largely bans internet-connected vehicles and vehicle technology from China and other countries the US calls adversaries. China “firmly rejects” it.",
+   "unclear": "The ban expires after 15 years unless the US decides to keep it.",
+   "addedAt": "2027-01-01T05:47:00Z"
   },
   {
    "id": "2026-12-30-uae-copilot-trial",
@@ -240,28 +778,34 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2027-01-01",
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
+    },
+    {
      "date": "2026-12-31",
      "name": "Reuters via DD India",
      "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
-    },
-    {
-     "date": "2026-12-31",
-     "name": "The Nation (Pakistan)",
-     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
-    },
-    {
-     "date": "2026-12-30",
-     "name": "The Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
     }
    ],
-   "updatedAt": "2026-12-31T05:52:00Z",
+   "updatedAt": "2027-01-01T05:47:00Z",
    "type": "Truce",
    "country": "Ukraine",
    "place": "Ukraine and Russia",
-   "title": "New Year truce begins between Russia and Ukraine",
-   "summary": "A two-day truce arranged with US help began late on Wednesday and is due to last until the end of New Year’s Day. No immediate violations were reported.",
-   "unclear": "Whether it will hold. Both sides reported hundreds of small violations during the Christmas truce. A third truce is planned for Orthodox Christmas on 6 and 7 January.",
+   "title": "New Year truce appears to hold despite violations",
+   "summary": "A two-day truce arranged with US help began late on Wednesday and is due to last until late on New Year’s Day. Both sides accuse each other of breaking it, mostly with drones near the front.",
+   "casualtyNote": "Ukraine’s army says three civilians have been killed and 11 wounded since the truce began.",
+   "unclear": "How many violations there have been. Ukraine counts 3,940 by Russia, and Russia counts 420 by Ukraine. Another truce is planned for Orthodox Christmas, around 6 to 8 January.",
    "addedAt": "2026-12-31T05:52:00Z"
   },
   {
@@ -271,10 +815,15 @@
    "countryId": "643",
    "lat": 51.66,
    "lng": 35.26,
-   "killed": 18,
+   "killed": 23,
    "injured": 40,
    "certainty": "Claimed by one side",
    "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+    },
     {
      "date": "2026-12-31",
      "name": "Reuters via DD India",
@@ -291,15 +840,15 @@
      "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
     }
    ],
-   "updatedAt": "2026-12-31T05:52:00Z",
+   "updatedAt": "2027-01-01T05:47:00Z",
    "type": "Attack",
    "country": "Russia",
    "place": "Lgov, Kursk region",
-   "title": "18 reported killed in drone attack on Russian town",
+   "title": "23 reported killed in drone attack on Russian town",
    "summary": "A drone attack hit a grocery store and a police station in Lgov hours before the New Year truce, the regional governor says. Nearly 35,000 customers lost power.",
    "aggressor": "Ukraine, according to the regional governor",
    "target": "A shop, a police station and an energy facility",
-   "casualtyNote": "The regional governor’s figures. He first reported 10 dead, then 15 and later 18. Two police officers are among the dead or injured.",
+   "casualtyNote": "Russia now says 23 were killed. The regional governor earlier reported 18 dead and 40 injured. Two police officers are among the dead or injured.",
    "unclear": "What the target was. Ukraine had not commented.",
    "addedAt": "2026-12-31T05:52:00Z"
   },
@@ -383,6 +932,35 @@
    "casualtyNote": "No injuries among the miners are reported.",
    "unclear": "The articles have no Russian statement about this strike.",
    "addedAt": "2026-12-30T05:47:00Z"
+  },
+  {
+   "id": "2026-12-30-kherson-region-attacks",
+   "cat": "war",
+   "date": "2026-12-30",
+   "countryId": "804",
+   "lat": 46.64,
+   "lng": 32.61,
+   "killed": 1,
+   "injured": 16,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Kherson region",
+   "title": "One killed and 16 injured in Kherson region",
+   "summary": "Artillery and drones hit homes and critical infrastructure over the past day, the regional governor said on Thursday. A child is among the injured.",
+   "aggressor": "Russia, according to the regional governor",
+   "target": "Homes and critical infrastructure",
+   "casualtyNote": "According to the regional governor.",
+   "unclear": "The figures cover about a day up to Thursday morning, so it is not clear whether some of the attacks came after the truce began.",
+   "addedAt": "2027-01-01T05:47:00Z"
   },
   {
    "id": "2026-12-30-kharkiv-blackout",
@@ -597,23 +1175,28 @@
    "countryId": "192",
    "lat": 23.13,
    "lng": -82.38,
-   "certainty": "Likely",
+   "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2026-12-31",
+     "name": "AP via HNGnews",
+     "url": "https://www.hngnews.com/nation_world/ap-news-in-brief-at-11-04-p-m-est/article_a62354f5-c29b-5329-a1de-6dffc2da94d3.html"
+    },
     {
      "date": "2026-12-31",
      "name": "AFP via The Korea Times",
      "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
     }
    ],
-   "updatedAt": "2026-12-31T05:52:00Z",
+   "updatedAt": "2027-01-01T05:47:00Z",
    "type": "Arrests",
    "country": "Cuba",
    "place": "Havana",
    "title": "Opposition figures detained in Cuba after US strike",
-   "summary": "At least seven opposition figures have been detained since Monday’s strike, Cuban rights groups say. Amnesty International calls for their release.",
+   "summary": "At least seven activists and religious leaders have been detained since Monday’s strike. One opposition leader was moved to house arrest after 57 hours. Amnesty International calls for the release of those detained.",
    "aggressor": "Cuba’s authorities, according to Cuban rights groups",
    "target": "Opposition figures",
-   "unclear": "Why they were detained. The article has no comment from Cuba’s government on the arrests.",
+   "unclear": "What will happen to the others. The authorities accuse the opposition leader of “incitement to commit a crime”. Cuba denies holding political prisoners.",
    "addedAt": "2026-12-31T05:52:00Z"
   },
   {
@@ -676,99 +1259,69 @@
    "addedAt": "2026-12-31T05:52:00Z"
   },
   {
-   "id": "2026-12-29-prisoner-exchange-agreed",
-   "cat": "good",
+   "id": "2026-12-30-abidin-incursion",
+   "cat": "war",
    "date": "2026-12-30",
-   "countryId": "112",
-   "lat": 53.9,
-   "lng": 27.57,
-   "certainty": "Confirmed",
+   "countryId": "760",
+   "lat": 32.75,
+   "lng": 35.86,
+   "certainty": "Likely",
    "sources": [
     {
      "date": "2026-12-31",
-     "name": "Reuters via DD India",
-     "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
+     "name": "L’Orient Today",
+     "url": "https://today.lorientlejour.com/article/1559310/syria-says-israeli-forces-carry-out-incursion-in-south.html"
     },
     {
      "date": "2026-12-31",
-     "name": "The Nation (Pakistan)",
-     "url": "https://www.nation.com.pk/31-Dec-2026/russia-ukraine-carry-deadly-strikes-ahead-new-year-ceasefire"
-    },
-    {
-     "date": "2026-12-29",
-     "name": "Cyprus Mail",
-     "url": "https://cyprus-mail.com/2026/12/29/russia-ukraine-to-exchange-1400-prisoners-of-war-on-news-years-eve"
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
     }
    ],
-   "updatedAt": "2026-12-31T05:52:00Z",
-   "type": "Prisoners",
-   "country": "Belarus",
-   "place": "Belarus",
-   "title": "700 prisoners of war freed just before New Year truce",
-   "summary": "Russia and Ukraine each released 350 prisoners on Wednesday. The same number is expected again, as the last part of the largest swap of the war.",
-   "unclear": "Whether the second half has been carried out. A Ukrainian negotiator says 500 more from each side will be exchanged in early January. The dot is placed at Minsk because President Trump said the release would be in Belarus.",
-   "addedAt": "2026-12-30T05:47:00Z"
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Incursion",
+   "country": "Syria",
+   "place": "Abidin, Daraa province",
+   "title": "Israeli forces enter village in southern Syria",
+   "summary": "Syrian state TV says Israeli forces took two people and that shells landed near the village late on Wednesday. Israel says its soldiers came under fire.",
+   "aggressor": "Israel, according to Syrian state TV",
+   "casualtyNote": "Syrian state TV first reported one person killed and later said this was incorrect. Israel reports no injured soldiers.",
+   "unclear": "Who fired at the Israeli soldiers, and whether anyone was injured. The position on the map is approximate.",
+   "addedAt": "2027-01-01T05:47:00Z"
   },
   {
-   "id": "2026-12-24-us-cuba",
-   "cat": "threat",
+   "id": "2026-12-28-somalia-remittance-ban",
+   "cat": "politics",
    "date": "2026-12-30",
-   "countryId": "192",
-   "lat": 23.11,
-   "lng": -82.37,
+   "countryId": "706",
+   "lat": 2.04,
+   "lng": 45.34,
    "certainty": "Confirmed",
    "sources": [
     {
      "date": "2026-12-31",
-     "name": "AFP via The Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261231/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
     },
     {
      "date": "2026-12-28",
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/cuba-says-wont-be-intimidated-talks-us-after-strike"
-    },
-    {
-     "date": "2026-12-29",
-     "name": "The Standard (Hong Kong)",
-     "url": "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026"
+     "name": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-28-2026/"
     },
     {
      "date": "2026-12-28",
-     "name": "Transcript, The Singju Post",
-     "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "CBS News",
-     "url": "https://cbsnews.com/news/cuba-us-military-strikes"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+     "name": "allAfrica",
+     "url": "https://allafrica.com/stories/202612280118.html"
     }
    ],
-   "updatedAt": "2026-12-31T05:52:00Z",
-   "type": "Statement",
-   "country": "Cuba",
-   "place": "Havana",
-   "title": "Trump warns of more attacks on Cuba",
-   "summary": "President Trump warns of further attacks and says he expects communist rule in Cuba to end. Cuba’s president says his country will not “kneel” or surrender.",
-   "aggressor": "United States",
-   "target": "Cuba",
-   "unclear": "Whether there will be more strikes, and whether the two countries are talking. Trump says Secretary of State Rubio has had “extremely good talks”, while Cuba has denied any talks.",
-   "fromId": "840",
-   "fromLat": 38.9,
-   "fromLng": -77.04,
-   "addedAt": "2026-12-25T20:59:07Z",
-   "threat": "direct",
-   "warnedBy": "The US president"
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Sanctions",
+   "country": "Somalia",
+   "place": "Mogadishu",
+   "title": "Trump bans money transfers from the US to Somalia",
+   "summary": "The US president signed an order banning people in the US and Americans abroad from sending money to Somalia. Money from abroad was worth 3.13 billion dollars in 2025, about a quarter of the economy.",
+   "unclear": "How much of the money comes from the US. Trump says it helps fund al-Shabaab, without giving specific evidence. Humanitarian aid is exempt, and commercial transfers are allowed until 3 March.",
+   "addedAt": "2026-12-29T05:46:00Z"
   },
   {
    "id": "2026-12-29-zaporizhzhia-morning",
@@ -1168,35 +1721,6 @@
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
-   "id": "2026-12-28-somalia-remittance-ban",
-   "cat": "politics",
-   "date": "2026-12-28",
-   "countryId": "706",
-   "lat": 2.04,
-   "lng": 45.34,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-28",
-     "name": "Havana Times",
-     "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-28-2026/"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "allAfrica",
-     "url": "https://allafrica.com/stories/202612280118.html"
-    }
-   ],
-   "updatedAt": "2026-12-29T05:46:00Z",
-   "type": "Sanctions",
-   "country": "Somalia",
-   "place": "Mogadishu",
-   "title": "Trump says he will ban money transfers to Somalia",
-   "summary": "The US president says he will sign an order that stops people in the US from sending money to Somalia. Money sent home from abroad is worth about 2 billion dollars a year, roughly a quarter of the economy.",
-   "unclear": "When the order will be signed. The 2 billion dollars covers transfers in total, not only from the US. The date is the day it was reported.",
-   "addedAt": "2026-12-29T05:46:00Z"
-  },
-  {
    "id": "2026-12-28-smolensk-plant",
    "cat": "war",
    "date": "2026-12-28",
@@ -1433,6 +1957,33 @@
    "casualtyNote": "At least two dead and six missing. Three people were rescued and taken to hospital, and one man is seriously injured.",
    "unclear": "How the explosion happened. Police had not yet questioned the seriously injured man.",
    "addedAt": "2026-12-29T05:46:00Z"
+  },
+  {
+   "id": "2026-12-28-lapai-truck-crash",
+   "cat": "incident",
+   "date": "2026-12-28",
+   "countryId": "566",
+   "lat": 9.1,
+   "lng": 6.75,
+   "killed": 41,
+   "injured": 70,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2026-12-29",
+     "name": "Reuters via TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-29-truck-crash-kills-at-least-41-injures-more-than-70-in-nigeria/"
+    }
+   ],
+   "updatedAt": "2027-01-01T05:47:00Z",
+   "type": "Accident",
+   "country": "Nigeria",
+   "place": "Lapai-Lambata road, Niger State",
+   "title": "Truck crash kills at least 41 in Nigeria",
+   "summary": "A truck carrying more than 100 people crashed on Monday. Early findings suggest the driver was speeding and lost control.",
+   "casualtyNote": "At least 41 killed and more than 70 injured, according to the Federal Road Safety Corps.",
+   "unclear": "The position on the map is approximate.",
+   "addedAt": "2027-01-01T05:47:00Z"
   },
   {
    "id": "2026-12-28-kyiv-197-drones",
@@ -1921,47 +2472,6 @@
    "casualtyNote": "17 people were injured in clashes near Benapole overnight, according to The Tribune. Deaths in the unrest across the country are recorded separately.",
    "unclear": "When she will try again. Hasina rejects the charges against her.",
    "addedAt": "2026-12-27T08:53:30Z"
-  },
-  {
-   "id": "2026-12-25-us-iran-warning",
-   "cat": "threat",
-   "date": "2026-12-28",
-   "countryId": "364",
-   "lat": 35.69,
-   "lng": 51.39,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-29",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
-    },
-    {
-     "date": "2026-12-28",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-as-yemen-strike-kills-18-1.500797774"
-    },
-    {
-     "date": "2026-12-25",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-    }
-   ],
-   "updatedAt": "2026-12-29T05:46:00Z",
-   "type": "Statement",
-   "country": "Iran",
-   "place": "Tehran",
-   "title": "Trump warns Iran again",
-   "summary": "President Trump claims “total control” of the Strait of Hormuz and says Iran is in its “final period”. Iran says it will not negotiate unless the US lifts its sanctions and blockade.",
-   "aggressor": "United States",
-   "target": "Iran",
-   "unclear": "Whether there will be talks. Iran says it received a US message about direct talks about three weeks ago.",
-   "fromId": "840",
-   "fromLat": 38.9,
-   "fromLng": -77.04,
-   "addedAt": "2026-12-25T21:53:47Z",
-   "threat": "direct",
-   "warnedBy": "The US president"
   },
   {
    "id": "2026-12-27-zaporizhzhia-night",
@@ -6374,6 +6884,11 @@
    "certainty": "Likely",
    "sources": [
     {
+     "date": "2026-12-31",
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169098"
+    },
+    {
      "date": "2026-12-28",
      "name": "Club of Mozambique / AIM",
      "url": "https://clubofmozambique.com/news/at-least-34-people-have-reportedly-been-found-beheaded-and-another-16-remain-missing-following-an-armed-raid-on-a-church-in-manlia-nipepe-district-in-the-northern-province-of-niassa/"
@@ -6384,12 +6899,12 @@
      "url": "https://www.latintimes.com/mozambique-chapel-raid-death-toll-dispute-603493"
     }
    ],
-   "updatedAt": "2026-12-28T10:18:00Z",
+   "updatedAt": "2027-01-01T05:47:00Z",
    "type": "Attack",
    "country": "Mozambique",
    "place": "Manlia, Nipepe district, Niassa",
    "title": "Attack on church in Mozambique reported to kill 34",
-   "summary": "Armed men raided a church in the north of the country and took about 50 people, according to the bishop of Pemba. At least 34 people were later reported found dead, and 16 are missing.",
+   "summary": "Armed men raided a church in the north of the country and took about 50 people, according to the bishop of Pemba. At least 34 people were later reported found dead, and 16 are missing. More than 5,900 people have fled in Niassa province, the UN says.",
    "aggressor": "Insurgents, according to police. No group has been named.",
    "target": "Worshippers at a church",
    "casualtyNote": "The figure of 34 comes from the newspaper O País, quoted by the news agency AIM. An archbishop says 32. Police have confirmed the attack but not the death toll.",
