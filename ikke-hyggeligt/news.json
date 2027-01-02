@@ -1,6 +1,704 @@
 {
- "lastRun": "2027-01-01T05:47:00Z",
+ "lastRun": "2027-01-02T05:47:00Z",
  "items": [
+  {
+   "id": "2027-01-02-us-democrats-iran-war",
+   "cat": "politics",
+   "date": "2027-01-02",
+   "countryId": "840",
+   "lat": 38.89,
+   "lng": -77.01,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Congress",
+   "country": "United States",
+   "place": "Washington",
+   "title": "US Democrats promise vote to end war with Iran",
+   "summary": "Incoming House speaker Hakeem Jeffries says Democrats will act within the first 100 hours of the new Congress, which starts on Sunday. They take control of both chambers.",
+   "unclear": "Whether a law could take effect if the president opposes it.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-uae-missile-alert",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "784",
+   "lat": 25.2,
+   "lng": 55.27,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/iranian-retaliation-spreads-across-gulf"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Missiles",
+   "country": "United Arab Emirates",
+   "place": "Dubai and Abu Dhabi",
+   "title": "People told to seek shelter in Dubai and Abu Dhabi",
+   "summary": "The defence ministry says air defences stopped an aerial threat early on Saturday. Part of the airspace was closed for a time, and flights from Dubai were delayed or cancelled.",
+   "aggressor": "Not established",
+   "target": "The United Arab Emirates, according to its defence ministry",
+   "casualtyNote": "No casualties were reported in early statements.",
+   "unclear": "The ministry did not say where the threat came from. It came while Iran was firing missiles at other countries in the region.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-sumy-apartment",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "804",
+   "lat": 50.91,
+   "lng": 34.8,
+   "injured": 11,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Daily News (Ukraine)",
+     "url": "https://daily.com.ua/partners-news/u-sumah-pislya-rosiiskogo-udaru-po-bagatopoverhivci-vryatuvaly-54-lyudyny-sered-postrajdalyh-ie-dity/"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "ZN.ua",
+     "url": "https://zn.ua/ukr/war/vijska-rf-vluchili-v-bahatokvartirnij-zhitlovij-budinok-u-sumakh-je-postrazhdali.html"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "24 Kanal",
+     "url": "https://24tv.ua/vibuhi-kiyevi-2-sichnya-shho-vidomo-pro-ataku-reaktivnih-bpla_n3237406"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Strike",
+   "country": "Ukraine",
+   "place": "Sumy",
+   "title": "Apartment building hit in Sumy, 11 injured",
+   "summary": "A nine-storey building was hit in the night after the New Year truce ended. Rescuers brought out 54 people, including five children.",
+   "aggressor": "Russia, according to the regional governor",
+   "target": "An apartment building",
+   "casualtyNote": "Early figures give 11 injured, two of them children. Local authorities first said three.",
+   "unclear": "Which weapon was used. The articles have no Russian statement about the attack.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-qatar-air-attack",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "634",
+   "lat": 25.29,
+   "lng": 51.53,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Egyptian Streets",
+     "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Air attack",
+   "country": "Qatar",
+   "place": "Qatar",
+   "title": "Qatar says it is stopping attacks from the air",
+   "summary": "Qatar says its armed forces were intercepting hostile aerial attacks. The US now advises its citizens not to travel there.",
+   "aggressor": "Iran, according to media reports",
+   "target": "Qatar",
+   "casualtyNote": "No casualties were reported in early statements.",
+   "unclear": "What was used in the attack and what it was aimed at. The dot is placed at Doha.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-mashhad-strikes",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "364",
+   "lat": 36.3,
+   "lng": 59.6,
+   "killed": 2,
+   "injured": 20,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "Press TV (Iranian state media)",
+     "url": "https://www.presstv.co.uk/Detail/2027/01/01/784617/iranian-armed-forces-begin-retaliatory-strikes-after-explosions-across-iran-reports"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Airstrike",
+   "country": "Iran",
+   "place": "Mashhad",
+   "title": "Two reported killed in strikes on Mashhad",
+   "summary": "Residential buildings were hit in Iran’s second-largest city. Axios reports that Israel tried to kill Supreme Leader Mojtaba Khamenei there.",
+   "aggressor": "Israel, according to unnamed officials quoted by Axios",
+   "target": "Iran’s supreme leader, according to unnamed officials",
+   "casualtyNote": "According to the Iranian news agency Fars. Iran’s Medical Council says four other children are in critical condition.",
+   "unclear": "Whether Khamenei was there and whether he survived. Neither Israel nor the US had confirmed the attempt.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-kyiv-jet-drones",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "804",
+   "lat": 50.45,
+   "lng": 30.52,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "24 Kanal",
+     "url": "https://24tv.ua/vibuhi-kiyevi-2-sichnya-shho-vidomo-pro-ataku-reaktivnih-bpla_n3237406"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Drones",
+   "country": "Ukraine",
+   "place": "Kyiv",
+   "title": "Drones sent at Kyiv after New Year truce ends",
+   "summary": "Explosions were heard in the capital early on Saturday as air defences fired at fast jet-powered drones.",
+   "aggressor": "Russia, according to Ukraine’s military",
+   "target": "Kyiv",
+   "casualtyNote": "No casualties or damage had been reported in Kyiv when the article was published.",
+   "unclear": "How many drones were used and whether anything was hit.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-kuwait-missiles",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "414",
+   "lat": 29.37,
+   "lng": 47.98,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/iranian-retaliation-spreads-across-gulf"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Missiles",
+   "country": "Kuwait",
+   "place": "Kuwait",
+   "title": "Kuwait’s air defences respond to Iranian missiles",
+   "summary": "Sirens sounded as the military warned of incoming missiles. It says explosions may come from missiles being shot down.",
+   "aggressor": "Iran, according to Kuwait’s state news agency",
+   "target": "Kuwait",
+   "casualtyNote": "No casualties were reported in early statements.",
+   "unclear": "How many missiles there were and what they were aimed at.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-jordan-missiles",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "400",
+   "lat": 31.95,
+   "lng": 35.93,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Egyptian Streets",
+     "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/iranian-retaliation-spreads-across-gulf"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Missiles",
+   "country": "Jordan",
+   "place": "Jordanian airspace",
+   "title": "Jordan shoots down seven Iranian missiles",
+   "summary": "Jordan’s military says it destroyed seven ballistic missiles launched from Iran. The US Embassy in Amman told its staff to seek shelter.",
+   "aggressor": "Iran, according to Jordan’s military",
+   "casualtyNote": "No casualties were reported in early statements.",
+   "unclear": "Whether the missiles were aimed at Jordan or only passed through its airspace. The dot is placed at Amman.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-israel-iranian-missiles",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "376",
+   "lat": 32.08,
+   "lng": 34.78,
+   "injured": 17,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Egyptian Streets",
+     "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Missiles",
+   "country": "Israel",
+   "place": "Central Israel and Jerusalem",
+   "title": "Iran fires missiles at Israel",
+   "summary": "Sirens sounded across the country and missiles were shot down over Tel Aviv and Jerusalem. Israel has closed its airspace, schools and many workplaces.",
+   "aggressor": "Iran, according to both sides",
+   "target": "Israel",
+   "casualtyNote": "The ambulance service says 17 people were taken to hospital with minor injuries from running to shelters. Another 23 were treated on the spot.",
+   "unclear": "How many missiles were fired, and whether any hit their targets.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-iran-us-israel-strikes",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "364",
+   "lat": 35.69,
+   "lng": 51.39,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Egyptian Streets",
+     "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "Press TV (Iranian state media)",
+     "url": "https://www.presstv.co.uk/Detail/2027/01/01/784617/iranian-armed-forces-begin-retaliatory-strikes-after-explosions-across-iran-reports"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Airstrikes",
+   "country": "Iran",
+   "place": "Tehran and other cities",
+   "title": "US and Israel launch major new attack on Iran",
+   "summary": "Explosions were reported in Tehran, Isfahan, Mashhad and other cities early on Saturday. Israel says the first strikes hit commanders, missile sites and air defences, and both countries say the attack continues.",
+   "aggressor": "The United States and Israel, which both confirm the attack",
+   "target": "Iranian leaders, missile launch sites and air defences",
+   "casualtyNote": "Iranian media report at least six civilians killed, in Bandar Abbas and Mashhad. These are shown as separate events. There is no total for the whole country.",
+   "unclear": "Whether Supreme Leader Mojtaba Khamenei survived. President Trump says the strikes hit a meeting he was believed to attend. Iranian media report that Saeed Jalili and Ali Bagheri Kani, both former nuclear negotiators, were killed. The Iranian Red Crescent says places in 27 of 31 provinces were hit.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-bandar-abbas-homes",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "364",
+   "lat": 27.18,
+   "lng": 56.27,
+   "killed": 4,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "Press TV (Iranian state media)",
+     "url": "https://www.presstv.co.uk/Detail/2027/01/01/784617/iranian-armed-forces-begin-retaliatory-strikes-after-explosions-across-iran-reports"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Egyptian Streets",
+     "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Airstrike",
+   "country": "Iran",
+   "place": "Bandar Abbas",
+   "title": "Four civilians reported killed in Bandar Abbas",
+   "summary": "Two women, a girl and a teenage boy were found dead after a residential area was hit, according to the deputy governor.",
+   "aggressor": "The United States and Israel, according to Iranian state media",
+   "target": "A residential area, according to Iranian state media",
+   "casualtyNote": "According to the deputy governor of Hormozgan province. Iranian state TV says a baby was among the dead.",
+   "unclear": "What the strike was aimed at, and which of the two countries carried it out.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-bahrain-air-attack",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "048",
+   "lat": 26.23,
+   "lng": 50.59,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Egyptian Streets",
+     "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/iranian-retaliation-spreads-across-gulf"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Air attack",
+   "country": "Bahrain",
+   "place": "Bahrain",
+   "title": "Bahrain reports stopping Iranian attacks",
+   "summary": "Bahrain says it intercepted attacks from the air. The US Embassy told its staff to take shelter.",
+   "aggressor": "Iran, according to Bahrain",
+   "target": "Bahrain",
+   "casualtyNote": "No casualties were reported in early statements.",
+   "unclear": "What was used in the attack and what it was aimed at. The dot is placed at Manama.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-02-al-kharj-missiles",
+   "cat": "war",
+   "date": "2027-01-02",
+   "countryId": "682",
+   "lat": 24.15,
+   "lng": 47.31,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/iranian-retaliation-spreads-across-gulf"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Missiles",
+   "country": "Saudi Arabia",
+   "place": "Al-Kharj",
+   "title": "Saudi Arabia shoots down five missiles from Iran",
+   "summary": "The defence ministry says five ballistic missiles were fired towards the Al-Kharj area. Saudi Arabia calls for de-escalation and says it has the right to respond.",
+   "aggressor": "Iran, according to the Saudi defence ministry",
+   "target": "Al-Kharj area",
+   "casualtyNote": "No casualties were reported in early statements.",
+   "unclear": "What exactly the missiles were aimed at.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2026-12-25-us-iran-warning",
+   "cat": "threat",
+   "date": "2027-01-02",
+   "countryId": "364",
+   "lat": 35.69,
+   "lng": 51.39,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "SBS News (South Korea)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919129"
+    },
+    {
+     "date": "2026-12-29",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Statement",
+   "country": "Iran",
+   "place": "Tehran",
+   "title": "Trump threatens Iran’s energy sites after new strikes",
+   "summary": "President Trump says Iran’s energy sector will be hit if Iran attacks energy sites in the region. The US and Israel began a new attack on Iran early on Saturday.",
+   "aggressor": "United States",
+   "target": "Iran’s energy sector",
+   "unclear": "How long the attack will last. Trump had said on Thursday that “nothing imminent” was planned.",
+   "fromId": "840",
+   "fromLat": 38.9,
+   "fromLng": -77.04,
+   "addedAt": "2026-12-25T21:53:47Z",
+   "threat": "direct",
+   "warnedBy": "The US president"
+  },
+  {
+   "id": "2026-12-25-iran-energy-warning",
+   "cat": "threat",
+   "date": "2027-01-02",
+   "countryId": "784",
+   "lat": 25.6,
+   "lng": 53.2,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Egyptian Streets",
+     "url": "https://egyptianstreets.com/2027/01/02/us-israel-strikes-iran-egypt-foreign-minister-tehran-flights/"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Statement",
+   "country": "United Arab Emirates",
+   "place": "The Gulf",
+   "title": "Iran threatens wider war after new airstrikes",
+   "summary": "Iran’s Supreme National Security Council says its forces will fight a “cross-border war”. In December, the Revolutionary Guards warned that new airstrikes could stop Gulf oil and gas for years.",
+   "aggressor": "Iran",
+   "target": "US and Israeli forces, and oil and gas in the region",
+   "unclear": "Whether oil and gas sites will be attacked. No such attack had been confirmed early on Saturday. The point on the map is approximate.",
+   "fromId": "364",
+   "fromLat": 35.69,
+   "fromLng": 51.39,
+   "addedAt": "2026-12-25T21:53:47Z",
+   "threat": "direct",
+   "warnedBy": "Iran’s Supreme National Security Council and Revolutionary Guards"
+  },
+  {
+   "id": "2027-01-01-syria-new-year-plot",
+   "cat": "incident",
+   "date": "2027-01-01",
+   "countryId": "760",
+   "lat": 33.51,
+   "lng": 36.29,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Foiled plot",
+   "country": "Syria",
+   "place": "Syria",
+   "title": "Syria says it stopped plot against New Year celebrations",
+   "summary": "Syrian authorities say security forces stopped a cell linked to the former Assad government.",
+   "aggressor": "A cell linked to the former Assad government, according to Syrian authorities",
+   "target": "New Year celebrations",
+   "unclear": "Where the attack was planned and how far the plans had come. The date is when it was reported, and the dot is placed at Damascus.",
+   "addedAt": "2027-01-02T05:47:00Z",
+   "threat": "direct"
+  },
+  {
+   "id": "2027-01-01-sloviansk-car",
+   "cat": "war",
+   "date": "2027-01-01",
+   "countryId": "804",
+   "lat": 48.87,
+   "lng": 37.6,
+   "killed": 1,
+   "injured": 2,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "Ukrainska Pravda via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/one-killed-two-injured-russian-171500934.html"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Drone",
+   "country": "Ukraine",
+   "place": "Sloviansk, Donetsk region",
+   "title": "Man killed as drone hits car during New Year truce",
+   "summary": "A drone hit a civilian car in Sloviansk on Friday morning. Two women were injured.",
+   "aggressor": "Russia, according to the regional prosecutor’s office",
+   "target": "A civilian car",
+   "casualtyNote": "According to the regional prosecutor’s office.",
+   "unclear": "The article has no Russian statement about the attack.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-01-riyadh-cruise-missile",
+   "cat": "war",
+   "date": "2027-01-01",
+   "countryId": "682",
+   "lat": 24.71,
+   "lng": 46.67,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Missile",
+   "country": "Saudi Arabia",
+   "place": "Riyadh",
+   "title": "Coalition says it stopped cruise missile aimed at Riyadh",
+   "summary": "The Saudi-led coalition says it stopped several Houthi attacks overnight into Friday, including a boat with explosives in the southern Red Sea.",
+   "aggressor": "The Houthis, according to the Saudi-led coalition",
+   "target": "Riyadh, according to the Saudi-led coalition",
+   "unclear": "The article has no Houthi statement about these attacks.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-01-nigeria-un-ambassador",
+   "cat": "politics",
+   "date": "2027-01-01",
+   "countryId": "566",
+   "lat": 9.06,
+   "lng": 7.49,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Diplomacy",
+   "country": "Nigeria",
+   "place": "Abuja",
+   "title": "Nigeria calls home UN ambassador over Cuba remarks",
+   "summary": "Nigeria recalled its ambassador to the United Nations after he condemned the US military action against Cuba.",
+   "unclear": "The date is when the decision was reported.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-01-lithuania-eu-presidency",
+   "cat": "politics",
+   "date": "2027-01-01",
+   "countryId": "440",
+   "lat": 54.69,
+   "lng": 25.28,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "EU",
+   "country": "Lithuania",
+   "place": "Vilnius",
+   "title": "Lithuania takes over EU presidency",
+   "summary": "Lithuania leads the work of the EU member states for the next six months. It promises to strengthen Europe’s security and defence.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
   {
    "id": "2027-01-01-kenya-refugee-food",
    "cat": "threat",
@@ -30,6 +728,98 @@
    "warnedBy": "WFP"
   },
   {
+   "id": "2027-01-01-gaza-new-year-strikes",
+   "cat": "war",
+   "date": "2027-01-01",
+   "countryId": "275",
+   "lat": 31.45,
+   "lng": 34.4,
+   "killed": 20,
+   "certainty": "Likely",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Airstrikes",
+   "country": "Palestine",
+   "place": "Gaza City, Deir al-Balah, Nuseirat and Jabalia",
+   "title": "Israeli strikes kill 20 in Gaza on New Year’s Day",
+   "summary": "Seven members of one family, including two children, were killed in Gaza City. People were also killed in Deir al-Balah, Nuseirat and Jabalia.",
+   "aggressor": "Israel",
+   "target": "Hamas militants in Gaza City and Deir al-Balah, according to Israel",
+   "casualtyNote": "20 dead according to Anadolu. Earlier on Friday, hospital staff had counted 14. Gaza’s health ministry says at least 1,820 people have been killed since the truce in October 2025.",
+   "unclear": "Israel says it is looking into the other strikes. The number of injured is not given.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
+   "id": "2027-01-01-france-storm-eric",
+   "cat": "threat",
+   "date": "2027-01-01",
+   "countryId": "250",
+   "lat": 48.86,
+   "lng": 2.35,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Storm",
+   "country": "France",
+   "place": "64 departments in France",
+   "title": "Storm Eric brings weather alerts to most of France",
+   "summary": "Orange alerts were issued for 64 departments because of strong winds, heavy rain and snow.",
+   "aggressor": "Storm Eric",
+   "target": "People in the affected areas",
+   "unclear": "How much damage the storm has caused. The date is when the alerts were reported, and the dot is placed at Paris.",
+   "addedAt": "2027-01-02T05:47:00Z",
+   "threat": "general",
+   "warnedBy": "French authorities"
+  },
+  {
+   "id": "2027-01-01-central-sulawesi-floods",
+   "cat": "disaster",
+   "date": "2027-01-01",
+   "countryId": "360",
+   "lat": -1.43,
+   "lng": 121.45,
+   "killed": 5,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/asean-news-headlines-at-10pm-on-friday-jan-1-2027"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Flood",
+   "country": "Indonesia",
+   "place": "Central Sulawesi",
+   "title": "Flash floods kill at least five in Indonesia",
+   "summary": "Flash floods hit Central Sulawesi, and 12 people are missing.",
+   "casualtyNote": "Five dead and 12 missing according to Anadolu. An earlier report said four dead and 14 missing.",
+   "unclear": "The date is when the flood was reported. The dot shows the province, not the exact place.",
+   "addedAt": "2027-01-02T05:47:00Z"
+  },
+  {
    "id": "2026-12-31-unifil-mandate-ends",
    "cat": "politics",
    "date": "2026-12-31",
@@ -57,6 +847,34 @@
    "summary": "The mandate of the UN force UNIFIL ended on 31 December, and its 7,500 peacekeepers start to withdraw on New Year’s Day. The force has been there since 1978.",
    "unclear": "What will replace the force. Some tasks continue until the end of 2027.",
    "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-salif-port-strike",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "887",
+   "lat": 15.31,
+   "lng": 42.67,
+   "killed": 6,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Airstrike",
+   "country": "Yemen",
+   "place": "Al-Salif port, Hodeida",
+   "title": "Strike on Yemeni port kills six, Houthis say",
+   "summary": "The port of al-Salif on the Red Sea was hit on Thursday evening. The Houthi-run health ministry blames Saudi Arabia.",
+   "aggressor": "Saudi Arabia, according to the Houthi-run health ministry",
+   "target": "Al-Salif port",
+   "casualtyNote": "At least six dead according to the Houthi-run health ministry. Others were injured, but no number is given.",
+   "unclear": "AP could not check who was behind the strike, and Saudi Arabia had not answered its questions.",
+   "addedAt": "2027-01-02T05:47:00Z"
   },
   {
    "id": "2026-12-31-riyadh-tower-missile",
@@ -148,6 +966,35 @@
    "casualtyNote": "Pakistan’s military gives the figures. The 23 militants it says it killed are not included in the number.",
    "unclear": "Who was behind the attack. The article mentions no claim of responsibility. The position on the map is approximate.",
    "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-khartoum-burhan-ethiopia",
+   "cat": "politics",
+   "date": "2026-12-31",
+   "countryId": "729",
+   "lat": 15.6,
+   "lng": 32.53,
+   "certainty": "Confirmed",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2027/01/01/sudans-army-chief-presses-ethiopia-to-drop-rsf-support-warns-against-war/"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Statement",
+   "country": "Sudan",
+   "place": "Khartoum",
+   "title": "Sudan’s army chief tells Ethiopia to stop helping the RSF",
+   "summary": "Abdel Fattah al-Burhan says Sudan has evidence that attacks on three border towns came from Ethiopia. He warns that a war would serve neither country.",
+   "unclear": "The evidence has not been made public. Ethiopia denies supporting the RSF and accuses Sudan’s army of shelling its border town Metema.",
+   "addedAt": "2027-01-02T05:47:00Z"
   },
   {
    "id": "2026-12-31-kharkiv-car-truce",
@@ -294,6 +1141,34 @@
    "summary": "The government and the rebel alliance FRN, which includes M23, agreed in Qatar to stop fighting for a month from Thursday evening. The pause is meant to let aid through and help contain Ebola.",
    "unclear": "Whether it will hold. Earlier attempts to stop the fighting have not lasted. The pause does not cover Ituri, the province with the most Ebola cases.",
    "addedAt": "2027-01-01T05:47:00Z"
+  },
+  {
+   "id": "2026-12-31-donetsk-region-attacks",
+   "cat": "war",
+   "date": "2026-12-31",
+   "countryId": "804",
+   "lat": 48.74,
+   "lng": 37.56,
+   "killed": 3,
+   "injured": 6,
+   "certainty": "Claimed by one side",
+   "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "Ukrainska Pravda via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/one-killed-two-injured-russian-171500934.html"
+    }
+   ],
+   "updatedAt": "2027-01-02T05:47:00Z",
+   "type": "Attack",
+   "country": "Ukraine",
+   "place": "Donetsk region",
+   "title": "Three killed in Donetsk region during truce",
+   "summary": "Three civilians were killed and six injured in the Ukrainian-held part of the region on Thursday.",
+   "aggressor": "Russia, according to Ukrainian authorities",
+   "casualtyNote": "According to Ukrainian authorities, quoted by Ukrainska Pravda.",
+   "unclear": "Exactly where and how the three were killed. The dot is placed at Kramatorsk.",
+   "addedAt": "2027-01-02T05:47:00Z"
   },
   {
    "id": "2026-12-31-dnipropetrovsk-night",
@@ -445,52 +1320,6 @@
    "addedAt": "2026-12-30T05:47:00Z"
   },
   {
-   "id": "2026-12-25-us-iran-warning",
-   "cat": "threat",
-   "date": "2026-12-31",
-   "countryId": "364",
-   "lat": 35.69,
-   "lng": 51.39,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2027-01-01",
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
-    },
-    {
-     "date": "2026-12-31",
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
-    },
-    {
-     "date": "2027-01-01",
-     "name": "SBS News (South Korea)",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919129"
-    },
-    {
-     "date": "2026-12-29",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
-    }
-   ],
-   "updatedAt": "2027-01-01T05:47:00Z",
-   "type": "Statement",
-   "country": "Iran",
-   "place": "Tehran",
-   "title": "Trump considers new strikes on Iran",
-   "summary": "President Trump has discussed new airstrikes with his advisers but says “nothing imminent” is planned. Iran warns of an “immediate and unlimited response” to any attack.",
-   "aggressor": "United States",
-   "target": "Iran",
-   "unclear": "Whether the US will attack. A US official told Axios that Trump has not decided. Qatar and Oman are trying to mediate.",
-   "fromId": "840",
-   "fromLat": 38.9,
-   "fromLng": -77.04,
-   "addedAt": "2026-12-25T21:53:47Z",
-   "threat": "direct",
-   "warnedBy": "The US president"
-  },
-  {
    "id": "2026-12-24-us-cuba",
    "cat": "threat",
    "date": "2026-12-31",
@@ -499,6 +1328,11 @@
    "lng": -82.37,
    "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    },
     {
      "date": "2026-12-31",
      "name": "Yahoo News",
@@ -525,7 +1359,7 @@
      "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
     }
    ],
-   "updatedAt": "2027-01-01T05:47:00Z",
+   "updatedAt": "2027-01-02T05:47:00Z",
    "type": "Statement",
    "country": "Cuba",
    "place": "Havana",
@@ -533,7 +1367,7 @@
    "summary": "President Trump says the US is “not finished” and will use overwhelming force if Cuba strikes back or refuses to negotiate. Cuba says a serious dialogue is possible if the US respects it and international law.",
    "aggressor": "United States",
    "target": "Cuba",
-   "unclear": "Whether there will be more strikes, and whether the two countries are really talking. Trump speaks of “very good talks”, while Cuba’s deputy foreign minister said on Wednesday that there was no negotiation.",
+   "unclear": "Whether there will be more strikes. The Wall Street Journal reports that the US is moving equipment into place for possible new ones. It is also unclear whether the two countries are really talking. Trump speaks of “very good talks”, while Cuba’s deputy foreign minister said on Wednesday that there was no negotiation.",
    "fromId": "840",
    "fromLat": 38.9,
    "fromLng": -77.04,
@@ -778,6 +1612,21 @@
    "certainty": "Confirmed",
    "sources": [
     {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "AP via ABC News",
+     "url": "https://abcnews.com/International/wireStory/ukraine-russian-attacks-kill-6-sides-trade-accusations-139296576"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "LB.ua",
+     "url": "https://en.lb.ua/news/2027/01/01/57098_general_staff_russia_killed_six.html"
+    },
+    {
      "date": "2027-01-01",
      "name": "ABC News (Australia)",
      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
@@ -798,14 +1647,14 @@
      "url": "https://ddindia.co.in/2026/12/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/"
     }
    ],
-   "updatedAt": "2027-01-01T05:47:00Z",
+   "updatedAt": "2027-01-02T05:47:00Z",
    "type": "Truce",
    "country": "Ukraine",
    "place": "Ukraine and Russia",
-   "title": "New Year truce appears to hold despite violations",
-   "summary": "A two-day truce arranged with US help began late on Wednesday and is due to last until late on New Year’s Day. Both sides accuse each other of breaking it, mostly with drones near the front.",
-   "casualtyNote": "Ukraine’s army says three civilians have been killed and 11 wounded since the truce began.",
-   "unclear": "How many violations there have been. Ukraine counts 3,940 by Russia, and Russia counts 420 by Ukraine. Another truce is planned for Orthodox Christmas, around 6 to 8 January.",
+   "title": "New Year truce ends, next one planned for 6 January",
+   "summary": "A two-day truce arranged with US help ended late on Friday. Both sides reported no major long-range strikes while it lasted, but accuse each other of thousands of violations.",
+   "casualtyNote": "Ukraine’s army says six civilians were killed and 15 injured up to Friday morning.",
+   "unclear": "How many violations there were. Ukraine counts more than 5,700 by Russia, and Russia counts more than 4,000 by Ukraine. The next truce is planned for Orthodox Christmas, 6 to 8 January.",
    "addedAt": "2026-12-31T05:52:00Z"
   },
   {
@@ -3872,10 +4721,20 @@
    "countryId": "356",
    "lat": 34.6,
    "lng": 75,
-   "killed": 25,
+   "killed": 72,
    "injured": 4,
    "certainty": "Confirmed",
    "sources": [
+    {
+     "date": "2027-01-01",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
+    },
+    {
+     "date": "2027-01-02",
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+    },
     {
      "date": "2026-12-30",
      "name": "Reuters via 93.3 The Drive",
@@ -3897,14 +4756,14 @@
      "url": "https://www.indiatvnews.com/jammu-and-kashmir/jammu-and-kashmir-ladakh-avalanches-drass-gurez-weather-forecast-flight-operations-live-updates-2026-12-27-1062948"
     }
    ],
-   "updatedAt": "2026-12-31T05:52:00Z",
+   "updatedAt": "2027-01-02T05:47:00Z",
    "type": "Avalanche",
    "country": "India",
    "place": "Gurez, Drass and Banihal, Jammu and Kashmir and Ladakh",
-   "title": "Heavy snow and avalanches kill at least 25 in Indian Kashmir",
-   "summary": "Avalanches have killed at least 21 people in the past week, and a boulder that hit a car killed four. More than 1,000 stranded people were rescued near Sonamarg.",
-   "casualtyNote": "At least 25 dead according to local authorities on 30 December. The four injured are from an earlier report about the vehicle near Banihal.",
-   "unclear": "How many are missing. Rescue teams are still searching. The dot is placed near Gurez.",
+   "title": "Avalanches kill 72 in two villages in Indian Kashmir",
+   "summary": "Two avalanches hit villages in the remote Gurez valley, and 10 people are missing. At least 59 people died in Gund Gul Sheikh and 13 in Abdulahan.",
+   "casualtyNote": "72 dead in the two villages according to authorities. Earlier deaths elsewhere in the region may come on top. The four injured are from an earlier report about a vehicle near Banihal.",
+   "unclear": "Exactly when the avalanches hit. Abdulahan had been out of contact since 26 December. The dot is placed near Gurez.",
    "addedAt": "2026-12-27T10:02:00Z"
   },
   {
@@ -4834,42 +5693,6 @@
    "unclear": "Who did it, and how much data was taken. So far about 11,000 bank account numbers and 9,000 ID numbers are confirmed as possibly leaked. The date is when the Digital Agency announced it, because the source does not give the exact day of the hack.",
    "addedAt": "2026-12-26T08:54:00Z",
    "threat": "direct"
-  },
-  {
-   "id": "2026-12-25-iran-energy-warning",
-   "cat": "threat",
-   "date": "2026-12-25",
-   "countryId": "784",
-   "lat": 25.6,
-   "lng": 53.2,
-   "certainty": "Confirmed",
-   "sources": [
-    {
-     "date": "2026-12-25",
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-    },
-    {
-     "date": "2026-12-25",
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
-    }
-   ],
-   "updatedAt": "2026-12-26T05:53:30Z",
-   "type": "Statement",
-   "country": "United Arab Emirates",
-   "place": "The Gulf",
-   "title": "Iran warns new airstrikes could stop Gulf oil and gas",
-   "summary": "The Revolutionary Guards say new airstrikes could halt 25 million barrels of oil a day in the region for two to three years. Their spokesman also says US investments in AI in the region could be turned to ashes.",
-   "aggressor": "Iran",
-   "target": "Oil, gas and US-owned AI facilities in the region",
-   "unclear": "The warnings name the region, not one country, and do not say which AI facilities are meant. The point on the map is approximate.",
-   "fromId": "364",
-   "fromLat": 35.69,
-   "fromLng": 51.39,
-   "addedAt": "2026-12-25T21:53:47Z",
-   "threat": "direct",
-   "warnedBy": "Iran’s Revolutionary Guards"
   },
   {
    "id": "2026-12-25-hormuz-mines",
